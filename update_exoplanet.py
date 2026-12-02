@@ -57,7 +57,11 @@ class BibliographyParser(HTMLParser):
     def handle_endtag(self, tag):
         if self.row is None:
             return
-        if tag == 'a' and self.anchor is not None:
+        if tag == 'a':
+            # A stray closing anchor does not close any open element.
+            # Counting it can merge several successive publication rows.
+            if self.anchor is None:
+                return
             self.row['anchors'].append(self.anchor)
             self.anchor = None
         if tag == 'h5' and self.title_depth == self.depth:

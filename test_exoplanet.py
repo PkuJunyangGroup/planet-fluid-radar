@@ -29,6 +29,19 @@ class Exoplanet(unittest.TestCase):
         self.assertIn('chemistry', record['topics'])
         self.assertEqual(record['status'], 'candidate')
 
+    def test_stray_anchor_end_does_not_merge_publications(self):
+        malformed = FIXTURE.replace(
+            '<a href="https://doi.org/10.1093/mnras/stag1805">',
+            'a href="https://doi.org/10.1093/mnras/stag1805">')
+        neighbor = FIXTURE.replace('33128', '33559').replace(
+            'stag1805', 'stag2133').replace('2609.26432', '2609.29365')
+        parser = exo.BibliographyParser()
+        parser.feed(malformed + neighbor)
+        self.assertEqual([p['id'] for p in parser.rows], ['publication_33128', 'publication_33559'])
+        self.assertEqual(len(parser.rows[0]['anchors']), 1)
+        self.assertNotIn('stag2133', str(parser.rows[0]['anchors']))
+        self.assertIn('stag2133', str(parser.rows[1]['anchors']))
+
     def test_initial_run_scans_only_current_and_previous_beijing_day(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
