@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-01T17:21:17.662080+00:00",
+  "generated_at": "2026-12-02T22:41:44.003344+00:00",
   "ai_enabled": false,
   "sources": {
     "astro-ph.EP": {
-      "last_attempt": "2026-12-01T17:21:17.662080+00:00",
-      "last_success": "2026-12-01T17:21:17.662080+00:00",
+      "last_attempt": "2026-12-02T22:41:44.003344+00:00",
+      "last_success": "2026-12-02T22:41:44.003344+00:00",
       "status": "ok",
-      "fetched": 17
+      "fetched": 6
     },
     "physics.ao-ph": {
-      "last_attempt": "2026-12-01T17:21:17.662080+00:00",
-      "last_success": "2026-12-01T17:21:17.662080+00:00",
+      "last_attempt": "2026-12-02T22:41:44.003344+00:00",
+      "last_success": "2026-12-02T22:41:44.003344+00:00",
       "status": "ok",
-      "fetched": 5
+      "fetched": 1
     },
     "physics.geo-ph": {
-      "last_attempt": "2026-12-01T17:21:17.662080+00:00",
-      "last_success": "2026-12-01T17:21:17.662080+00:00",
+      "last_attempt": "2026-12-02T22:41:44.003344+00:00",
+      "last_success": "2026-12-02T22:41:44.003344+00:00",
       "status": "ok",
-      "fetched": 4
+      "fetched": 1
     },
     "physics.flu-dyn": {
-      "last_attempt": "2026-12-01T17:21:17.662080+00:00",
-      "last_success": "2026-12-01T17:21:17.662080+00:00",
+      "last_attempt": "2026-12-02T22:41:44.003344+00:00",
+      "last_success": "2026-12-02T22:41:44.003344+00:00",
       "status": "ok",
-      "fetched": 13
+      "fetched": 2
     }
   },
   "topics": [
@@ -814,6 +814,413 @@
   "repository": "https://github.com/PkuJunyangGroup/planet-fluid-radar",
   "papers": [
     {
+      "id": "2612.02400",
+      "version_id": "2612.02400v1",
+      "title": "Inferring vertical and radial dust diffusion from numerical experiments of dust evolution",
+      "abstract": "Dust evolution models allow investigating particle growth and dust trapping efficiency in protoplanetary discs under different conditions, including anisotropic turbulence. We analyse synthetic images created from previously developed dust evolution models that assume smooth discs or a single structure that can trap dust particles, which are computed for a fixed value of the fragmentation velocity and different conditions of turbulence. We analyse 15 models to test whether it is possible to recover the radial and vertical turbulence used in the models by employing two methods that have been broadly used to extract these parameters from observations: gap-contrast and width of the rings. Our numerical experiments demonstrate that for most cases the gap-contrast method cannot recover the vertical turbulence that is imposed in the models, and we discuss potential reasons for the discrepancy. In contrast, the width of the rings method recovers the imposed radial diffusion of the models within an order of magnitude. Our work suggests that connecting the width of rings with radial diffusion is a more reliable method of understanding what drives the turbulence in the outer regions of protoplanetary discs.",
+      "published": "2026-12-01T18:45:01Z",
+      "updated": "2026-12-01T18:45:01Z",
+      "authors": [
+        "Juanita Antilen",
+        "Paola Pinilla"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "url": "https://arxiv.org/abs/2612.02400",
+      "pdf": "https://arxiv.org/pdf/2612.02400v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-02T22:41:44.003344+00:00",
+      "version_changed": false,
+      "topics": [
+        "methods"
+      ],
+      "matches": {
+        "methods": [
+          "turbulence"
+        ]
+      },
+      "status": "unmatched",
+      "reason": "关联线索：turbulence",
+      "tags": [
+        "流体与不稳定性 · Fluid dynamics",
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 20,
+      "fit_matches": [],
+      "institutions": [
+        "Mullard Space Science Laboratory, University College London, Holmbury St Mary, Dorking, Surrey RH5 6NT, UK"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Juanita Antilen",
+          "institutions": [
+            "Mullard Space Science Laboratory, University College London, Holmbury St Mary, Dorking, Surrey RH5 6NT, UK"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Paola Pinilla",
+          "institutions": [
+            "Mullard Space Science Laboratory, University College London, Holmbury St Mary, Dorking, Surrey RH5 6NT, UK"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.02400v1",
+      "intro_en": "Dust evolution models allow investigating particle growth and dust trapping efficiency in protoplanetary discs under different conditions, including anisotropic turbulence. We analyse synthetic images created from previously developed dust evolution models that assume smooth discs or a single structure that can trap dust particles, which are computed for a fixed value of the fragmentation velocity and different conditions of turbulence.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-02",
+      "publication_date_source": "https://arxiv.org/abs/2612.02400v1",
+      "version_date": "2026-12-01T18:45:01+00:00"
+    },
+    {
+      "id": "2612.02390",
+      "version_id": "2612.02390v1",
+      "title": "The Solar Neighborhood LVII: The RKSTAR Catalog of the Nearest 4466 K Dwarf Systems and 1076 of Their Wide Companions",
+      "abstract": "Here we present the RKSTAR (RECONS K STAR) catalog, a 50 pc volume-limited sample of 4466 stellar systems with K dwarf primaries. RKSTAR's foundation is based on archival data from space-based astrometric surveys, Hipparcos and Gaia Data Releases 2 (GDR2) and 3 (GDR3). We discuss the construction of the catalog from the selection of primary K dwarfs to the validation of lower mass, gravitationally bound wide companions resolved with astrometry in these data archives. We present results for 1072 stellar and four brown dwarf companions in 987 K dwarf primary systems at projected separations of 0.522--1019.154\" that correspond to 20--30000 AU in physical space. We obtain 22.10 +/- 0.62% for the stellar multiplicity rate of wide companions to K dwarf stars, with a trend that declines in each decade of separation from 30 AU outward. In this RKSTAR edition, we do not report on results of companions unresolved in Gaia and Hipparcos, but we do augment the companion list by identifying and flagging 984 single K dwarf primaries with potential unresolved companions using four multiplicity parameters in GDR3. Adding these doubles the stellar multiplicity rate to 44.11 +/- 0.74%, where we expect nearly all to be true multiples. We create a mass-luminosity relation with available literature masses spanning K dwarfs to red dwarfs at the hydrogen burning limit and provide luminosity and mass functions for K dwarf stars, both of which exhibit slow increases through the K dwarf regime.",
+      "published": "2026-12-01T18:38:26Z",
+      "updated": "2026-12-01T18:38:26Z",
+      "authors": [
+        "Tim M. Johns",
+        "Madison R. LeBlanc",
+        "Todd J. Henry",
+        "Sebastián Carrazco-Gaxiola",
+        "Leonardo A. Paredes",
+        "Hodari-Sadiki Hubbard-James",
+        "Wei-Chun Jao"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.EP",
+        "astro-ph.GA"
+      ],
+      "url": "https://arxiv.org/abs/2612.02390",
+      "pdf": "https://arxiv.org/pdf/2612.02390v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-02T22:41:44.003344+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "行星科学拓展阅读",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "Department of Physics and Astronomy, Georgia State University, Atlanta, GA 30303, USA",
+        "RECONS Institute, Chambersburg, PA 17201, USA",
+        "NSF Graduate Research Fellow",
+        "University of Arizona, 1200 E University Blvd, Tucson, AZ 85721, USA",
+        "Department of Physics and Astronomy, Agnes Scott College, 141 E College Ave, Decatur, GA 30030, USA"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Tim M. Johns",
+          "institutions": [
+            "Department of Physics and Astronomy, Georgia State University, Atlanta, GA 30303, USA",
+            "RECONS Institute, Chambersburg, PA 17201, USA"
+          ],
+          "orcid": "https://orcid.org/0009-0006-4398-4654"
+        },
+        {
+          "name": "Madison R. LeBlanc",
+          "institutions": [
+            "Department of Physics and Astronomy, Georgia State University, Atlanta, GA 30303, USA",
+            "RECONS Institute, Chambersburg, PA 17201, USA",
+            "NSF Graduate Research Fellow"
+          ],
+          "orcid": "https://orcid.org/0009-0009-2960-4020"
+        },
+        {
+          "name": "Todd J. Henry",
+          "institutions": [
+            "RECONS Institute, Chambersburg, PA 17201, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9061-2865"
+        },
+        {
+          "name": "Sebastián Carrazco-Gaxiola",
+          "institutions": [
+            "Department of Physics and Astronomy, Georgia State University, Atlanta, GA 30303, USA",
+            "RECONS Institute, Chambersburg, PA 17201, USA"
+          ],
+          "orcid": "https://orcid.org/0009-0006-9244-3707"
+        },
+        {
+          "name": "Leonardo A. Paredes",
+          "institutions": [
+            "RECONS Institute, Chambersburg, PA 17201, USA",
+            "University of Arizona, 1200 E University Blvd, Tucson, AZ 85721, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1324-0495"
+        },
+        {
+          "name": "Hodari-Sadiki Hubbard-James",
+          "institutions": [
+            "Department of Physics and Astronomy, Agnes Scott College, 141 E College Ave, Decatur, GA 30030, USA",
+            "RECONS Institute, Chambersburg, PA 17201, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0003-4568-2079"
+        },
+        {
+          "name": "Wei-Chun Jao",
+          "institutions": [
+            "Department of Physics and Astronomy, Georgia State University, Atlanta, GA 30303, USA",
+            "RECONS Institute, Chambersburg, PA 17201, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0002-1864-6120"
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.02390v1",
+      "intro_en": "Here we present the RKSTAR (RECONS K STAR) catalog, a 50 pc volume-limited sample of 4466 stellar systems with K dwarf primaries. RKSTAR's foundation is based on archival data from space-based astrometric surveys, Hipparcos and Gaia Data Releases 2 (GDR2) and 3 (GDR3).",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-02",
+      "publication_date_source": "https://arxiv.org/abs/2612.02390v1",
+      "version_date": "2026-12-01T18:38:26+00:00"
+    },
+    {
+      "id": "2612.02363",
+      "version_id": "2612.02363v1",
+      "title": "Disruptions of Planet Nine's Orbit due to Stellar Encounters",
+      "abstract": "Based on observational evidence from Kuiper Belt Object (KBO) dynamics, a massive outer solar system perturber was proposed over ten years ago, known as Planet Nine (P9). Despite a decade of intense research and observational programs, P9's discovery still remains elusive. Here we show that P9's long-term orbit is effectively unstable owing to gravitational effects from passing stars. P9's semimajor axis shifts abruptly following close stellar encounters and fluctuates widely over its lifetime. Importantly, critical KBO dynamical features persist for a few 100 million years (Myr), even after P9 removal from the solar system. Thus, large shifts in P9's orbit following stellar encounters during the recent past are undetectable, impeding or precluding P9's discovery. Our results also reconcile contradictory evidence for P9's inferred location.",
+      "published": "2026-12-01T18:18:40Z",
+      "updated": "2026-12-01T18:18:40Z",
+      "authors": [
+        "Richard E. Zeebe"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.GA"
+      ],
+      "url": "https://arxiv.org/abs/2612.02363",
+      "pdf": "https://arxiv.org/pdf/2612.02363v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-02T22:41:44.003344+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "行星科学拓展阅读",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "University of Hawaii at Manoa, SOEST, Honolulu, HI 96822, USA. In revision. Initial journal submission in different form 03 Feb 2026."
+      ],
+      "author_affiliations": [
+        {
+          "name": "Richard E. Zeebe",
+          "institutions": [
+            "University of Hawaii at Manoa, SOEST, Honolulu, HI 96822, USA. In revision. Initial journal submission in different form 03 Feb 2026."
+          ],
+          "orcid": "https://orcid.org/0000-0003-0806-8387"
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.02363v1",
+      "intro_en": "Based on observational evidence from Kuiper Belt Object (KBO) dynamics, a massive outer solar system perturber was proposed over ten years ago, known as Planet Nine (P9). Despite a decade of intense research and observational programs, P9's discovery still remains elusive.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-02",
+      "publication_date_source": "https://arxiv.org/abs/2612.02363v1",
+      "version_date": "2026-12-01T18:18:40+00:00"
+    },
+    {
+      "id": "2612.02320",
+      "version_id": "2612.02320v1",
+      "title": "A Compact Continuum Source Inside the UX Tau A Cavity",
+      "abstract": "Large millimeter cavities in transition disks provide a clear setting in which to test how companions reshape the distribution of dust and gas. We present ALMA Band 6 observations at 70 mas resolution ($\\sim$10 au) of the transition disk UX Tau A that reveal a compact continuum source inside its central cavity, with a peak signal-to-noise ratio of $\\sim6.2$ and bounded by a bright dust ring at 36 au ($0.25''$). Kinematic modeling of the $^{12}$CO ($J=2-1$) emission shows that the compact continuum source is offset from the disk dynamical center, at a projected separation of $ρ= 0.041'' \\pm 0.005''$ ($5.8 \\pm 0.7$ au; PA $\\approx 301^\\circ$), corresponding to a deprojected orbital radius of $\\sim$7 au if the source is coplanar with the disk. A comprehensive suite of imaging tests shows that this source persists across weighting schemes and self-calibration stages, and tentatively connects to the outer ring through a faint spur. Modeling of the continuum visibilities reproduces the axisymmetric ring and leaves significant positive residuals at the location of the offset continuum source, while only marginally accounting for the spur-like feature. Assuming optically thin emission, a constant dust opacity and temperature, the flux of the compact source corresponds to an inferred dust mass of $\\sim 0.03$ $M_\\oplus$, comparable to circumplanetary-disk mass estimates in PDS 70. The compact, non-axisymmetric inner emission, together with existing constraints on stellar companions, makes UX Tau A a promising target to probe ongoing planet-disk interaction within its inner cavity.",
+      "published": "2026-12-01T17:52:51Z",
+      "updated": "2026-12-01T17:52:51Z",
+      "authors": [
+        "Marie M. Rodríguez S.",
+        "Laura M. Pérez",
+        "Myriam Benisty",
+        "Sean M. Andrews",
+        "Jaehan Bae",
+        "John M. Carpenter",
+        "Stefano Facchini",
+        "Mario Flock",
+        "Viviana V. Guzmán",
+        "Leonardo Testi"
+      ],
+      "doi": "10.3847/1538-3881/aec5e1",
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "url": "https://arxiv.org/abs/2612.02320",
+      "pdf": "https://arxiv.org/pdf/2612.02320v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-02T22:41:44.003344+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "行星科学拓展阅读",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "Departamento de Astronomía, Universidad de Chile, Camino El Observatorio 1515, Las Condes, Santiago, Chile",
+        "Max-Planck-Institut für Astronomie, Königstuhl 17, 69117 Heidelberg, Germany",
+        "Center for Astrophysics — Harvard & Smithsonian, 60 Garden Street, Cambridge, MA 02138, USA",
+        "Department of Astronomy, University of Florida, Gainesville, FL 32611, USA",
+        "Joint ALMA Observatory, Alonso de Córdova 3107, Vitacura, Santiago, Chile",
+        "Dipartimento di Fisica, Università degli Studi di Milano, Via Celoria 16, 20133 Milano, Italy",
+        "Institute of Astrophysics, Pontificia Universidad Católica de Chile, Av. Vicuña Mackenna 4860, 7820436 Macul, Santiago, Chile",
+        "Millennium Nucleus on Young Exoplanets and their Moons (YEMS), Chile",
+        "Dipartimento di Fisica e Astronomia, Università di Bologna, Via Gobetti 93/2, 40129 Bologna, Italy"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Marie M. Rodríguez S",
+          "institutions": [
+            "Departamento de Astronomía, Universidad de Chile, Camino El Observatorio 1515, Las Condes, Santiago, Chile"
+          ],
+          "orcid": "https://orcid.org/0009-0001-0370-4922"
+        },
+        {
+          "name": "Laura M. Pérez",
+          "institutions": [
+            "Departamento de Astronomía, Universidad de Chile, Camino El Observatorio 1515, Las Condes, Santiago, Chile"
+          ],
+          "orcid": "https://orcid.org/0000-0002-1199-9564"
+        },
+        {
+          "name": "Myriam Benisty",
+          "institutions": [
+            "Max-Planck-Institut für Astronomie, Königstuhl 17, 69117 Heidelberg, Germany"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7695-7605"
+        },
+        {
+          "name": "Sean M. Andrews",
+          "institutions": [
+            "Center for Astrophysics — Harvard & Smithsonian, 60 Garden Street, Cambridge, MA 02138, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0003-2253-2270"
+        },
+        {
+          "name": "Jaehan Bae",
+          "institutions": [
+            "Department of Astronomy, University of Florida, Gainesville, FL 32611, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "John M. Carpenter",
+          "institutions": [
+            "Joint ALMA Observatory, Alonso de Córdova 3107, Vitacura, Santiago, Chile"
+          ],
+          "orcid": "https://orcid.org/0000-0003-2251-0602"
+        },
+        {
+          "name": "Stefano Facchini",
+          "institutions": [
+            "Dipartimento di Fisica, Università degli Studi di Milano, Via Celoria 16, 20133 Milano, Italy"
+          ],
+          "orcid": "https://orcid.org/0000-0003-4689-2684"
+        },
+        {
+          "name": "Mario Flock",
+          "institutions": [
+            "Max-Planck-Institut für Astronomie, Königstuhl 17, 69117 Heidelberg, Germany"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9298-3029"
+        },
+        {
+          "name": "Viviana V. Guzmán",
+          "institutions": [
+            "Institute of Astrophysics, Pontificia Universidad Católica de Chile, Av. Vicuña Mackenna 4860, 7820436 Macul, Santiago, Chile",
+            "Millennium Nucleus on Young Exoplanets and their Moons (YEMS), Chile"
+          ],
+          "orcid": "https://orcid.org/0000-0003-4784-3040"
+        },
+        {
+          "name": "Leonardo Testi",
+          "institutions": [
+            "Dipartimento di Fisica e Astronomia, Università di Bologna, Via Gobetti 93/2, 40129 Bologna, Italy"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1859-3070"
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.02320v1",
+      "intro_en": "Large millimeter cavities in transition disks provide a clear setting in which to test how companions reshape the distribution of dust and gas. We present ALMA Band 6 observations at 70 mas resolution ($\\sim$10 au) of the transition disk UX Tau A that reveal a compact continuum source inside its central cavity, with a peak signal-to-noise ratio of $\\sim6.2$ and bounded by a bright dust ring at 36 au ($0.25''$).",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-02",
+      "publication_date_source": "https://arxiv.org/abs/2612.02320v1",
+      "version_date": "2026-12-01T17:52:51+00:00"
+    },
+    {
+      "id": "2612.02275",
+      "version_id": "2612.02275v1",
+      "title": "POC flux without sediment traps: estimation from autonomous oxygen concentration measurements",
+      "abstract": "Particulate organic carbon (POC) sinking to the depths of the ocean, also called marine snow, constitutes a downwards flux of carbon comparable in magnitude to anthropogenic CO\\textsubscript{2} emissions. Despite its critical importance to the Earth's carbon cycle significant uncertainty remains about both its magnitude and depth dependence. Here, we present a method for deriving local, time-averaged, depth-dependent POC flux from existing spatiotemporal measurements of oxygen concentrations and earlier measurements of diapycnal diffusivity. The methodology leverages the coupling between oxygen and carbon budgets through photosynthesis and respiration which, thanks to conservation laws and the flux-free condition at the surface, yields an integral representation of the POC flux. Using a large set of historical measurements of POC flux, we validate our new method against direct measurements using both sediment traps and thorium isotope imbalance measurements. We find that the deviation between our method and historical values is comparable to cross-measurement differences. Our technique offers a way to obtain POC flux from autonomous remote measurements, greatly reducing measurement costs relative to existing techniques.",
+      "published": "2026-12-01T17:33:07Z",
+      "updated": "2026-12-01T17:33:07Z",
+      "authors": [
+        "Radost Waszkiewicz",
+        "Jan Turczynowicz",
+        "Maciej Lisicki"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.flu-dyn",
+        "physics.ao-ph",
+        "physics.geo-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.02275",
+      "pdf": "https://arxiv.org/pdf/2612.02275v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-02T22:41:44.003344+00:00",
+      "version_changed": false,
+      "topics": [
+        "surface"
+      ],
+      "matches": {
+        "surface": [
+          "carbon cycle"
+        ]
+      },
+      "status": "excluded",
+      "reason": "当前研究范围外的候选，供管理员复核",
+      "tags": [
+        "海冰与表层 · Ice & surface"
+      ],
+      "method": "keyword",
+      "fit_score": 30,
+      "fit_matches": [],
+      "institutions": [],
+      "author_affiliations": [],
+      "affiliation_status": "unavailable",
+      "affiliation_source": "https://arxiv.org/html/2612.02275v1",
+      "intro_en": "Particulate organic carbon (POC) sinking to the depths of the ocean, also called marine snow, constitutes a downwards flux of carbon comparable in magnitude to anthropogenic CO\\textsubscript{2} emissions. Despite its critical importance to the Earth's carbon cycle significant uncertainty remains about both its magnitude and depth dependence.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-02",
+      "publication_date_source": "https://arxiv.org/abs/2612.02275v1",
+      "version_date": "2026-12-01T17:33:07+00:00"
+    },
+    {
       "id": "2611.41912",
       "version_id": "2611.41912v1",
       "title": "JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability in Kepler-12 b",
@@ -1227,11 +1634,11 @@
     },
     {
       "id": "2611.41859",
-      "version_id": "2611.41859v1",
+      "version_id": "2611.41859v2",
       "title": "Confirmation of 11 brown-dwarf companions to low-mass stars and an estimate of their intrinsic occurrence",
       "abstract": "Gaia astrometry has led to the identification of candidate substellar companions at AU-scale separations around late-type stars. By performing NIRPS/HARPS spectroscopy of 53 of these candidates, we have validated 11 as substellar companions and identified 37 as false positives, leaving 5 inconclusive cases. The false positives are unresolved binary stars for which the photocentre exhibits a low-amplitude, substellar-like astrometric signal because of the partial cancellation of the stars' oppositely-directed orbital motion. Combining these results with the literature, we perform a study of the intrinsic occurrence of substellar objects. After correcting for false positives and survey completeness, we infer an occurrence rate of $0.26^{+0.09}_{-0.07}\\%$ for $20$--$80$ $M_{\\rm Jup}$ companions with orbital periods of $100$--$1000$ days around $0.4$--$0.6$ $M_\\odot$ stars. Brown dwarf companions appear to be less common than giant planets around M dwarfs, with an occurrence rate comparable to estimates for Sun-like stars.",
       "published": "2026-11-30T18:43:29Z",
-      "updated": "2026-11-30T18:43:29Z",
+      "updated": "2026-12-01T18:59:10Z",
       "authors": [
         "Kamil K. Kalinowski",
         "Simon H. Albrecht",
@@ -1248,10 +1655,10 @@
         "astro-ph.EP"
       ],
       "url": "https://arxiv.org/abs/2611.41859",
-      "pdf": "https://arxiv.org/pdf/2611.41859v1",
+      "pdf": "https://arxiv.org/pdf/2611.41859v2",
       "source": "arXiv",
       "first_seen": "2026-12-01T17:21:17.662080+00:00",
-      "version_changed": false,
+      "version_changed": true,
       "topics": [],
       "matches": {},
       "status": "unmatched",
@@ -1328,14 +1735,14 @@
         }
       ],
       "affiliation_status": "verified",
-      "affiliation_source": "https://arxiv.org/html/2611.41859v1",
+      "affiliation_source": "https://arxiv.org/html/2611.41859v2",
       "intro_en": "Gaia astrometry has led to the identification of candidate substellar companions at AU-scale separations around late-type stars. By performing NIRPS/HARPS spectroscopy of 53 of these candidates, we have validated 11 as substellar companions and identified 37 as false positives, leaving 5 inconclusive cases.",
       "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
       "intro_kind": "abstract_excerpt",
       "intro_basis": "英文摘要节选",
       "publication_date": "2026-12-01",
-      "publication_date_source": "https://arxiv.org/abs/2611.41859v1",
-      "version_date": "2026-11-30T18:43:29+00:00"
+      "publication_date_source": "https://arxiv.org/abs/2611.41859v2",
+      "version_date": "2026-12-01T18:59:10+00:00"
     },
     {
       "id": "2611.41690",
@@ -27153,11 +27560,11 @@
     },
     {
       "id": "2611.03643",
-      "version_id": "2611.03643v1",
+      "version_id": "2611.03643v2",
       "title": "The Neptunian ridge through the lens of TESS",
-      "abstract": "The Neptunian desert and savanna are separated by a ridge, an overdensity at orbital periods of approximately 3-6 d identified with Kepler. Like the hot Jupiter pileup at larger radii, this feature has been linked to the accumulation of successful outcomes of high-eccentricity migration (HEM). We revisit the ridge independently using TESS occurrence posteriors for FGK main-sequence stars. We quantify its excess over adjacent regions and compare six occurrence profiles using leave-one-out cross-validation and Bayesian evidence. For planets with radii of approximately 5-8 $R_\\oplus$, the ridge has twice the occurrence density of the denser neighbouring region ($J=2.05^{+0.52}_{-0.44}$), with 99.9% posterior support (one-sided Gaussian equivalent of $3.1σ$). This contrast agrees with the discovery study and earlier Kepler occurrence measurements. Both predictive performance and Bayesian evidence strongly favour profiles peaking within the ridge over a single power law. The lognormal is preferred, suggesting a narrower inner wing and a more extended outer wing, although evidence for asymmetry remains weak. In the same period window, the analysis recovers the hot Jupiter pileup (approximately 10-16 $R_\\oplus$) with a contrast consistent with that of the ridge and excludes an analogous excess among sub-Neptunes (approximately 2-4 $R_\\oplus$) with $3.4σ$ posterior support. TESS thus provides an independent detection of the Neptunian ridge. Its possible asymmetry would be compatible with HEM, in which tidal disruption could produce a sharper inner edge and variations in circularisation efficiency a more gradual outer decline. Establishing whether the ridge has this shape requires more precise occurrence measurements, with PLATO's expected planet yield offering a promising opportunity to help unveil its morphology.",
+      "abstract": "The Neptunian desert and savanna are separated by a ridge, an overdensity at orbital periods of 3-6 d identified with Kepler. Together with the hot Jupiter pileup at larger radii, it has been linked to successful outcomes of high-eccentricity migration (HEM). We characterise the ridge independently using TESS occurrence posteriors for FGK main-sequence stars and compare its contrast with earlier Kepler estimates. We quantify its excess over both neighbouring regions and compare six occurrence profiles using leave-one-out cross-validation and Bayesian evidence. For planets with radii of 5-8 $R_\\oplus$, the ridge has twice the occurrence density of the denser neighbouring region, with 99.9% posterior support (one-sided Gaussian equivalent of $3.1σ$), in agreement with the discovery study and earlier Kepler occurrence works. Predictive performance and Bayesian evidence strongly favour profiles peaking within the ridge over a single power law. Both favour a lognormal, suggesting a narrower inner wing and a more extended outer wing, although evidence for asymmetry remains weak. In the same period window, TESS also recovers the hot Jupiter pileup (10-16 $R_\\oplus$) with a contrast consistent with that of the ridge and excludes an analogous excess among sub-Neptunes (2-4 $R_\\oplus$) with $3.4σ$ posterior support. TESS therefore independently detects the ridge. Its possible asymmetry would be compatible with HEM, in which tidal disruption could produce a sharper inner edge and variations in circularisation efficiency a more gradual outer decline. Establishing this shape requires more precise occurrence measurements, with PLATO's expected planet yield offering a promising opportunity to unveil its morphology.",
       "published": "2026-11-02T18:58:36Z",
-      "updated": "2026-11-02T18:58:36Z",
+      "updated": "2026-12-01T18:37:38Z",
       "authors": [
         "Amadeo Castro-González"
       ],
@@ -27166,10 +27573,10 @@
         "astro-ph.EP"
       ],
       "url": "https://arxiv.org/abs/2611.03643",
-      "pdf": "https://arxiv.org/pdf/2611.03643v1",
+      "pdf": "https://arxiv.org/pdf/2611.03643v2",
       "source": "arXiv",
       "first_seen": "2026-11-03T07:53:30.742448+00:00",
-      "version_changed": false,
+      "version_changed": true,
       "topics": [
         "orbital"
       ],
@@ -27185,7 +27592,7 @@
       "fit_score": 40,
       "fit_matches": [],
       "institutions": [
-        "Observatoire Astronomique de l’Université de Genève, Chemin Pegasi 51b, CH-1290 Versoix, Switzerland"
+        "Observatoire Astronomique de l’Université de Genève, Chemin Pegasi 51b, 1290 Versoix, Switzerland"
       ],
       "author_affiliations": [
         {
@@ -27195,14 +27602,14 @@
         }
       ],
       "affiliation_status": "verified",
-      "affiliation_source": "https://arxiv.org/html/2611.03643v1",
-      "intro_en": "The Neptunian desert and savanna are separated by a ridge, an overdensity at orbital periods of approximately 3-6 d identified with Kepler. Like the hot Jupiter pileup at larger radii, this feature has been linked to the accumulation of successful outcomes of high-eccentricity migration (HEM).",
+      "affiliation_source": "https://arxiv.org/html/2611.03643v2",
+      "intro_en": "The Neptunian desert and savanna are separated by a ridge, an overdensity at orbital periods of 3-6 d identified with Kepler. Together with the hot Jupiter pileup at larger radii, it has been linked to successful outcomes of high-eccentricity migration (HEM).",
       "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
       "intro_kind": "abstract_excerpt",
       "intro_basis": "英文摘要节选",
       "publication_date": "2026-11-03",
-      "publication_date_source": "https://arxiv.org/abs/2611.03643v1",
-      "version_date": "2026-11-02T18:58:36+00:00"
+      "publication_date_source": "https://arxiv.org/abs/2611.03643v2",
+      "version_date": "2026-12-01T18:37:38+00:00"
     },
     {
       "id": "2611.03613",
@@ -55345,6 +55752,45 @@
       "publication_date": "2026-10-06",
       "publication_date_source": "https://arxiv.org/abs/2610.07605v1",
       "version_date": "2026-10-06T01:47:30+00:00"
+    },
+    {
+      "id": "2610.07315",
+      "version_id": "2610.07315v4",
+      "title": "Equations of motion for dust particles in dust-collecting devices (Translated article from USSR Journal Otoplenie i Ventilyatsiya, No. 4 (1934): 27-29)",
+      "abstract": "Preface for the English Translation: While checking out early USSR journal articles for our literature search, we recently had tremendous difficulty acquiring this 1934 Klyachko original publication through our library systems. After obtaining and reading a scanned copy of it supplied by the Russian library in Moscow, we realized that relatively scarce citations of this work in the Western literature are often accompanied by inaccurate descriptions and comments, indicating that most Western authors might have gotten only second-hand knowledge about it and never seemed to have read the original article. Compared with various correlation formulas in the modern literature, the Klyachko 1934 formula for sphere drag in fluid flow appears to be the most elegant and cleanest one thus far. Therefore, we decided to make an effort to translate this historical work and publish it in the open literature to facilitate its accessibility to English readers worldwide.",
+      "published": "2026-10-05T19:52:03Z",
+      "updated": "2026-12-01T18:54:52Z",
+      "authors": [
+        "L. S. Klyachko"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.flu-dyn"
+      ],
+      "url": "https://arxiv.org/abs/2610.07315",
+      "pdf": "https://arxiv.org/pdf/2610.07315v4",
+      "source": "arXiv",
+      "first_seen": "2026-12-02T22:41:44.003344+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [],
+      "author_affiliations": [],
+      "affiliation_status": "unavailable",
+      "affiliation_source": "https://arxiv.org/html/2610.07315v4",
+      "intro_en": "Preface for the English Translation: While checking out early USSR journal articles for our literature search, we recently had tremendous difficulty acquiring this 1934 Klyachko original publication through our library systems. After obtaining and reading a scanned copy of it supplied by the Russian library in Moscow, we realized that relatively scarce citations of this work in the Western literature are often accompanied by inaccurate descriptions and comments, indicating that most Western authors might have gotten only second-hand knowledge about it and never seemed to have read the original article.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-10-06",
+      "publication_date_source": "https://arxiv.org/abs/2610.07315v4",
+      "version_date": "2026-12-01T18:54:52+00:00"
     },
     {
       "id": "2610.07305",
