@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T17:33:27.955571+00:00",
+  "generated_at": "2026-12-02T02:05:22.669268+00:00",
   "ai_enabled": false,
   "sources": {
     "astro-ph.EP": {
@@ -260,12 +260,12 @@
       "name": "Exoplanet.eu bibliography",
       "url": "https://exoplanet.eu/bibliography/all/",
       "status": "ok",
-      "last_attempt": "2026-12-02T01:21:49.265563+08:00",
-      "last_success": "2026-12-02T01:21:49.265563+08:00",
+      "last_attempt": "2026-12-02T10:04:06.028254+08:00",
+      "last_success": "2026-12-02T10:04:06.028254+08:00",
       "coverage_since": "2026-09-25",
-      "pages_checked": 4,
-      "fetched": 40,
-      "retained": 5,
+      "pages_checked": 1,
+      "fetched": 0,
+      "retained": 0,
       "method": "daily incremental bibliography page scan; candidate-only"
     }
   },
@@ -18315,7 +18315,8 @@
         "系外行星观测表征"
       ],
       "institutions": [
-        "Department of Physics, Indian Institute of Technology Kanpur, Kanpur 208016, India."
+        "Department of Physics, Indian Institute of Technology Kanpur, Kanpur 208016, India.",
+        "Department of Physics, Indian Institute of Technology Kanpur , Kanpur 208016 ,"
       ],
       "author_affiliations": [
         {
@@ -18329,6 +18330,20 @@
             "Department of Physics, Indian Institute of Technology Kanpur, Kanpur 208016, India."
           ],
           "orcid": null
+        },
+        {
+          "name": "K Arnav",
+          "institutions": [
+            "Department of Physics, Indian Institute of Technology Kanpur , Kanpur 208016 ,"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Gopal Hazra",
+          "institutions": [
+            "Department of Physics, Indian Institute of Technology Kanpur , Kanpur 208016 ,"
+          ],
+          "orcid": "https://orcid.org/0000-0001-5388-1233"
         }
       ],
       "affiliation_status": "verified",
@@ -18353,19 +18368,19 @@
           "affiliation_source": "https://arxiv.org/html/2606.18100v2"
         },
         {
-          "id": "exoplanet-bib:32560",
-          "source": "exoplanet.eu",
-          "journal": "MNRAS",
+          "id": "doi:10.1093/mnras/stag2126",
+          "source": "journal",
+          "journal": "Monthly Notices of the Royal Astronomical Society",
           "journal_id": null,
-          "title": "Effect of tidal gravity and planetary rotation on the retrieved atmospheric abundances of close-in exoplanets Confirmation of 11 brown-dwarf companions to low-mass stars and an estimate of their intrinsic occurrence JWST Observations of the Metal-poor T Dwarf WISEA J155349.96+693355.2: The First Brown Dwarf Associated with the Gaia-Enceladus Milky Way Substructure Small collisions, big impact: the sensitivity of atmospheric temperatures to collision-induced absorption",
-          "url": "https://doi.org/10.1093/mnras/stag2133",
-          "doi": "10.1093/mnras/stag2133",
-          "version_id": "exoplanet-bib:32560",
-          "first_seen": "2026-12-02T01:21:49.265563+08:00",
-          "publication_date": "2026",
+          "title": "Effect of tidal gravity and planetary rotation on the retrieved atmospheric abundances of close-in exoplanets",
+          "url": "https://doi.org/10.1093/mnras/stag2126",
+          "doi": "10.1093/mnras/stag2126",
+          "version_id": "doi:10.1093/mnras/stag2126",
+          "first_seen": "2026-12-01T18:11:29.707612+00:00",
+          "publication_date": "2026-11-06",
           "version_date": null,
-          "metadata_source": "https://exoplanet.eu/bibliography/all/#publication_32560",
-          "affiliation_source": null
+          "metadata_source": "https://api.crossref.org/works/10.1093%2Fmnras%2Fstag2126",
+          "affiliation_source": "https://api.crossref.org/works/10.1093%2Fmnras%2Fstag2126"
         }
       ],
       "match_basis": [
@@ -18373,13 +18388,13 @@
       ],
       "source_types": [
         "arXiv",
-        "exoplanet.eu"
+        "journal"
       ],
       "journals": [
-        "MNRAS"
+        "Monthly Notices of the Royal Astronomical Society"
       ],
       "source_groups": [
-        "exoplanet bibliography"
+        "astronomy"
       ],
       "intake_kind": "recent"
     },
@@ -46570,7 +46585,7 @@
   "merged_count": 41,
   "daily_brief": {
     "date": "2026-12-02",
-    "built_at": "2026-12-01T17:33:27.955733+00:00",
+    "built_at": "2026-12-02T02:05:22.669374+00:00",
     "review_basis": "Automated rule screening; reading review is recorded separately.",
     "new_count": 3,
     "recent_ids": [

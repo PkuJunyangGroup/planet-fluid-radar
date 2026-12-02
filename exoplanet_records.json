@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-02T01:21:49.265563+08:00",
+  "generated_at": "2026-12-02T10:04:06.028254+08:00",
   "sources": {
     "exoplanet.eu": {
       "name": "Exoplanet.eu bibliography",
       "url": "https://exoplanet.eu/bibliography/all/",
       "status": "ok",
-      "last_attempt": "2026-12-02T01:21:49.265563+08:00",
-      "last_success": "2026-12-02T01:21:49.265563+08:00",
+      "last_attempt": "2026-12-02T10:04:06.028254+08:00",
+      "last_success": "2026-12-02T10:04:06.028254+08:00",
       "coverage_since": "2026-09-25",
-      "pages_checked": 4,
-      "fetched": 40,
-      "retained": 5,
+      "pages_checked": 1,
+      "fetched": 0,
+      "retained": 0,
       "method": "daily incremental bibliography page scan; candidate-only"
     }
   },
@@ -164,6 +164,88 @@
       "method": "keyword",
       "fit_score": 42,
       "fit_matches": []
+    },
+    {
+      "id": "doi:10.1093/mnras/stag2126",
+      "doi": "10.1093/mnras/stag2126",
+      "version_id": "doi:10.1093/mnras/stag2126",
+      "title": "Effect of tidal gravity and planetary rotation on the retrieved atmospheric abundances of close-in exoplanets",
+      "abstract": "ABSTRACT Most modern atmospheric retrievals adopt the simplifying assumption that the planetary atmosphere endures no planetary rotation and stellar tidal effect. However, for tidally locked close-in exoplanets, the gravitational influence of the host star and the rapid rotation of the planet can significantly modify the effective gravity, leading to changes in the atmospheric scale height and mixing ratios of molecular abundances. In this work, we develop a combined framework to include these rotation and tidal effects into a forward and retrieval model to study how they affect the molecular abundances of close-in exoplanets. We specifically apply our model to the planet WASP-12b, observed with Hubble Space Telescope, and WASP-121b, observed with James Webb Space Telescope, and investigate how atmospheric retrieval parameters change when tidal and centrifugal corrections to gravity are included. The forward model calculation for strongly affected gravity in WASP-12b shows an increment in transit depth in the range of 300–600 ppm for major molecules, whereas for WASP-121b with relatively less gravity reduction shows variations of 60–140 ppm. The atmospheric retrievals for both planets with and without effective gravity corrections show differences in the retrieved molecular abundances. To validate the detectability of these gravity-induced changes, we perform synthetic injection-recovery experiments over a broad wavelength range, which show statistically significant shifts in the retrieved atmospheric parameters for simple atmospheric compositions, while more complex atmospheric compositions exhibit smaller changes due to increased retrieval degeneracies. Finally, we investigate the robustness of these results using non-isothermal P–T (pressure–temperature) profiles and cloudy atmospheric models, and find that the inferred trends remain qualitatively consistent.",
+      "authors": [
+        "K Arnav",
+        "Gopal Hazra"
+      ],
+      "author_affiliations": [
+        {
+          "name": "K Arnav",
+          "institutions": [
+            "Department of Physics, Indian Institute of Technology Kanpur , Kanpur 208016 ,"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Gopal Hazra",
+          "institutions": [
+            "Department of Physics, Indian Institute of Technology Kanpur , Kanpur 208016 ,"
+          ],
+          "orcid": "https://orcid.org/0000-0001-5388-1233"
+        }
+      ],
+      "institutions": [
+        "Department of Physics, Indian Institute of Technology Kanpur , Kanpur 208016 ,"
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://api.crossref.org/works/10.1093%2Fmnras%2Fstag2126",
+      "source": "journal",
+      "journal": "Monthly Notices of the Royal Astronomical Society",
+      "journal_id": null,
+      "source_group": "astronomy",
+      "categories": [],
+      "url": "https://doi.org/10.1093/mnras/stag2126",
+      "published": "2026-11-06",
+      "publication_date": "2026-11-06",
+      "publication_date_source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2126/9017891",
+      "date_kind": "journal",
+      "first_seen": "2026-12-01T18:11:29.707612+00:00",
+      "updated": "2026-11-30T03:05:46Z",
+      "metadata_source": "https://api.crossref.org/works/10.1093%2Fmnras%2Fstag2126",
+      "relations": {
+        "preprint": [
+          {
+            "id": "https://arxiv.org/abs/2606.18100"
+          }
+        ]
+      },
+      "metadata_limited": false,
+      "publication_dates": {
+        "published-online": "2026-11-06",
+        "published-print": "2026-11-23"
+      },
+      "topics": [
+        "planetary",
+        "models"
+      ],
+      "matches": {
+        "planetary": [
+          "planetary atmosphere",
+          "tidally locked"
+        ],
+        "models": [
+          "atmospheric model"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：planetary atmosphere、tidally locked、atmospheric model",
+      "tags": [
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 63,
+      "fit_matches": [
+        "行星大气与辐射",
+        "行星气候与模式"
+      ],
+      "source_discovery": "https://exoplanet.eu/bibliography/all/#publication_32560"
     },
     {
       "id": "exoplanet-bib:33527",
@@ -3174,88 +3256,6 @@
         "行星轨道与演化",
         "系外行星观测表征"
       ]
-    },
-    {
-      "id": "doi:10.1093/mnras/stag2126",
-      "doi": "10.1093/mnras/stag2126",
-      "version_id": "doi:10.1093/mnras/stag2126",
-      "title": "Effect of tidal gravity and planetary rotation on the retrieved atmospheric abundances of close-in exoplanets",
-      "abstract": "ABSTRACT Most modern atmospheric retrievals adopt the simplifying assumption that the planetary atmosphere endures no planetary rotation and stellar tidal effect. However, for tidally locked close-in exoplanets, the gravitational influence of the host star and the rapid rotation of the planet can significantly modify the effective gravity, leading to changes in the atmospheric scale height and mixing ratios of molecular abundances. In this work, we develop a combined framework to include these rotation and tidal effects into a forward and retrieval model to study how they affect the molecular abundances of close-in exoplanets. We specifically apply our model to the planet WASP-12b, observed with Hubble Space Telescope, and WASP-121b, observed with James Webb Space Telescope, and investigate how atmospheric retrieval parameters change when tidal and centrifugal corrections to gravity are included. The forward model calculation for strongly affected gravity in WASP-12b shows an increment in transit depth in the range of 300–600 ppm for major molecules, whereas for WASP-121b with relatively less gravity reduction shows variations of 60–140 ppm. The atmospheric retrievals for both planets with and without effective gravity corrections show differences in the retrieved molecular abundances. To validate the detectability of these gravity-induced changes, we perform synthetic injection-recovery experiments over a broad wavelength range, which show statistically significant shifts in the retrieved atmospheric parameters for simple atmospheric compositions, while more complex atmospheric compositions exhibit smaller changes due to increased retrieval degeneracies. Finally, we investigate the robustness of these results using non-isothermal P–T (pressure–temperature) profiles and cloudy atmospheric models, and find that the inferred trends remain qualitatively consistent.",
-      "authors": [
-        "K Arnav",
-        "Gopal Hazra"
-      ],
-      "author_affiliations": [
-        {
-          "name": "K Arnav",
-          "institutions": [
-            "Department of Physics, Indian Institute of Technology Kanpur , Kanpur 208016 ,"
-          ],
-          "orcid": null
-        },
-        {
-          "name": "Gopal Hazra",
-          "institutions": [
-            "Department of Physics, Indian Institute of Technology Kanpur , Kanpur 208016 ,"
-          ],
-          "orcid": "https://orcid.org/0000-0001-5388-1233"
-        }
-      ],
-      "institutions": [
-        "Department of Physics, Indian Institute of Technology Kanpur , Kanpur 208016 ,"
-      ],
-      "affiliation_status": "verified",
-      "affiliation_source": "https://api.crossref.org/works/10.1093%2Fmnras%2Fstag2126",
-      "source": "journal",
-      "journal": "Monthly Notices of the Royal Astronomical Society",
-      "journal_id": null,
-      "source_group": "astronomy",
-      "categories": [],
-      "url": "https://doi.org/10.1093/mnras/stag2126",
-      "published": "2026-11-06",
-      "publication_date": "2026-11-06",
-      "publication_date_source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2126/9017891",
-      "date_kind": "journal",
-      "first_seen": "2026-12-01T18:11:29.707612+00:00",
-      "updated": "2026-11-30T03:05:46Z",
-      "metadata_source": "https://api.crossref.org/works/10.1093%2Fmnras%2Fstag2126",
-      "relations": {
-        "preprint": [
-          {
-            "id": "https://arxiv.org/abs/2606.18100"
-          }
-        ]
-      },
-      "metadata_limited": false,
-      "publication_dates": {
-        "published-online": "2026-11-06",
-        "published-print": "2026-11-23"
-      },
-      "topics": [
-        "planetary",
-        "models"
-      ],
-      "matches": {
-        "planetary": [
-          "planetary atmosphere",
-          "tidally locked"
-        ],
-        "models": [
-          "atmospheric model"
-        ]
-      },
-      "status": "candidate",
-      "reason": "关联线索：planetary atmosphere、tidally locked、atmospheric model",
-      "tags": [
-        "反演与数值方法 · Inverse & numerical methods"
-      ],
-      "method": "keyword",
-      "fit_score": 63,
-      "fit_matches": [
-        "行星大气与辐射",
-        "行星气候与模式"
-      ],
-      "source_discovery": "https://exoplanet.eu/bibliography/all/#publication_32560"
     }
   ]
 }
