@@ -1,20 +1,228 @@
 {
-  "generated_at": "2026-12-05T17:00:00.072276+08:00",
+  "generated_at": "2026-12-06T10:01:58.196322+08:00",
   "sources": {
     "exoplanet.eu": {
       "name": "Exoplanet.eu bibliography",
       "url": "https://exoplanet.eu/bibliography/all/",
       "status": "ok",
-      "last_attempt": "2026-12-05T17:00:00.072276+08:00",
-      "last_success": "2026-12-05T17:00:00.072276+08:00",
+      "last_attempt": "2026-12-06T10:01:58.196322+08:00",
+      "last_success": "2026-12-06T10:01:58.196322+08:00",
       "coverage_since": "2026-09-25",
-      "pages_checked": 2,
-      "fetched": 1,
-      "retained": 0,
+      "pages_checked": 3,
+      "fetched": 32,
+      "retained": 5,
       "method": "daily incremental bibliography page scan; candidate-only"
     }
   },
   "papers": [
+    {
+      "id": "exoplanet-bib:33601",
+      "version_id": "exoplanet-bib:33601",
+      "exoplanet_id": "33601",
+      "title": "Resolving inhomogeneous hot and ultra-hot Jupiter atmospheres with ANDES: Insights from simulated ELT observations",
+      "abstract": "",
+      "authors": [
+        "SANCHEZ-LOPEZ A.",
+        "PALLE E.",
+        "MILLAN A."
+      ],
+      "source": "exoplanet.eu",
+      "source_group": "exoplanet bibliography",
+      "journal": "Astron. & Astrophys.",
+      "url": "https://doi.org/10.1051/0004-6361/202661066",
+      "doi": "10.1051/0004-6361/202661066",
+      "publication_date": "2026",
+      "published": "2026",
+      "publication_date_source": "Exoplanet.eu bibliography",
+      "date_kind": "bibliography",
+      "first_seen": "2026-12-06T10:01:58.196322+08:00",
+      "updated": "2026-12-05",
+      "metadata_source": "https://exoplanet.eu/bibliography/all/#publication_33601",
+      "affiliation_status": "unavailable",
+      "metadata_limited": true,
+      "categories": [],
+      "exoplanet_update_date": "2026-12-05",
+      "topics": [
+        "planetary"
+      ],
+      "matches": {
+        "planetary": [
+          "hot jupiter"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：hot jupiter",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 42,
+      "fit_matches": []
+    },
+    {
+      "id": "exoplanet-bib:33593",
+      "version_id": "exoplanet-bib:33593",
+      "exoplanet_id": "33593",
+      "title": "Transit timing variations and a fourth sub-Neptune in the near-resonant system TOI-125",
+      "abstract": "",
+      "authors": [
+        "NAPONIELLO L.",
+        "LEONARDI P.",
+        "PICHIERRI G.",
+        "VALATSOU M.",
+        "DAMASSO M."
+      ],
+      "source": "exoplanet.eu",
+      "source_group": "exoplanet bibliography",
+      "journal": "Astron. & Astrophys.",
+      "url": "https://doi.org/10.48550/arXiv.2612.02068 ",
+      "doi": null,
+      "publication_date": "2026",
+      "published": "2026",
+      "publication_date_source": "Exoplanet.eu bibliography",
+      "date_kind": "bibliography",
+      "first_seen": "2026-12-06T10:01:58.196322+08:00",
+      "updated": "2026-12-05",
+      "metadata_source": "https://exoplanet.eu/bibliography/all/#publication_33593",
+      "affiliation_status": "unavailable",
+      "metadata_limited": true,
+      "categories": [],
+      "exoplanet_update_date": "2026-12-05",
+      "relations": {
+        "preprint": [
+          {
+            "id": "https://arxiv.org/abs/2612.02068"
+          }
+        ]
+      },
+      "arxiv_id": "2612.02068",
+      "topics": [
+        "detection",
+        "orbital"
+      ],
+      "matches": {
+        "detection": [
+          "transit timing"
+        ],
+        "orbital": [
+          "transit timing variations"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：transit timing、transit timing variations",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 46,
+      "fit_matches": []
+    },
+    {
+      "id": "exoplanet-bib:33591",
+      "version_id": "exoplanet-bib:33591",
+      "exoplanet_id": "33591",
+      "title": "Global N-body simulations of circumbinary planet formation around Kepler-16 and -34 analogues II: Exploring the planetesimal accretion scenario",
+      "abstract": "",
+      "authors": [
+        "COLEMAN G.",
+        "NELSON R.",
+        "TRIAUD A."
+      ],
+      "source": "exoplanet.eu",
+      "source_group": "exoplanet bibliography",
+      "journal": "MNRAS",
+      "url": "https://doi.org/10.48550/arXiv.2612.02214",
+      "doi": null,
+      "publication_date": "2026",
+      "published": "2026",
+      "publication_date_source": "Exoplanet.eu bibliography",
+      "date_kind": "bibliography",
+      "first_seen": "2026-12-06T10:01:58.196322+08:00",
+      "updated": "2026-12-05",
+      "metadata_source": "https://exoplanet.eu/bibliography/all/#publication_33591",
+      "affiliation_status": "unavailable",
+      "metadata_limited": true,
+      "categories": [],
+      "exoplanet_update_date": "2026-12-05",
+      "relations": {
+        "preprint": [
+          {
+            "id": "https://arxiv.org/abs/2612.02214"
+          }
+        ]
+      },
+      "arxiv_id": "2612.02214",
+      "topics": [
+        "orbital",
+        "evolution"
+      ],
+      "matches": {
+        "orbital": [
+          "n-body"
+        ],
+        "evolution": [
+          "planet formation",
+          "planetesimal"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：n-body、planet formation、planetesimal",
+      "tags": [
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 44,
+      "fit_matches": []
+    },
+    {
+      "id": "exoplanet-bib:33586",
+      "version_id": "exoplanet-bib:33586",
+      "exoplanet_id": "33586",
+      "title": "High-Resolution Spectroscopy of the Ultra-Hot Jupiter TOI-1518b with SPIRou/CFHT: Detections of Refractory and Volatile Species in the Dayside Atmosphere",
+      "abstract": "",
+      "authors": [],
+      "source": "exoplanet.eu",
+      "source_group": "exoplanet bibliography",
+      "journal": "",
+      "url": "https://doi.org/10.48550/arXiv.2612.02757",
+      "doi": null,
+      "publication_date": "2026",
+      "published": "2026",
+      "publication_date_source": "Exoplanet.eu bibliography",
+      "date_kind": "bibliography",
+      "first_seen": "2026-12-06T10:01:58.196322+08:00",
+      "updated": "2026-12-05",
+      "metadata_source": "https://exoplanet.eu/bibliography/all/#publication_33586",
+      "affiliation_status": "unavailable",
+      "metadata_limited": true,
+      "categories": [],
+      "exoplanet_update_date": "2026-12-05",
+      "relations": {
+        "preprint": [
+          {
+            "id": "https://arxiv.org/abs/2612.02757"
+          }
+        ]
+      },
+      "arxiv_id": "2612.02757",
+      "topics": [
+        "planetary",
+        "evolution"
+      ],
+      "matches": {
+        "planetary": [
+          "hot jupiter"
+        ],
+        "evolution": [
+          "volatile"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：hot jupiter、volatile",
+      "tags": [
+        "光谱与相曲线 · Spectra & phase curves",
+        "岩浆与挥发分 · Magma & volatiles"
+      ],
+      "method": "keyword",
+      "fit_score": 46,
+      "fit_matches": []
+    },
     {
       "id": "exoplanet-bib:33570",
       "version_id": "exoplanet-bib:33570",
@@ -1831,19 +2039,19 @@
       "source": "exoplanet.eu",
       "source_group": "exoplanet bibliography",
       "journal": "ApJ",
-      "url": "https://doi.org/10.48550/arXiv.2610.21117 ",
-      "doi": null,
+      "url": "https://dx.doi.org/10.3847/1538-4357/aeb53f ",
+      "doi": "10.3847/1538-4357/aeb53f",
       "publication_date": "2026",
       "published": "2026",
       "publication_date_source": "Exoplanet.eu bibliography",
       "date_kind": "bibliography",
       "first_seen": "2026-10-17T09:37:04.435580+08:00",
-      "updated": "2026-10-16",
+      "updated": "2026-12-05",
       "metadata_source": "https://exoplanet.eu/bibliography/all/#publication_33280",
       "affiliation_status": "unavailable",
       "metadata_limited": true,
       "categories": [],
-      "exoplanet_update_date": "2026-10-16",
+      "exoplanet_update_date": "2026-12-05",
       "relations": {
         "preprint": [
           {
