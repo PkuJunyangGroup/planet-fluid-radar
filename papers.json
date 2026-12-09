@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-08T11:50:36.845907+00:00",
+  "generated_at": "2026-12-09T12:43:37.477160+00:00",
   "ai_enabled": false,
   "sources": {
     "astro-ph.EP": {
-      "last_attempt": "2026-12-08T11:50:36.845907+00:00",
-      "last_success": "2026-12-08T11:50:36.845907+00:00",
+      "last_attempt": "2026-12-09T12:43:37.477160+00:00",
+      "last_success": "2026-12-09T12:43:37.477160+00:00",
       "status": "ok",
       "fetched": 9
     },
     "physics.ao-ph": {
-      "last_attempt": "2026-12-08T11:50:36.845907+00:00",
-      "last_success": "2026-12-08T11:50:36.845907+00:00",
+      "last_attempt": "2026-12-09T12:43:37.477160+00:00",
+      "last_success": "2026-12-09T12:43:37.477160+00:00",
       "status": "ok",
-      "fetched": 11
+      "fetched": 3
     },
     "physics.geo-ph": {
-      "last_attempt": "2026-12-08T11:50:36.845907+00:00",
-      "last_success": "2026-12-08T11:50:36.845907+00:00",
+      "last_attempt": "2026-12-09T12:43:37.477160+00:00",
+      "last_success": "2026-12-09T12:43:37.477160+00:00",
       "status": "ok",
-      "fetched": 4
+      "fetched": 3
     },
     "physics.flu-dyn": {
-      "last_attempt": "2026-12-08T11:50:36.845907+00:00",
-      "last_success": "2026-12-08T11:50:36.845907+00:00",
+      "last_attempt": "2026-12-09T12:43:37.477160+00:00",
+      "last_success": "2026-12-09T12:43:37.477160+00:00",
       "status": "ok",
-      "fetched": 14
+      "fetched": 5
     }
   },
   "topics": [
@@ -814,6 +814,1461 @@
   "repository": "https://github.com/PkuJunyangGroup/planet-fluid-radar",
   "papers": [
     {
+      "id": "2612.13635",
+      "version_id": "2612.13635v1",
+      "title": "Giants in Motion: Dynamic Percolation and Broadcasting in Interacting Mobile Geometric Graphs",
+      "abstract": "How does information spread through a dynamic network of moving particles? We study this question for a system of $N$ interacting diffusions on a compact $d$-dimensional Riemannian manifold of unit volume without boundary, with $d\\ge2$. The particles start from independent uniform locations and evolve with independent Brownian noise and bounded drifts that may depend on the history of the entire system. At each time, two particles are joined by an edge if their geodesic distance is at most $r_N$, and a message travels through connected components in the system. Versions of this model have been studied under the name mobile geometric graphs. Our general setting is motivated by attention mechanisms in noisy transformers and the stability of orbital networks in low Earth orbit. In the thermodynamic regime $Nr_N^d\\toλ$, we show that the static continuum percolation threshold separates two time scales for broadcast. Above the threshold, a message from a single source reaches every particle within $O(r_N^2\\log N(\\log\\log N)^2)$ time with high probability. Below the threshold, full broadcast requires at least order $r_N$ time with high probability, a polynomially longer time scale. We also establish several results of independent interest for these mobile geometric graphs. We prove uniform-in-time concentration of the size of the supercritical giant component and obtain tail bounds for the detection time, when the source first encounters another particle, and the percolation time, when it first encounters the giant component. We also provide bounds on the time required for the message to reach a $1-o(1)$ fraction of the particles.",
+      "published": "2026-12-08T18:23:20Z",
+      "updated": "2026-12-08T18:23:20Z",
+      "authors": [
+        "Eashvar Srinivasan",
+        "Souvik Dhara",
+        "Harsha Honnappa"
+      ],
+      "doi": "",
+      "categories": [
+        "math.PR",
+        "astro-ph.EP",
+        "stat.ML"
+      ],
+      "url": "https://arxiv.org/abs/2612.13635",
+      "pdf": "https://arxiv.org/pdf/2612.13635v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-09T12:43:37.477160+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "行星科学拓展阅读",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [],
+      "author_affiliations": [
+        {
+          "name": "Eashvar Srinivasan",
+          "institutions": [],
+          "orcid": null
+        },
+        {
+          "name": "Souvik Dhara",
+          "institutions": [],
+          "orcid": null
+        },
+        {
+          "name": "and",
+          "institutions": [],
+          "orcid": null
+        },
+        {
+          "name": "Harsha Honnappa",
+          "institutions": [],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "unavailable",
+      "affiliation_source": "https://arxiv.org/html/2612.13635v1",
+      "intro_en": "How does information spread through a dynamic network of moving particles? We study this question for a system of $N$ interacting diffusions on a compact $d$-dimensional Riemannian manifold of unit volume without boundary, with $d\\ge2$.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-09",
+      "publication_date_source": "https://arxiv.org/abs/2612.13635v1",
+      "version_date": "2026-12-08T18:23:20+00:00"
+    },
+    {
+      "id": "2612.13594",
+      "version_id": "2612.13594v1",
+      "title": "LeaRes: Agentic Airway Flow Simulation at Population Scale",
+      "abstract": "Patient-specific simulation of airway flow could inform the pulmonological assessment of ventilation and the design of inhaled therapies, but it has stayed in specialist laboratories because every step from a clinical scan to a simulation needs expert work. We present LeaRes, a cloud platform in which the analysis is requested in ordinary language and the case is carried from computed-tomography (CT) intake through segmentation, reconstruction, simulation and reporting, with an automatic check after each stage. The flow engine is a lattice Boltzmann solver on Cartesian voxel grids, which need no manual meshing. On the SimInhale benchmark it agreed with a published unsteady Reynolds-averaged solution along three measurement paths and on six planes. The pipeline was then run in batch on 46 routine clinical CT scans: the checks accepted 45 reconstructions, whose distal trees were regularised automatically to 30-120 outlets each, and the cohort was simulated at 15 and 30 litres per minute. Airway calibres decreased at the rate of the Weibel cast through the fifth generation and levelled off from the seventh, as in independent in vivo CT measurements. Doubling the flow rate raised the pressure drop by a factor of 3.8 (cohort median); the resistances of the truncated trees, 1.0 and 1.9 cmH$_2$O/(L/s), are not whole-airway resistances, and on one geometry halving the grid spacing lowered the pressure drop by 38%, so the absolute values are upper estimates. The friction factor followed a power law in Reynolds number, two to three times the Poiseuille value at a Reynolds number of 100 and at the level, though not the slope, of the estimate of Pedley and co-workers. At 30 litres per minute the turbulent kinetic energy in the mid generations differed by an order of magnitude between patients, a variability that a single idealised geometry cannot show.",
+      "published": "2026-12-08T17:52:04Z",
+      "updated": "2026-12-08T17:52:04Z",
+      "authors": [
+        "Thomas Sharp",
+        "Manash Pratim Borthakur",
+        "Fabio Sterpone",
+        "Simone Melchionna"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.med-ph",
+        "physics.comp-ph",
+        "physics.flu-dyn"
+      ],
+      "url": "https://arxiv.org/abs/2612.13594",
+      "pdf": "https://arxiv.org/pdf/2612.13594v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-09T12:43:37.477160+00:00",
+      "version_changed": false,
+      "topics": [
+        "methods"
+      ],
+      "matches": {
+        "methods": [
+          "boltzmann"
+        ]
+      },
+      "status": "excluded",
+      "reason": "当前研究范围外的候选，供管理员复核",
+      "tags": [
+        "云与辐射 · Clouds & radiation",
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 20,
+      "fit_matches": [],
+      "institutions": [
+        "MedLea Srl, Via A. Poliziano 76, 00184 Rome, Italy",
+        "Université Paris Cité, CNRS, Laboratoire de Biochimie Théorique, 13 rue Pierre et Marie Curie, F-75005 Paris, France",
+        "Istituto per le Applicazioni del Calcolo “M. Picone”, Consiglio Nazionale delle Ricerche, Via dei Taurini 19, 00185 Rome, Italy"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Thomas Sharp",
+          "institutions": [
+            "MedLea Srl, Via A. Poliziano 76, 00184 Rome, Italy"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Manash Pratim Borthakur",
+          "institutions": [
+            "MedLea Srl, Via A. Poliziano 76, 00184 Rome, Italy"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Fabio Sterpone",
+          "institutions": [
+            "Université Paris Cité, CNRS, Laboratoire de Biochimie Théorique, 13 rue Pierre et Marie Curie, F-75005 Paris, France"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Simone Melchionna",
+          "institutions": [
+            "MedLea Srl, Via A. Poliziano 76, 00184 Rome, Italy",
+            "Istituto per le Applicazioni del Calcolo “M. Picone”, Consiglio Nazionale delle Ricerche, Via dei Taurini 19, 00185 Rome, Italy"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.13594v1",
+      "intro_en": "Patient-specific simulation of airway flow could inform the pulmonological assessment of ventilation and the design of inhaled therapies, but it has stayed in specialist laboratories because every step from a clinical scan to a simulation needs expert work. We present LeaRes, a cloud platform in which the analysis is requested in ordinary language and the case is carried from computed-tomography (CT) intake through segmentation, reconstruction, simulation and reporting, with an automatic check after each stage.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-09",
+      "publication_date_source": "https://arxiv.org/abs/2612.13594v1",
+      "version_date": "2026-12-08T17:52:04+00:00"
+    },
+    {
+      "id": "2612.13574",
+      "version_id": "2612.13574v1",
+      "title": "Atmospheric blocking steers atmospheric rivers poleward and fuels polar warm extremes",
+      "abstract": "Atmospheric blocking reorganizes heat and moisture transport across the extratropics, yet how it redirects atmospheric rivers (ARs) and shapes high-latitude temperature extremes remains poorly understood. Using ERA5 and a global AR catalog for 1979-2019, we investigate blocking-related AR and temperature variability across both hemispheres and seasons. Blocking systematically shifts AR occurrence poleward, increasing its frequency by more than 50% poleward of major blocking regions while decreasing it by more than 50% equatorward. As blocks develop, zonally integrated poleward moist static energy transport strengthens, with winter increases exceeding 0.5 PW. AR occurrence peaks near blocking maturity on the poleward flank, while surface warming peaks later and persists into decay. In both hemispheres during winter, warming exceeds 4 K, and the 99th-percentile warm extremes occur more than four times as frequently as climatology. Across individual blocking events, accumulated AR-blocking overlap is consistently correlated with accumulated poleward-sector warming (r = 0.53-0.63). Events with greater AR overlap exhibit stronger and more persistent warming, with mean peak anomalies reaching approximately 6 K in both hemispheres. Our findings identify blocking-AR interactions as a key link between midlatitude circulation and polar warm extremes.",
+      "published": "2026-12-08T17:40:01Z",
+      "updated": "2026-12-08T17:40:01Z",
+      "authors": [
+        "Yuan-Bing Zhao",
+        "Lei Wang",
+        "Michael Battalio"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.ao-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.13574",
+      "pdf": "https://arxiv.org/pdf/2612.13574v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-09T12:43:37.477160+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [
+        "环流与波动 · Circulation & waves",
+        "海冰与表层 · Ice & surface"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [],
+      "author_affiliations": [],
+      "affiliation_status": "unavailable",
+      "affiliation_source": "https://arxiv.org/html/2612.13574v1",
+      "intro_en": "Atmospheric blocking reorganizes heat and moisture transport across the extratropics, yet how it redirects atmospheric rivers (ARs) and shapes high-latitude temperature extremes remains poorly understood. Using ERA5 and a global AR catalog for 1979-2019, we investigate blocking-related AR and temperature variability across both hemispheres and seasons.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-09",
+      "publication_date_source": "https://arxiv.org/abs/2612.13574v1",
+      "version_date": "2026-12-08T17:40:01+00:00"
+    },
+    {
+      "id": "2612.13537",
+      "version_id": "2612.13537v1",
+      "title": "Quantum convection",
+      "abstract": "A model of quantum particles in a classical flow field is proposed. The quantum particles are considered as non-relativistic, so that Schrödinger's equation is employed including an advection term that aims to model their interaction with a classical velocity field. The theoretical scheme serves to describe quantum motion driven by an underlying fluid. Convection-diffusion is usually approached as an entirely classical process. The scheme suggested in this paper is a novel view on a widely investigated class of diffusion processes, where the quantum behaviour underpins departures from the classical description. A fairly simple example regarding quantum convection in a plane Couette flow is examined in details.",
+      "published": "2026-12-08T17:16:53Z",
+      "updated": "2026-12-08T17:16:53Z",
+      "authors": [
+        "A. Barletta"
+      ],
+      "doi": "",
+      "categories": [
+        "quant-ph",
+        "physics.flu-dyn"
+      ],
+      "url": "https://arxiv.org/abs/2612.13537",
+      "pdf": "https://arxiv.org/pdf/2612.13537v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-09T12:43:37.477160+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [
+        "流体与不稳定性 · Fluid dynamics"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [],
+      "author_affiliations": [
+        {
+          "name": "A. Barletta",
+          "institutions": [],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "unavailable",
+      "affiliation_source": "https://arxiv.org/html/2612.13537v1",
+      "intro_en": "A model of quantum particles in a classical flow field is proposed. The quantum particles are considered as non-relativistic, so that Schrödinger's equation is employed including an advection term that aims to model their interaction with a classical velocity field.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-09",
+      "publication_date_source": "https://arxiv.org/abs/2612.13537v1",
+      "version_date": "2026-12-08T17:16:53+00:00"
+    },
+    {
+      "id": "2612.13535",
+      "version_id": "2612.13535v1",
+      "title": "Wall-bounded flows as first-passage problems: the mean velocity as the residence time of momentum",
+      "abstract": "In a statistically steady flow driven by a mean pressure gradient through a channel or a pipe, mean streamwise momentum is injected uniformly in the fluid and removed at the walls. As a result, the mean momentum balance has the structure of an age balance, and the mean velocity is proportional to the time from injection to wall contact. Computing the mean velocity as a first-passage problem gives exact identities, valid for any cross-stream motion, that link residence times to the shear stress, the bulk velocity and the friction coefficient. Solvable jump--diffusion models reproduce the laminar profiles, surface renewal and eddy diffusion, and a hierarchy of wall-attached jumps gives an exact logarithmic law and reproduces the smooth-wall friction laws well. We also discuss how rough walls turn boundary absorption into volumetric absorption, which leads to the fully rough regime.11 pages 4 figures",
+      "published": "2026-12-08T17:15:16Z",
+      "updated": "2026-12-08T17:15:16Z",
+      "authors": [
+        "Amilcare Porporato"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.flu-dyn",
+        "cond-mat.stat-mech"
+      ],
+      "url": "https://arxiv.org/abs/2612.13535",
+      "pdf": "https://arxiv.org/pdf/2612.13535v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-09T12:43:37.477160+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [
+        "海冰与表层 · Ice & surface"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "Department of Civil and Environmental Engineering and High Meadows Environmental Institute, Princeton University, Princeton, New Jersey 08544, USA"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Amilcare Porporato",
+          "institutions": [
+            "Department of Civil and Environmental Engineering and High Meadows Environmental Institute, Princeton University, Princeton, New Jersey 08544, USA"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.13535v1",
+      "intro_en": "In a statistically steady flow driven by a mean pressure gradient through a channel or a pipe, mean streamwise momentum is injected uniformly in the fluid and removed at the walls. As a result, the mean momentum balance has the structure of an age balance, and the mean velocity is proportional to the time from injection to wall contact.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-09",
+      "publication_date_source": "https://arxiv.org/abs/2612.13535v1",
+      "version_date": "2026-12-08T17:15:16+00:00"
+    },
+    {
+      "id": "2612.13527",
+      "version_id": "2612.13527v1",
+      "title": "Solving the Herbig lifetime problem with replenishment and suppressed mm-continuum emission",
+      "abstract": "A recent census of discs around nearby Herbig stars has offered great opportunity for modelling, and a puzzling lifetime problem; not just for individual outliers, but for the Herbig population as a whole. Here we consider what is required to reconcile the apparent high accretion rates and low dust masses around the stars of mass $1.5-4\\,M_\\odot$ that continue hosting discs for $\\sim 4$ Myr. We develop simple extensions of the canonical magnetohydrodynamic (MHD) wind and viscously driven disc evolution models to emulate accretion bursts, increasing accretion rates with age and replenishment of the disc from the interstellar medium (ISM). We fit the observed population using a surrogate convolutional neural network model (CNN) coupled with nested sampling, which allows us to fully explore the complex parameter space. Neither MHD wind nor viscous models can reproduce the inferred system properties. Variable accretion models require extremely high initial disc masses and predict high-mass, low-accretion-rate systems that are not present in the observed sample. Instead, we find that both late-stage infall at a rate $\\sim 10^{-7}\\, M_\\odot$ yr$^{-1}$ over Myr time-scales and lower mm-continuum fluxes than canonically expected ($10^{-2}$ dust-to-gas ratio) are required to solve the lifetime problem. We review the limitations of our approach and discuss alternative solutions, including systemic errors in observed accretion rates. Whatever the solution may be it is clear that the Herbig lifetime problem is an important challenge for the field of planet formation.",
+      "published": "2026-12-08T17:10:14Z",
+      "updated": "2026-12-08T17:10:14Z",
+      "authors": [
+        "Andrew J. Winter",
+        "Lucas M. Stapper",
+        "Miguel Vioque",
+        "Myriam Benisty",
+        "Alice S. Booth",
+        "Sierra L. Grant",
+        "Michiel R. Hogerheijde",
+        "Álvaro Ribas",
+        "Jonathan P. Williams",
+        "David J. Wilner"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.EP",
+        "astro-ph.GA"
+      ],
+      "url": "https://arxiv.org/abs/2612.13527",
+      "pdf": "https://arxiv.org/pdf/2612.13527v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-09T12:43:37.477160+00:00",
+      "version_changed": false,
+      "topics": [
+        "evolution"
+      ],
+      "matches": {
+        "evolution": [
+          "planet formation"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：planet formation",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 31,
+      "fit_matches": [],
+      "author_affiliation_status": "unavailable",
+      "institutions": [
+        "Astronomy Unit, School of Physics and Astronomy, Queen Mary University of London, London E1 4NS, UK",
+        "Max Planck Institute for Astronomy, Heidelberg, Germany",
+        "European Southern Observatory, Karl-Schwarzschild-Straße 2, Garching bei München, Germany",
+        "Center for Astrophysics || Harvard & Smithsonian, Cambridge, MA, USA",
+        "Carnegie Institution for Science, Earth and Planets Laboratory, Washington, DC, USA",
+        "Leiden Observatory, Leiden University, The Netherlands",
+        "Anton Pannekoek Institute for Astronomy, University of Amsterdam, The Netherlands",
+        "Institute for Astronomy, University of Hawai’i, Honolulu, HI, USA"
+      ],
+      "author_affiliations": [],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.13527v1",
+      "intro_en": "A recent census of discs around nearby Herbig stars has offered great opportunity for modelling, and a puzzling lifetime problem; not just for individual outliers, but for the Herbig population as a whole. Here we consider what is required to reconcile the apparent high accretion rates and low dust masses around the stars of mass $1.5-4\\,M_\\odot$ that continue hosting discs for $\\sim 4$ Myr.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-09",
+      "publication_date_source": "https://arxiv.org/abs/2612.13527v1",
+      "version_date": "2026-12-08T17:10:14+00:00"
+    },
+    {
+      "id": "2612.13499",
+      "version_id": "2612.13499v1",
+      "title": "To be or not to be a Planet: multi-wavelength verification of deep desert Neptunes",
+      "abstract": "We present the analysis of ten TESS objects-of-interest (TOIs) residing within the radius-period parameter space known as the 'Neptunian desert'. Planet candidates in the Neptunian desert are highly susceptible to hierarchical triple system (HTS) false positives. HTSs have a compact inner binary and a more distant outer tertiary star. They particularly affect the Neptunian desert as the inner binaries often have periods in the same range as the desert, and contamination from the outer tertiary makes the binary eclipses shallow enough to resemble a planetary transit. HTSs present as flat lines in radial velocity measurements, as the long-period tertiary star typically dominates the light, and hence are a difficult form of false positive in large transit surveys such as the Transiting Exoplanet Survey Satellite (TESS). We performed simultaneous multi-wavelength observations of a sample of Neptunian desert TOIs with MuSCAT3 and 4 to assess the chromaticity of their transits and validate the best candidates for radial velocity follow-up. Combining this with TESS photometry, we validate TOI-3255 b as a planet and identify the nature of the other TOIs. We perform a joint fit of the validated planet to constrain its planetary parameters. We find a high fraction of the remaining false positives to be chromatic blended eclipses and confirm two to be HTSs. We use two vetting pipelines, triceratops+ and RAVEN, to further corroborate our findings. We compare the efficacy of the two vetting pipelines and discuss how our findings should impact follow-up strategies for Neptunian desert planet candidates.",
+      "published": "2026-12-08T16:57:44Z",
+      "updated": "2026-12-08T16:57:44Z",
+      "authors": [
+        "Isobel S. Lockley",
+        "David J. Armstrong",
+        "Kaiming Cui",
+        "Karen A. Collins",
+        "Andreas Hadjigeorghiou",
+        "Yoshi N. E. Eschen",
+        "Morgan A. Mitchell",
+        "Colin Littlefield",
+        "Robert J. S. Airey",
+        "Ioannis Apergis",
+        "Khalid Barkaoui",
+        "James A. Blake",
+        "Sarah Deveny",
+        "Akihiko Fukui",
+        "Steve B. Howell",
+        "Ismael Mireles",
+        "Norio Narita",
+        "Richard P. Schwarz",
+        "Avi Shporer",
+        "Gregor Srdoc",
+        "Keivan G. Stassun",
+        "Carl Ziegler"
+      ],
+      "doi": "10.1093/mnras/stag2376",
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "url": "https://arxiv.org/abs/2612.13499",
+      "pdf": "https://arxiv.org/pdf/2612.13499v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-09T12:43:37.477160+00:00",
+      "version_changed": false,
+      "topics": [
+        "detection"
+      ],
+      "matches": {
+        "detection": [
+          "radial velocity"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：radial velocity",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 36,
+      "fit_matches": [],
+      "author_affiliation_status": "unavailable",
+      "institutions": [],
+      "author_affiliations": [],
+      "affiliation_status": "unavailable",
+      "affiliation_source": "https://arxiv.org/html/2612.13499v1",
+      "intro_en": "We present the analysis of ten TESS objects-of-interest (TOIs) residing within the radius-period parameter space known as the 'Neptunian desert'. Planet candidates in the Neptunian desert are highly susceptible to hierarchical triple system (HTS) false positives.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-09",
+      "publication_date_source": "https://arxiv.org/abs/2612.13499v1",
+      "version_date": "2026-12-08T16:57:44+00:00"
+    },
+    {
+      "id": "2612.13490",
+      "version_id": "2612.13490v1",
+      "title": "Approximate Bayesian inversion of geophysical data using flow maps",
+      "abstract": "Probabilistic geophysical inversion using deep generative models that sample from a learned prior probability density function (pdf) has been investigated extensively. Diffusion models are state-of-the-art generative models that progressively denoise a noise vector. Recently, Corrected Diffusion Posterior Sampling (CDPS) was introduced to achieve fast and approximate Bayesian posterior sampling. Here, we adapt and evaluate CDPS to the flow map setting. Flow maps learn the transport between arbitrary generative times, enabling both successive sampling updates for detailed generative modeling and one-step predictions from any time $t$ to the final sample at $t=1$. The former offers the potential to reduce the number of generative time steps, while the latter provides an alternative to the denoiser-based predictions used in the original CDPS method. For multi-Gaussian target distributions, analytical solutions are available for unconditional and conditional flow velocities with linear conditioning with Gaussian observation noise. These provide the benchmarks for evaluating the accuracy of the learned flow and the performance of the conditional sampling. We consider probabilistic inference of geostatistical acoustic impedance fields conditioned on sparse well-log or full-stack seismic observations. For linear conditioning on well data, the sampled posterior mean field agrees closely with the analytical mean, while the posterior standard deviations are slightly inflated. For nonlinear seismic inversion, the method produces realizations whose synthetic seismic responses match the observations to the noise level. Despite instabilities at early generative times, the approach provides meaningful predictions and uncertainty quantification. The comparison with analytical velocities and the posterior pdf allows evaluating accuracy and limitations of flow maps for approximate posterior inference.",
+      "published": "2026-12-08T16:50:28Z",
+      "updated": "2026-12-08T16:50:28Z",
+      "authors": [
+        "Lin Zhou",
+        "Roberto Miele",
+        "Zhaoqi Gao",
+        "Jinghuai Gao",
+        "Niklas Linde"
+      ],
+      "doi": "",
+      "categories": [
+        "cs.LG",
+        "physics.geo-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.13490",
+      "pdf": "https://arxiv.org/pdf/2612.13490v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-09T12:43:37.477160+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "School of Info. & Commun. Eng.",
+        "Xi’an Jiaotong University",
+        "Xi’an, China",
+        "Institute of Earth Sciences",
+        "University of Lausanne",
+        "Lausanne, Switzerland"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Lin Zhou",
+          "institutions": [
+            "School of Info. & Commun. Eng.",
+            "Xi’an Jiaotong University",
+            "Xi’an, China"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "and",
+          "institutions": [
+            "Institute of Earth Sciences",
+            "University of Lausanne",
+            "Lausanne, Switzerland"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Roberto Miele",
+          "institutions": [
+            "Institute of Earth Sciences",
+            "University of Lausanne",
+            "Lausanne, Switzerland"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Zhaoqi Gao",
+          "institutions": [
+            "School of Info. & Commun. Eng.",
+            "Xi’an Jiaotong University",
+            "Xi’an, China"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Jinghuai Gao",
+          "institutions": [
+            "School of Info. & Commun. Eng.",
+            "Xi’an Jiaotong University",
+            "Xi’an, China"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Niklas Linde",
+          "institutions": [
+            "Institute of Earth Sciences",
+            "University of Lausanne",
+            "Lausanne, Switzerland"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.13490v1",
+      "intro_en": "Probabilistic geophysical inversion using deep generative models that sample from a learned prior probability density function (pdf) has been investigated extensively. Diffusion models are state-of-the-art generative models that progressively denoise a noise vector.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-09",
+      "publication_date_source": "https://arxiv.org/abs/2612.13490v1",
+      "version_date": "2026-12-08T16:50:28+00:00"
+    },
+    {
+      "id": "2612.13489",
+      "version_id": "2612.13489v1",
+      "title": "Variational Quantum Algorithms for Fluid Dynamic Problems with Unstructured Dense Operators and Efficient Upwind Schemes",
+      "abstract": "This article presents variational quantum algorithms for prototypical linear and nonlinear problems of computational fluid dynamics. For the linear case, a Hadamard-test-based protocol is applied to analyze the inviscid flow around an airfoil, modeled by the classical panel method. The framework is further extended to solve the nonlinear Burgers' equation using semi-implicit time integration. Spurious oscillations at high Péclet numbers are suppressed by efficiently incorporating upwind-biased discretization schemes for the convective term into the variational framework. The local flow direction required by these schemes is obtained by combining front-tracking with a measurement strategy that enables selective readouts at specific locations of the quantum register. As a result, neither full state tomography nor classical min/max operations are needed. In the presented methodology, operator learning techniques are used to obtain a shallow gate sequence that represents the resulting dense, non-unitary matrix. Additionally, the block encoding of non-unitary operators employs a single ancilla qubit that avoids post-selection and mid-circuit measurements within the Hadamard test. In both applications, noise-free state-vector simulations agree with the classical reference solutions to relative errors of about $10^{-4}\\,\\%$.",
+      "published": "2026-12-08T16:49:19Z",
+      "updated": "2026-12-08T16:49:19Z",
+      "authors": [
+        "Sergio Bengoechea",
+        "Paul Over",
+        "Alexios A. Michailidis",
+        "Martin Kiffner",
+        "Thomas Rung"
+      ],
+      "doi": "",
+      "categories": [
+        "quant-ph",
+        "physics.flu-dyn"
+      ],
+      "url": "https://arxiv.org/abs/2612.13489",
+      "pdf": "https://arxiv.org/pdf/2612.13489v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-09T12:43:37.477160+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "Institute for Fluid Dynamics and Ship Theory, Hamburg University of Technology, Hamburg D-21073, Germany.",
+        "PlanQC GmbH, D-85748 Garching bei München, Germany"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Sergio Bengoechea",
+          "institutions": [
+            "Institute for Fluid Dynamics and Ship Theory, Hamburg University of Technology, Hamburg D-21073, Germany."
+          ],
+          "orcid": "https://orcid.org/0009-0001-8205-5878"
+        },
+        {
+          "name": "Paul Over",
+          "institutions": [
+            "Institute for Fluid Dynamics and Ship Theory, Hamburg University of Technology, Hamburg D-21073, Germany."
+          ],
+          "orcid": "https://orcid.org/0000-0001-7436-5254"
+        },
+        {
+          "name": "Alexios A. Michailidis",
+          "institutions": [
+            "PlanQC GmbH, D-85748 Garching bei München, Germany"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8443-1064"
+        },
+        {
+          "name": "Martin Kiffner",
+          "institutions": [
+            "PlanQC GmbH, D-85748 Garching bei München, Germany"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8321-6768"
+        },
+        {
+          "name": "Thomas Rung",
+          "institutions": [
+            "Institute for Fluid Dynamics and Ship Theory, Hamburg University of Technology, Hamburg D-21073, Germany."
+          ],
+          "orcid": "https://orcid.org/0000-0002-3454-1804"
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.13489v1",
+      "intro_en": "This article presents variational quantum algorithms for prototypical linear and nonlinear problems of computational fluid dynamics. For the linear case, a Hadamard-test-based protocol is applied to analyze the inviscid flow around an airfoil, modeled by the classical panel method.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-09",
+      "publication_date_source": "https://arxiv.org/abs/2612.13489v1",
+      "version_date": "2026-12-08T16:49:19+00:00"
+    },
+    {
+      "id": "2612.13461",
+      "version_id": "2612.13461v1",
+      "title": "Molecular-scale control of organic adsorption and mobility by clay basal-surface chemistry",
+      "abstract": "Clay minerals retain organic molecules in shales, soils and sediments, and adsorption amount is often taken as a measure of binding strength. We use molecular dynamics simulations of ten oil components (four $n$-alkanes, two aromatics, an amine, a carboxylic acid and two asphaltenes) to test how sites on the clay basal surfaces control adsorption amount, binding mode and near-wall mobility. Each component was simulated as a pure phase on the dehydrated basal surfaces of kaolinite, montmorillonite and illite at 323 K and 10 MPa, representing the limiting case of direct contact between an organic phase and clay. Adsorption amounts of individual components differ between clays by up to 1.8-fold, yet the amount within 1.0 nm of the surface differs by no more than 12%, so the differences arise from how far ordered layering extends into the pore. Surface sites set the binding mode: hydroxyls on the hydroxylated surface of kaolinite anchor polar head groups through hydrogen bonds, whereas on both 2:1 clays external cations bridge polar molecules and bind aromatic rings. These cations are localised in the ditrigonal cavities of illite, where Ca$^{2+}$ acts as a fixed binding site, but migrate across montmorillonite. For all components except stearic acid, Lennard-Jones (dispersion) contributions are similar on all surfaces, so differences in interaction energy between the clays arise from Coulomb interactions with these polar sites. Near-wall benzene and polar molecules are strongly retarded on both 2:1 clays but retain 34--77% of their pore-centre mobility on kaolinite. We therefore suggest that assessing the retention and release of an organic phase in direct contact with clay requires both the extent of the adsorbed layers and the chemistry of the surface sites to be considered.",
+      "published": "2026-12-08T16:23:29Z",
+      "updated": "2026-12-08T16:23:29Z",
+      "authors": [
+        "Rixin Zhao",
+        "Yaohui Xu",
+        "H. Chris Greenwell",
+        "Valentina Erastova"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.chem-ph",
+        "cond-mat.mtrl-sci",
+        "physics.geo-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.13461",
+      "pdf": "https://arxiv.org/pdf/2612.13461v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-09T12:43:37.477160+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [
+        "海冰与表层 · Ice & surface",
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [],
+      "author_affiliations": [
+        {
+          "name": "Rixin Zhao",
+          "institutions": [],
+          "orcid": null
+        },
+        {
+          "name": "Yaohui Xu",
+          "institutions": [],
+          "orcid": null
+        },
+        {
+          "name": "H. Chris Greenwell",
+          "institutions": [],
+          "orcid": null
+        },
+        {
+          "name": "Valentina Erastova",
+          "institutions": [],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "unavailable",
+      "affiliation_source": "https://arxiv.org/html/2612.13461v1",
+      "intro_en": "Clay minerals retain organic molecules in shales, soils and sediments, and adsorption amount is often taken as a measure of binding strength. We use molecular dynamics simulations of ten oil components (four $n$-alkanes, two aromatics, an amine, a carboxylic acid and two asphaltenes) to test how sites on the clay basal surfaces control adsorption amount, binding mode and near-wall mobility.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-09",
+      "publication_date_source": "https://arxiv.org/abs/2612.13461v1",
+      "version_date": "2026-12-08T16:23:29+00:00"
+    },
+    {
+      "id": "2612.13446",
+      "version_id": "2612.13446v1",
+      "title": "Atmospheric hydrogen and carbon monoxide sinks as potential biosignatures on Mars",
+      "abstract": "Martian soil life could persist today by aerotrophy, obtaining energy through oxidation of atmospheric H$_2$ and CO, as microorganisms in Earth's soils do. These gases are the primary energy sources of some Antarctic desert soil communities. An illustrative comparison at matched temperature and pore size gives Martian regolith about 17 times the H$_2$ delivery and 200 times the combined H$_2$ and CO chemical power of Antarctic soil. Such life leaves an atmospheric signature: on Earth, soil microorganisms account for about 73 percent of atmospheric H$_2$ removal. Analogous sinks may already be reflected in the H$_2$ buildup in a recent model of the Martian atmosphere and in the lower CO abundance measured at Gale crater than retrieved from orbit. At Gale, CO is lowest in the cold, humid season and strongly correlates with daily maximum ground temperature (Pearson r = 0.86). If the real H$_2$ inventory is steady and the other modeled rates are correct, balancing this buildup requires an additional sink of about $3\\times10^8$ kg H$_2$ per Earth year, about ten times the largest uptake earlier models allowed. If the Martian sink is real and biological, the Martian biosphere may be large. Martian life would have to overcome environmental stresses beyond the demonstrated limits of life as we know it. However, evidence that these limits are universal is not very strong, and life may have evolved to survive on Mars. Mars's prolonged drying, interrupted by wetter intervals, could have provided much stronger selection and greater evolutionary opportunity for metabolism at low water activity than Earth's generally wetter environments. The proposed IMPRESS-derived Gungnir mission would test aerotrophy directly in shallow Martian regolith, with isotope tracers and abiotic controls. The network of small planetary penetrators may be deployed quickly, potentially before Tianwen-3 returns samples.",
+      "published": "2026-12-08T16:13:15Z",
+      "updated": "2026-12-08T16:13:15Z",
+      "authors": [
+        "Jan Spacek"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "url": "https://arxiv.org/abs/2612.13446",
+      "pdf": "https://arxiv.org/pdf/2612.13446v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-09T12:43:37.477160+00:00",
+      "version_changed": false,
+      "topics": [
+        "detection"
+      ],
+      "matches": {
+        "detection": [
+          "biosignature"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：biosignature",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 36,
+      "fit_matches": [],
+      "institutions": [],
+      "author_affiliations": [],
+      "affiliation_status": "unavailable",
+      "affiliation_source": "https://arxiv.org/html/2612.13446v1",
+      "intro_en": "Martian soil life could persist today by aerotrophy, obtaining energy through oxidation of atmospheric H$_2$ and CO, as microorganisms in Earth's soils do. These gases are the primary energy sources of some Antarctic desert soil communities.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-09",
+      "publication_date_source": "https://arxiv.org/abs/2612.13446v1",
+      "version_date": "2026-12-08T16:13:15+00:00"
+    },
+    {
+      "id": "2612.13420",
+      "version_id": "2612.13420v1",
+      "title": "Revisiting the inner disk of DI Cha A with VLTI/MATISSE: The inner gap and hot dust distribution",
+      "abstract": "Context. Previous infrared interferometric observations of DI Cha A suggested a radially structured disk with a compact hot inner dust component separated from the outer disk by a gap several au wide. Aims. We aim to refine the inner disk structure of DI Cha A using new VLTI/MATISSE L-, M-, and N-band observations and better constrain the geometry of the hot inner dust component. Methods. Based on our previous radiative transfer model, we refined the disk geometry and dust properties with RADMC-3D. Synthetic interferometric observables and spectral energy distributions were compared with the observations. We also interpreted the observed visibilities using a simple geometric approximation. Results. The new MATISSE observations confirm the previously inferred two-component disk structure. The N-band visibility minima indicate a characteristic radius of approximately 2--3 au for the extended emission. The refined model places the inner dust component between approximately 0.19 and 0.25 au and the inner edge of the outer disk at approximately 2.4 au. The hot inner component can be reproduced with a disk-like geometry, characterised by a scale height of 0.05 au at its inner radius. The model reproduces the main characteristics of the interferometric visibilities and the infrared spectral energy distribution. Conclusions. The new observations strengthen the evidence for a gapped dust disk around DI Cha A and demonstrate that its hot inner dust component can be reproduced with a substantially less vertically extended geometry than in the previous model. While the origin of the gap remains uncertain, its large radial extent suggests that a system of multiple planets, rather than a single embedded planet, may be responsible for its formation.",
+      "published": "2026-12-08T15:58:35Z",
+      "updated": "2026-12-08T15:58:35Z",
+      "authors": [
+        "T. Juhász",
+        "J. Varga",
+        "P. Ábrahám",
+        "Á. Kóspál",
+        "F. Lykou",
+        "A. Moór",
+        "F. Cruz-Sáenz de Miera",
+        "J. -C. Augereau",
+        "R. van Boekel",
+        "P. A. Boley",
+        "P. Cruzalèbes",
+        "W. C. Danchi",
+        "Th. Henning",
+        "M. Hogerheijde",
+        "B. Lopez",
+        "A. Matter",
+        "E. Pantin",
+        "L. B. F. M. Waters",
+        "G. Weigelt",
+        "S. Wolf",
+        "G. Yoffe"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.EP"
+      ],
+      "url": "https://arxiv.org/abs/2612.13420",
+      "pdf": "https://arxiv.org/pdf/2612.13420v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-09T12:43:37.477160+00:00",
+      "version_changed": false,
+      "topics": [
+        "physics"
+      ],
+      "matches": {
+        "physics": [
+          "radiative transfer"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：radiative transfer",
+      "tags": [
+        "云与辐射 · Clouds & radiation"
+      ],
+      "method": "keyword",
+      "fit_score": 40,
+      "fit_matches": [
+        "行星大气与辐射"
+      ],
+      "institutions": [
+        "Konkoly Observatory, HUN-REN Research Centre for Astronomy and Earth Sciences, MTA Centre of Excellence, Konkoly-Thege Miklós út 15-17, 1121 Budapest, Hungary",
+        "Institute of Physics and Astronomy, ELTE Eötvös Loránd University, Pázmány Péter sétány 1/A, 1117 Budapest, Hungary",
+        "Institute for Astronomy (IfA), University of Vienna, Türkenschanzstrasse 17, A-1180 Vienna, Austria",
+        "Univ Toulouse, CNES, CNRS, IRAP, Toulouse, France",
+        "Univ. Grenoble Alpes, CNRS, IPAG, 38000 Grenoble, France",
+        "Max Planck Institute for Astronomy, Königstuhl 17, D-69117 Heidelberg, Germany",
+        "Université Côte d’Azur, Observatoire de la Côte d’Azur, CNRS, Laboratoire Lagrange, France",
+        "NASA Goddard Space Flight Center, Astrophysics Division, Greenbelt, MD 20771, USA",
+        "Leiden Observatory, Leiden University, P.O. Box 9513, 2300 RA Leiden, the Netherlands",
+        "Anton Pannekoek Institute for Astronomy, University of Amsterdam, the Netherlands",
+        "AIM, CEA, CNRS, Université Paris-Saclay, Université Paris Diderot, Sorbonne Paris Cité, F-91191 Gif-sur-Yvette, France",
+        "Institute for Mathematics, Astrophysics and Particle Physics, Radboud University, P.O. Box 9010, MC 62 NL-6500 GL Nijmegen, the Netherlands",
+        "Max-Planck-Institut für Radioastronomie, Auf dem Hügel 69, 53121 Bonn, Germany",
+        "Institute of Theoretical Physics and Astrophysics, University of Kiel, Leibnizstr. 15, 24118 Kiel, Germany",
+        "Weizmann Institute of Science, Rehovot 7610001, Israel"
+      ],
+      "author_affiliations": [
+        {
+          "name": "T. Juhász",
+          "institutions": [
+            "Konkoly Observatory, HUN-REN Research Centre for Astronomy and Earth Sciences, MTA Centre of Excellence, Konkoly-Thege Miklós út 15-17, 1121 Budapest, Hungary",
+            "Institute of Physics and Astronomy, ELTE Eötvös Loránd University, Pázmány Péter sétány 1/A, 1117 Budapest, Hungary"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "J. Varga",
+          "institutions": [
+            "Konkoly Observatory, HUN-REN Research Centre for Astronomy and Earth Sciences, MTA Centre of Excellence, Konkoly-Thege Miklós út 15-17, 1121 Budapest, Hungary"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "P. Ábrahám",
+          "institutions": [
+            "Konkoly Observatory, HUN-REN Research Centre for Astronomy and Earth Sciences, MTA Centre of Excellence, Konkoly-Thege Miklós út 15-17, 1121 Budapest, Hungary",
+            "Institute of Physics and Astronomy, ELTE Eötvös Loránd University, Pázmány Péter sétány 1/A, 1117 Budapest, Hungary",
+            "Institute for Astronomy (IfA), University of Vienna, Türkenschanzstrasse 17, A-1180 Vienna, Austria"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Á. Kóspál",
+          "institutions": [
+            "Konkoly Observatory, HUN-REN Research Centre for Astronomy and Earth Sciences, MTA Centre of Excellence, Konkoly-Thege Miklós út 15-17, 1121 Budapest, Hungary",
+            "Institute of Physics and Astronomy, ELTE Eötvös Loránd University, Pázmány Péter sétány 1/A, 1117 Budapest, Hungary"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "F. Lykou",
+          "institutions": [
+            "Konkoly Observatory, HUN-REN Research Centre for Astronomy and Earth Sciences, MTA Centre of Excellence, Konkoly-Thege Miklós út 15-17, 1121 Budapest, Hungary"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "A. Moór",
+          "institutions": [
+            "Konkoly Observatory, HUN-REN Research Centre for Astronomy and Earth Sciences, MTA Centre of Excellence, Konkoly-Thege Miklós út 15-17, 1121 Budapest, Hungary"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "F. Cruz-Sáenz de Miera",
+          "institutions": [
+            "Univ Toulouse, CNES, CNRS, IRAP, Toulouse, France"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "J.-C. Augereau",
+          "institutions": [
+            "Univ. Grenoble Alpes, CNRS, IPAG, 38000 Grenoble, France"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "R. van Boekel",
+          "institutions": [
+            "Max Planck Institute for Astronomy, Königstuhl 17, D-69117 Heidelberg, Germany"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "P. A. Boley",
+          "institutions": [
+            "Max Planck Institute for Astronomy, Königstuhl 17, D-69117 Heidelberg, Germany"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "P. Cruzalèbes",
+          "institutions": [
+            "Université Côte d’Azur, Observatoire de la Côte d’Azur, CNRS, Laboratoire Lagrange, France"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "W. C. Danchi",
+          "institutions": [
+            "NASA Goddard Space Flight Center, Astrophysics Division, Greenbelt, MD 20771, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Th. Henning",
+          "institutions": [
+            "Max Planck Institute for Astronomy, Königstuhl 17, D-69117 Heidelberg, Germany"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "M. Hogerheijde",
+          "institutions": [
+            "Leiden Observatory, Leiden University, P.O. Box 9513, 2300 RA Leiden, the Netherlands",
+            "Anton Pannekoek Institute for Astronomy, University of Amsterdam, the Netherlands"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "B. Lopez",
+          "institutions": [
+            "Université Côte d’Azur, Observatoire de la Côte d’Azur, CNRS, Laboratoire Lagrange, France"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "A. Matter",
+          "institutions": [
+            "Université Côte d’Azur, Observatoire de la Côte d’Azur, CNRS, Laboratoire Lagrange, France"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "E. Pantin",
+          "institutions": [
+            "AIM, CEA, CNRS, Université Paris-Saclay, Université Paris Diderot, Sorbonne Paris Cité, F-91191 Gif-sur-Yvette, France"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "L. B. F. M. Waters",
+          "institutions": [
+            "Institute for Mathematics, Astrophysics and Particle Physics, Radboud University, P.O. Box 9010, MC 62 NL-6500 GL Nijmegen, the Netherlands"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "G. Weigelt",
+          "institutions": [
+            "Max-Planck-Institut für Radioastronomie, Auf dem Hügel 69, 53121 Bonn, Germany"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "S. Wolf",
+          "institutions": [
+            "Institute of Theoretical Physics and Astrophysics, University of Kiel, Leibnizstr. 15, 24118 Kiel, Germany"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "G. Yoffe",
+          "institutions": [
+            "Weizmann Institute of Science, Rehovot 7610001, Israel"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.13420v1",
+      "intro_en": "Context. Previous infrared interferometric observations of DI Cha A suggested a radially structured disk with a compact hot inner dust component separated from the outer disk by a gap several au wide.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-08",
+      "publication_date_source": "https://arxiv.org/abs/2612.13420v1",
+      "version_date": "2026-12-08T15:58:35+00:00"
+    },
+    {
+      "id": "2612.13288",
+      "version_id": "2612.13288v1",
+      "title": "Energetic particles accelerated via turbulent magnetic reconnection in protoplanetary discs -- II. Feedback on chemistry and observables",
+      "abstract": "Context. Energetic particles (EPs) accelerated by turbulent magnetic reconnection may provide an internal source of ionisation in protoplanetary discs. We investigate their effects on the chemistry and mid-infrared emission of warm inner discs and look for signatures accessible to the James Webb Space Telescope (JWST). Methods. We used a grid of T Tauri disc models to test how accretion luminosity, dust settling, and EP normalisation affect molecular abundances, line fluxes, and line ratios. The effective EP normalisation is the particle injection efficiency multiplied by a factor that rescales the reference accretion power. We also varied the X-ray luminosity and elemental C/O ratio. Results. EPs enhance ionisation over a broad vertical layer. In UV-irradiated gas, secondary photons produced by EPs dissociate CO and N$_2$, increasing the supply of radicals that promote HCN and C$_2$H$_2$ formation. Deeper in the disc, where stellar UV is attenuated, EP ionisation more directly controls the electron abundance. HCN shows the strongest spectral response, with an integrated flux increase of about 60% in the fiducial model. C$_2$H$_2$ brightens less, while NH$_3$ emission weakens. In our models, EP signatures remain potentially detectable with JWST at effective EP normalisations of about 0.05 or higher. Conclusions. Changes in X-ray luminosity and elemental C/O can mimic the HCN brightening. The relative response of HCN and C$_2$H$_2$ helps distinguish these effects in the models tested. Combining their flux ratio with independent constraints on irradiation and composition offers a way to test for locally accelerated EPs with JWST.",
+      "published": "2026-12-08T14:36:50Z",
+      "updated": "2026-12-08T14:36:50Z",
+      "authors": [
+        "Valentin Brunn",
+        "Christian Rab",
+        "Daniele Galli",
+        "Marco Padovani",
+        "Alexandre Marcowith"
+      ],
+      "doi": "10.1051/0004-6361/202661410",
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.EP",
+        "astro-ph.GA"
+      ],
+      "url": "https://arxiv.org/abs/2612.13288",
+      "pdf": "https://arxiv.org/pdf/2612.13288v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-09T12:43:37.477160+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "行星科学拓展阅读",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [
+        "系外行星观测表征"
+      ],
+      "institutions": [
+        "INAF-Osservatorio Astrofisico di Arcetri, Largo E. Fermi 5, 50125 Firenze, Italy",
+        "Max-Planck-Institut für extraterrestrische Physik, Giessenbachstrasse 1, 85748 Garching, Germany",
+        "University Observatory, Faculty of Physics, Ludwig-Maximilians-Universität München, Scheinerstr. 1, 81679 Munich, Germany",
+        "Laboratoire Univers et Particules de Montpellier, Université de Montpellier/CNRS, place E. Bataillon, cc072, 34095 Montpellier, France"
+      ],
+      "author_affiliations": [
+        {
+          "name": "V. Brunn",
+          "institutions": [
+            "INAF-Osservatorio Astrofisico di Arcetri, Largo E. Fermi 5, 50125 Firenze, Italy"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Ch. Rab",
+          "institutions": [
+            "Max-Planck-Institut für extraterrestrische Physik, Giessenbachstrasse 1, 85748 Garching, Germany",
+            "University Observatory, Faculty of Physics, Ludwig-Maximilians-Universität München, Scheinerstr. 1, 81679 Munich, Germany"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "D. Galli",
+          "institutions": [
+            "INAF-Osservatorio Astrofisico di Arcetri, Largo E. Fermi 5, 50125 Firenze, Italy"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "M. Padovani",
+          "institutions": [
+            "INAF-Osservatorio Astrofisico di Arcetri, Largo E. Fermi 5, 50125 Firenze, Italy"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "A. Marcowith",
+          "institutions": [
+            "Laboratoire Univers et Particules de Montpellier, Université de Montpellier/CNRS, place E. Bataillon, cc072, 34095 Montpellier, France"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.13288v1",
+      "intro_en": "Context. Energetic particles (EPs) accelerated by turbulent magnetic reconnection may provide an internal source of ionisation in protoplanetary discs.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-08",
+      "publication_date_source": "https://arxiv.org/abs/2612.13288v1",
+      "version_date": "2026-12-08T14:36:50+00:00"
+    },
+    {
+      "id": "2612.13281",
+      "version_id": "2612.13281v1",
+      "title": "Planet formation in binaries",
+      "abstract": "Developed for single stars, Core Accretion theory posits that planets grow over Millions of years in dynamically cold near circular orbits. We have recently detailed how gas giants and Brown Dwarfs (BDs) may form in violent environments of tight binary systems by Gravitational Instability (GI). Here we argue that GI can explain all types of planets in binaries. In 1951, Gerard Kuiper hypothesised that planets smaller than Jupiter are remnants of tidally disrupted GI fragments. Simulations of planet formation in single stars confirmed Kuiper's hypothesis viability but did not yield robust discriminants from Core Accretion. We perform 2D hydrodynamical simulations of GI fragment dynamics during growth of single and binary stars. Our models include treatment of fragment internal evolution, and can produce planets of all masses within binaries as tight as 15 au naturally. Our simulations predict that, in tight binaries, smaller planets must be smaller, gas giants more massive, and the intermediate mass (of order 10 Earth masses) planets must be exceedingly rare. Furthermore, GI-made planets must be partially suppressed in tight binaries but over-abundant in wide binaries. We show that observations are consistent with these predictions, and point out examples of observed systems where alternatives to GI are firmly excluded. Our simulations also yield circumbinary planets around binaries wider than tens of au. Observations of planets/BDs in binary systems with TESS, GAIA, ROMAN, and other telescopes will constrain the inner workings of GI and finally turn it into a predictive theory of planet formation.",
+      "published": "2026-12-08T14:33:03Z",
+      "updated": "2026-12-08T14:33:03Z",
+      "authors": [
+        "Sergei Nayakshin",
+        "Luyao Zhang",
+        "Clement Baruteau",
+        "Philippe Thebault",
+        "Fabo Feng"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.SR"
+      ],
+      "url": "https://arxiv.org/abs/2612.13281",
+      "pdf": "https://arxiv.org/pdf/2612.13281v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-09T12:43:37.477160+00:00",
+      "version_changed": false,
+      "topics": [
+        "evolution"
+      ],
+      "matches": {
+        "evolution": [
+          "planet formation"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：planet formation",
+      "tags": [
+        "流体与不稳定性 · Fluid dynamics",
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 31,
+      "fit_matches": [],
+      "institutions": [
+        "School of Physics and Astronomy, University of Leicester, Leicester, LE1 7RH, UK.",
+        "IRAP, Université de Toulouse, CNRS, Toulouse, France",
+        "LIRA, Observatoire de Paris, Université PSL, 5 Place Jules Janssen, 92195 Meudon, France",
+        "Tsung-Dao Lee Institute & School of Physics and Astronomy, Shanghai Jiao Tong University, Shanghai 201210, China"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Sergei Nayakshin",
+          "institutions": [],
+          "orcid": null
+        },
+        {
+          "name": "Luyao Zhang",
+          "institutions": [
+            "School of Physics and Astronomy, University of Leicester, Leicester, LE1 7RH, UK."
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Clement Baruteau",
+          "institutions": [
+            "IRAP, Université de Toulouse, CNRS, Toulouse, France"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Philippe Thebault",
+          "institutions": [
+            "LIRA, Observatoire de Paris, Université PSL, 5 Place Jules Janssen, 92195 Meudon, France"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Fabo Feng",
+          "institutions": [],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.13281v1",
+      "intro_en": "Developed for single stars, Core Accretion theory posits that planets grow over Millions of years in dynamically cold near circular orbits. We have recently detailed how gas giants and Brown Dwarfs (BDs) may form in violent environments of tight binary systems by Gravitational Instability (GI).",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-08",
+      "publication_date_source": "https://arxiv.org/abs/2612.13281v1",
+      "version_date": "2026-12-08T14:33:03+00:00"
+    },
+    {
+      "id": "2612.13261",
+      "version_id": "2612.13261v1",
+      "title": "Neural Operator-Assisted Full Waveform Inversion With Auxiliary Consistency Constraints and Its Application",
+      "abstract": "Full waveform inversion (FWI) provides high-resolution estimates of subsurface structures, while its performance remains strongly dependent on the initial model and the constraints provided by seismic observations. This study presents a neural operator-assisted FWI framework in which operator learning is integrated with physics-based iterative inversion through neural network reparameterization. A pretrained neural operator predicts an initial velocity model from seismic observations, which is subsequently refined by minimizing a composite objective function through differentiable forward modeling. To mitigate the ill-posedness of FWI under limited seismic data coverage, consistency constraints are formulated to incorporate complementary information from auxiliary data pairs consisting of velocity models and corresponding wavefields. Physical and structural constraints derived from these models are imposed via Helmholtz residual and model-space consistency losses, respectively. Numerical experiments with the Marmousi model demonstrate that neural-operator-predicted initial models improve velocity recovery relative to conventional smoothed initial models. With learned initial models, auxiliary consistency constraints further reduce the velocity model root-mean-square errors by 13.3% and 7.8% for single-source and four-source inversions, respectively. The framework is further applied to ambient noise tomography in southern California using a pretrained elastic Helmholtz neural operator and regional auxiliary model-space constraints. The resulting inversions exhibit less pronounced deep high-velocity anomalies while retaining major shallow basin structures and comparable waveform fits. These findings highlight the importance of incorporating complementary model information into waveform inversion under limited seismic data coverage.",
+      "published": "2026-12-08T14:25:30Z",
+      "updated": "2026-12-08T14:25:30Z",
+      "authors": [
+        "Fansheng Xiong",
+        "Jiawei Liu",
+        "Jie Yan"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.comp-ph",
+        "physics.geo-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.13261",
+      "pdf": "https://arxiv.org/pdf/2612.13261v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-09T12:43:37.477160+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [],
+      "author_affiliations": [],
+      "affiliation_status": "unavailable",
+      "affiliation_source": "https://arxiv.org/html/2612.13261v1",
+      "intro_en": "Full waveform inversion (FWI) provides high-resolution estimates of subsurface structures, while its performance remains strongly dependent on the initial model and the constraints provided by seismic observations. This study presents a neural operator-assisted FWI framework in which operator learning is integrated with physics-based iterative inversion through neural network reparameterization.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-08",
+      "publication_date_source": "https://arxiv.org/abs/2612.13261v1",
+      "version_date": "2026-12-08T14:25:30+00:00"
+    },
+    {
+      "id": "2612.13252",
+      "version_id": "2612.13252v1",
+      "title": "Peak deformation of a conducting drop under a single electric pulse: OpenFOAM simulations and a Gaussian-process surrogate",
+      "abstract": "Pulsed electric fields are used to merge water drops in oil, and a pulse that is too strong or too long breaks the drops instead. This work gives the peak deformation of a conducting drop under a single rectangular pulse as a function of the electric capillary number, the Ohnesorge number, the viscosity ratio and the pulse length, for pulses that do not break the drop. The simulations use interDielectricFoam, a leaky-dielectric volume-of-fluid solver written by the authors in OpenFOAM. With the curvature of interFoam a slightly deformed drop does not return to a sphere. A curvature taken from a level set removes this error when the level set is re-distanced with enough steps. A Gaussian-process regression fitted to $55$ simulations predicts the peak deformation of $28$ further simulations with a root-mean-square error of $0.007$. The peak usually comes after the end of the pulse. Weak pulses are safe whatever their length, and the strength below which this holds is lower for an inertial drop than for a viscous one, because the inertial drop overshoots its steady shape. Stronger pulses are safe only when short. When the peak comes after the pulse, the peak deformation of a drop with an Ohnesorge number below $0.2$ is about $0.8$ times the product of the electric capillary number and the pulse length in inertio-capillary times. A strong pulse is therefore safe for such a drop when the squared field times the pulse length is below a fixed value. In given liquids and a given field, a pulse that is short enough deforms the drops of an intermediate size most.",
+      "published": "2026-12-08T14:17:32Z",
+      "updated": "2026-12-08T14:17:32Z",
+      "authors": [
+        "Amirhossein Taran",
+        "Esmail Dabirian"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.flu-dyn"
+      ],
+      "url": "https://arxiv.org/abs/2612.13252",
+      "pdf": "https://arxiv.org/pdf/2612.13252v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-09T12:43:37.477160+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "School of Mechanical and Materials Engineering, University College Dublin, Dublin, Ireland",
+        "Department of Mechanical Engineering, Sari Branch, Islamic Azad University, Sari, Iran"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Amirhossein Taran",
+          "institutions": [
+            "School of Mechanical and Materials Engineering, University College Dublin, Dublin, Ireland"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Esmail Dabirian",
+          "institutions": [
+            "Department of Mechanical Engineering, Sari Branch, Islamic Azad University, Sari, Iran"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.13252v1",
+      "intro_en": "Pulsed electric fields are used to merge water drops in oil, and a pulse that is too strong or too long breaks the drops instead. This work gives the peak deformation of a conducting drop under a single rectangular pulse as a function of the electric capillary number, the Ohnesorge number, the viscosity ratio and the pulse length, for pulses that do not break the drop.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-08",
+      "publication_date_source": "https://arxiv.org/abs/2612.13252v1",
+      "version_date": "2026-12-08T14:17:32+00:00"
+    },
+    {
+      "id": "2612.13102",
+      "version_id": "2612.13102v1",
+      "title": "PDS70: A Scaled Version of the Early Solar System",
+      "abstract": "High-resolution ALMA observations reveal that ringed structures are common in protoplanetary disks, suggesting that planet formation proceeds in spatially discrete reservoirs. Cosmochemical and dynamical constraints indicate that the solar system followed this pattern, with two chemically distinct non-carbonaceous (NC) rings in the terrestrial planet region$-$both interior to $\\approx$ 2 au$-$and at least one exterior carbonaceous (CC) reservoir from which the giant planets formed. Building on recent models that reproduce the terrestrial planets' masses and orbits via convergent migration in a MHD wind-depleted disk, we follow this two-source NC-ring framework to quantify dust production during terrestrial planet accretion. We perform N-body simulations of accretion during the protoplanetary disk phase while modeling collisional fragmentation and assuming that the NC rings were isolated from an influx of outer-CC solids. We find that collisions between growing embryos and planetesimals generate a sustained steady-state population of dust at median rates of 0.03$-$0.14 M$_{\\oplus}$ My$^{-1}$ (up to 0.13$-$0.34 M$_{\\oplus}$ My$^{-1}$). Estimates of dust dynamical lifetime further indicate that the steady-state of dust mass expected to survive in the system over million year timescale could reach 0.01$-$0.03 M$_{\\oplus}$, closely matching estimates of the lower boundary of dust mass in the inner disk of the protoplanetary system PDS 70 (0.04$-$0.31 M$_{\\oplus}$). This provides evidence that the young solar system, in its protoplanetary disk phase, would broadly appear to ALMA as a collisionally generated dusty inner disk inside a broad disk cavity opened by two giant planets, thus making PDS 70 a scaled version of our early solar system.",
+      "published": "2026-12-08T12:47:16Z",
+      "updated": "2026-12-08T12:47:16Z",
+      "authors": [
+        "Rogerio Deienno",
+        "Alessandro Morbidelli",
+        "David Nesvorny"
+      ],
+      "doi": "10.3847/2041-8213/aebe26",
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "url": "https://arxiv.org/abs/2612.13102",
+      "pdf": "https://arxiv.org/pdf/2612.13102v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-09T12:43:37.477160+00:00",
+      "version_changed": false,
+      "topics": [
+        "orbital",
+        "evolution"
+      ],
+      "matches": {
+        "orbital": [
+          "n-body"
+        ],
+        "evolution": [
+          "planet formation",
+          "planetesimal"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：n-body、planet formation、planetesimal",
+      "tags": [
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 44,
+      "fit_matches": [],
+      "institutions": [
+        "Solar System Science & Exploration Division, Southwest Research Institute, 1301 Walnut Street, Suite 400, Boulder, CO 80302, USA",
+        "Collège de France, CNRS, PSL Univ., Sorbonne Univ., Paris, 75014, France",
+        "Département Lagrange, University of Nice–Sophia Antipolis, CNRS, Observatoire de la Côte d’Azur, Nice, France."
+      ],
+      "author_affiliations": [
+        {
+          "name": "Rogerio Deienno",
+          "institutions": [
+            "Solar System Science & Exploration Division, Southwest Research Institute, 1301 Walnut Street, Suite 400, Boulder, CO 80302, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0001-6730-7857"
+        },
+        {
+          "name": "Alessandro Morbidelli",
+          "institutions": [
+            "Collège de France, CNRS, PSL Univ., Sorbonne Univ., Paris, 75014, France",
+            "Département Lagrange, University of Nice–Sophia Antipolis, CNRS, Observatoire de la Côte d’Azur, Nice, France."
+          ],
+          "orcid": "https://orcid.org/0000-0001-8476-7687"
+        },
+        {
+          "name": "David Nesvorný",
+          "institutions": [
+            "Solar System Science & Exploration Division, Southwest Research Institute, 1301 Walnut Street, Suite 400, Boulder, CO 80302, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0002-4547-4301"
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.13102v1",
+      "intro_en": "High-resolution ALMA observations reveal that ringed structures are common in protoplanetary disks, suggesting that planet formation proceeds in spatially discrete reservoirs. Cosmochemical and dynamical constraints indicate that the solar system followed this pattern, with two chemically distinct non-carbonaceous (NC) rings in the terrestrial planet region$-$both interior to $\\approx$ 2 au$-$and at least one exterior carbonaceous (CC) reservoir from which the giant planets formed.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-08",
+      "publication_date_source": "https://arxiv.org/abs/2612.13102v1",
+      "version_date": "2026-12-08T12:47:16+00:00"
+    },
+    {
+      "id": "2612.13025",
+      "version_id": "2612.13025v1",
+      "title": "TFAW survey III: EPIC 212700926, a co-orbital candidate system from K2",
+      "abstract": "We present the detection and vetting of two candidate sub-Neptunes in a co-orbital configuration around EPIC 212700926. The planets, EPIC 212700926.01 and EPIC 212700926.02, have nearly identical periods of $P_b=9.4883\\pm0.0003$ d and $P_c=9.4835\\pm0.0002$ d ($|P_{\\rm b}-P_{\\rm c}| = 0.0048\\pm0.0005~d$), radii of $R_{\\rm p,b}=2.8933^{+0.1147}_{-0.1167}\\,R_\\oplus$ and $R_{\\rm p,c}=3.2528^{+0.1194}_{-0.1230}\\,R_\\oplus$. Their phase separation is $174.96^\\circ$, placing the pair near opposition rather than in the classical L4/L5 Trojan points. Standard photometric and astrometric vetting disfavors several common false-positive scenarios. Dynamically, if the two signals were interpreted as two normal planets on two separate nearby orbits, the system would be dynamically implausible, with a mutual-Hill separation of only $Δ\\simeq0.011$, but is compatible with a near-opposition 1:1 co-orbital configuration. The estimated masses satisfy the Gascheau-Routh co-orbital stability criterion, and numerical co-orbital tests show that near-opposition, horseshoe-like configurations can remain coherent over the simulated baseline. TTV forecasts predict large, coherent, anti-correlated timing variations so long-baseline observations should reveal large anti-correlated transit-timing variations, while RV/Trojan phase-offset diagnostics are expected to have reduced sensitivity for a near-opposition configuration. We conclude that the EPIC 212700926 system is the first robust near-opposition horseshoe-like co-orbital candidate pair, requiring future TTV-aware photometric and phase-aware RV follow-up for confirmation.",
+      "published": "2026-12-08T11:59:03Z",
+      "updated": "2026-12-08T11:59:03Z",
+      "authors": [
+        "D. del Ser",
+        "R. Martínez",
+        "O. Fors",
+        "C. Ziegler",
+        "J. Ou",
+        "R. Riddle",
+        "C. Baranec"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "url": "https://arxiv.org/abs/2612.13025",
+      "pdf": "https://arxiv.org/pdf/2612.13025v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-09T12:43:37.477160+00:00",
+      "version_changed": false,
+      "topics": [
+        "detection",
+        "orbital"
+      ],
+      "matches": {
+        "detection": [
+          "transit timing"
+        ],
+        "orbital": [
+          "orbital stability",
+          "transit timing variations"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：transit timing、orbital stability、transit timing variations",
+      "tags": [
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 54,
+      "fit_matches": [
+        "行星轨道与演化"
+      ],
+      "institutions": [
+        "Observatori Fabra, Reial Acadèmia de Ciències i Arts de Barcelona, Rambla dels Estudis, 115, E-08002 Barcelona, Spain",
+        "Dept. de Física Quàntica i Astrofísica, Institut de Ciències del Cosmos (ICCUB), Universitat de Barcelona, IEEC-UB, Martí i Franquès 1, E-08028 Barcelona, Spain",
+        "Institut d’Estudis Espacials de Catalunya (IEEC), Edifici RDIT, Campus UPC, 08860 Castelldefels (Barcelona), Spain",
+        "Department of Physics, Engineering and Astronomy, Stephen F. Austin State University, 1936 North St, Nacogdoches, TX 75962, USA",
+        "Institute for Astronomy, University of Hawai‘i at Mānoa, Hilo, HI 96720, USA",
+        "Division of Physics, Mathematics, and Astronomy, California Institute of Technology, Pasadena, CA 91125, USA"
+      ],
+      "author_affiliations": [
+        {
+          "name": "D. del Ser",
+          "institutions": [],
+          "orcid": "https://orcid.org/0000-0001-6776-3211"
+        },
+        {
+          "name": "R. Martínez",
+          "institutions": [
+            "Observatori Fabra, Reial Acadèmia de Ciències i Arts de Barcelona, Rambla dels Estudis, 115, E-08002 Barcelona, Spain",
+            "Dept. de Física Quàntica i Astrofísica, Institut de Ciències del Cosmos (ICCUB), Universitat de Barcelona, IEEC-UB, Martí i Franquès 1, E-08028 Barcelona, Spain",
+            "Institut d’Estudis Espacials de Catalunya (IEEC), Edifici RDIT, Campus UPC, 08860 Castelldefels (Barcelona), Spain"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "O. Fors",
+          "institutions": [
+            "Dept. de Física Quàntica i Astrofísica, Institut de Ciències del Cosmos (ICCUB), Universitat de Barcelona, IEEC-UB, Martí i Franquès 1, E-08028 Barcelona, Spain"
+          ],
+          "orcid": "https://orcid.org/0000-0002-4227-9308"
+        },
+        {
+          "name": "C. Ziegler",
+          "institutions": [
+            "Dept. de Física Quàntica i Astrofísica, Institut de Ciències del Cosmos (ICCUB), Universitat de Barcelona, IEEC-UB, Martí i Franquès 1, E-08028 Barcelona, Spain",
+            "Institut d’Estudis Espacials de Catalunya (IEEC), Edifici RDIT, Campus UPC, 08860 Castelldefels (Barcelona), Spain"
+          ],
+          "orcid": "https://orcid.org/0000-0002-0619-7639"
+        },
+        {
+          "name": "J. Ou",
+          "institutions": [
+            "Department of Physics, Engineering and Astronomy, Stephen F. Austin State University, 1936 North St, Nacogdoches, TX 75962, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8439-7767"
+        },
+        {
+          "name": "R. Riddle",
+          "institutions": [
+            "Institute for Astronomy, University of Hawai‘i at Mānoa, Hilo, HI 96720, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0002-0387-370X"
+        },
+        {
+          "name": "C. Baranec",
+          "institutions": [
+            "Institute for Astronomy, University of Hawai‘i at Mānoa, Hilo, HI 96720, USA",
+            "Division of Physics, Mathematics, and Astronomy, California Institute of Technology, Pasadena, CA 91125, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0002-1917-9157"
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.13025v1",
+      "intro_en": "We present the detection and vetting of two candidate sub-Neptunes in a co-orbital configuration around EPIC 212700926. The planets, EPIC 212700926.01 and EPIC 212700926.02, have nearly identical periods of $P_b=9.4883\\pm0.0003$ d and $P_c=9.4835\\pm0.0002$ d ($|P_{\\rm b}-P_{\\rm c}| = 0.0048\\pm0.0005~d$), radii of $R_{\\rm p,b}=2.8933^{+0.1147}_{-0.1167}\\,R_\\oplus$ and $R_{\\rm p,c}=3.2528^{+0.1194}_{-0.1230}\\,R_\\oplus$.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-08",
+      "publication_date_source": "https://arxiv.org/abs/2612.13025v1",
+      "version_date": "2026-12-08T11:59:03+00:00"
+    },
+    {
       "id": "2612.11637",
       "version_id": "2612.11637v1",
       "title": "A Differentiable Physics-Based Seasonal Forecast Earth System Model Built from Scratch In Less Than a Year",
@@ -933,10 +2388,10 @@
           "core conditions"
         ]
       },
-      "status": "candidate",
-      "reason": "关联线索：planetary interior、mantle、core conditions",
+      "status": "excluded",
+      "reason": "The study benchmarks iron phase equations of state at terrestrial mantle conditions, without testing a planetary interior model.",
       "tags": [],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 36,
       "fit_matches": [
         "理论机制与尺度关系"
@@ -1377,12 +2832,12 @@
           "n-body"
         ]
       },
-      "status": "candidate",
-      "reason": "关联线索：n-body",
+      "status": "excluded",
+      "reason": "The trajectories are for spacecraft tours; the work does not study the origin or evolution of the moons’ orbits.",
       "tags": [
         "海冰与表层 · Ice & surface"
       ],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 40,
       "fit_matches": [],
       "institutions": [],
@@ -73424,6 +74879,62 @@
       "version_date": "2026-11-12T15:45:21+00:00"
     },
     {
+      "id": "2609.25512",
+      "version_id": "2609.25512v2",
+      "title": "West-WRF AI 2-km: High-Resolution Prediction of Integrated Vapor Transport and Precipitation",
+      "abstract": "We introduce West-WRF AI 2-km, a stretched-grid artificial intelligence (AI) system with 2-km spacing over the western U.S. and parts of the Northeast Pacific and 31-km elsewhere. It is pretrained on European Centre for Medium-Range Weather Forecasts (ECMWF) Reanalysis v5 and fine-tuned on Center for Western Weather and Water Extremes (CW3E) 2-km reanalysis. Verification used gridded precipitation, rain gauges, and Atmospheric River (AR) Reconnaissance dropsondes. Across ten AR events, it has the lowest median root-mean-square error (RMSE) for event-total precipitation at 1-3-day leads and captures a narrow coastal rainband and terrain-related maxima. It achieves significantly higher equitable threat scores (ETS) at high precipitation percentiles than the high-resolution and coarse-resolution physics-based models at all leads and days 2 and 4, respectively. For integrated vapor transport (IVT), skill inside the nest does not differ significantly from the AI benchmark. Outside the nest, 31-km output has significantly lower IVT RMSE than the AI benchmark on days 4 and 5 and significantly outperforms the physics-based system on days 1 and 2. With operational ECMWF initialization, it has significantly higher ETS than the AI benchmark at local 95th percentile on days 5 and 6, and significantly higher fractions skill score (FSS) on day 6.",
+      "published": "2026-09-22T00:14:51Z",
+      "updated": "2026-12-08T18:23:52Z",
+      "authors": [
+        "Nazak Rouzegari",
+        "Vesta Afzali Gorooh",
+        "Agniv Sengupta",
+        "Phu Nguyen",
+        "Kuo-Lin Hsu",
+        "Amir AghaKouchak",
+        "Soroosh Sorooshian",
+        "F. Martin Ralph",
+        "Luca Delle Monache"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.ao-ph",
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2609.25512",
+      "pdf": "https://arxiv.org/pdf/2609.25512v2",
+      "source": "arXiv",
+      "first_seen": "2026-12-09T12:43:37.477160+00:00",
+      "version_changed": false,
+      "topics": [
+        "physics"
+      ],
+      "matches": {
+        "physics": [
+          "precipitation"
+        ]
+      },
+      "status": "excluded",
+      "reason": "当前研究范围外的候选，供管理员复核",
+      "tags": [
+        "水循环 · Water cycle"
+      ],
+      "method": "keyword",
+      "fit_score": 32,
+      "fit_matches": [],
+      "institutions": [],
+      "author_affiliations": [],
+      "affiliation_status": "unavailable",
+      "affiliation_source": "https://arxiv.org/html/2609.25512v2",
+      "intro_en": "We introduce West-WRF AI 2-km, a stretched-grid artificial intelligence (AI) system with 2-km spacing over the western U.S. and parts of the Northeast Pacific and 31-km elsewhere. It is pretrained on European Centre for Medium-Range Weather Forecasts (ECMWF) Reanalysis v5 and fine-tuned on Center for Western Weather and Water Extremes (CW3E) 2-km reanalysis.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-09-22",
+      "publication_date_source": "https://arxiv.org/abs/2609.25512v2",
+      "version_date": "2026-12-08T18:23:52+00:00"
+    },
+    {
       "id": "2609.25505",
       "version_id": "2609.25505v2",
       "title": "FAST-ML: A Hybrid Physics-Machine Learning Framework for Tropical Cyclone Intensity Forecasting",
@@ -81511,6 +83022,120 @@
       "date_kind": "published",
       "announcement_type": "replace",
       "version_date": "2026-10-21T10:43:52+00:00"
+    },
+    {
+      "id": "2604.26875",
+      "version_id": "2604.26875v3",
+      "title": "Dynamics of East Atlantic seed vortex populations in global km-scale models",
+      "abstract": "Africa is the primary source of cyclonic vortices over the tropical Atlantic. Over both land and sea, these vortices are entwined with deep convective activity, with the majority being African Easterly Wave troughs. Their convective interactions have downstream impacts, since the same vortices provide the seed population for Atlantic basin tropical cyclone (TC) genesis. Understanding the dynamics of East Atlantic seed populations, particularly the processes that distinguish vortices which undergo cyclogenesis, is crucial for understanding the formation of Atlantic hurricanes and model representations of their populations. Here we investigate these questions in three one-year, atmosphere-land global km-scale Met Office Unified Model simulations. We use objective tracking algorithms to independently identify seed vortices, easterly waves, TCs, and Mesoscale Convective Systems (MCSs), benchmarking against reanalysis and satellite observations. The simulations display equivalent seed vortex frequencies, however the highest-resolution, explicit convection simulation produces fewer, weaker hurricanes. Parameterised convection counterparts show stronger vortex amplification of seeds crossing the West African coastline, and more hurricanes form offshore. In the explicit simulation, we identify a failure to maintain strong vertical mass flux profiles experienced by seeds as the primary cause of weak vortex development, finding no low-level circulation development offshore about seed vortices. We show that systematic differences in convective organisation and moisture between the simulations can explain the differences in mass flux profiles, and thus vortex evolution. For convective organisation, deficiencies in the explicit simulation stem from underestimation of MCS anvils and stratiform rainfall, a long-standing systematic bias shared with other explicit convection models.",
+      "published": "2026-04-29T16:42:30Z",
+      "updated": "2026-12-08T18:01:01Z",
+      "authors": [
+        "Ben Maybee",
+        "Francesca Morris",
+        "Juliane Schwendike",
+        "Ashar Aslam",
+        "Calum Scullion",
+        "Richard W. Jones",
+        "Dasha Shchepanovska",
+        "Kevin I Hodges"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.ao-ph"
+      ],
+      "url": "https://arxiv.org/abs/2604.26875",
+      "pdf": "https://arxiv.org/pdf/2604.26875v3",
+      "source": "arXiv",
+      "first_seen": "2026-12-09T12:43:37.477160+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [
+        "环流与波动 · Circulation & waves",
+        "流体与不稳定性 · Fluid dynamics",
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "Institute for Climate and Atmospheric Science, University of Leeds, Leeds, UK",
+        "School of Geography and the Environment, University of Oxford, Oxford, UK",
+        "Met Office, Exeter, UK",
+        "4,5",
+        "National Centre for Atmospheric Science (NCAS), University of Reading, Reading, UK",
+        "Department of Meteorology, University of Reading, Reading, UK"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Ben Maybee",
+          "institutions": [
+            "Institute for Climate and Atmospheric Science, University of Leeds, Leeds, UK"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Francesca Morris",
+          "institutions": [
+            "School of Geography and the Environment, University of Oxford, Oxford, UK"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Juliane Schwendike",
+          "institutions": [
+            "Institute for Climate and Atmospheric Science, University of Leeds, Leeds, UK"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Ashar Aslam",
+          "institutions": [
+            "Institute for Climate and Atmospheric Science, University of Leeds, Leeds, UK"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Calum Scullion",
+          "institutions": [
+            "Met Office, Exeter, UK"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Richard W. Jones",
+          "institutions": [
+            "Met Office, Exeter, UK"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Dasha Shchepanovska",
+          "institutions": [
+            "Met Office, Exeter, UK"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Kevin I. Hodges",
+          "institutions": [
+            "4,5"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2604.26875v3",
+      "intro_en": "Africa is the primary source of cyclonic vortices over the tropical Atlantic. Over both land and sea, these vortices are entwined with deep convective activity, with the majority being African Easterly Wave troughs.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-04-30",
+      "publication_date_source": "https://arxiv.org/abs/2604.26875v3",
+      "version_date": "2026-12-08T18:01:01+00:00"
     },
     {
       "id": "2604.26621",
