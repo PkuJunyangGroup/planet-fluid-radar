@@ -122,10 +122,39 @@ def daily_brief(papers,sources,registry,now):
   'updated_ids':[p['id'] for p in papers if p not in new and day(p.get('version_date'))==str(today) and p.get('source')=='arXiv' and not str(p.get('version_id','')).endswith('v1')],
   'source_issues':[{'name':k,'status':v.get('status','unknown')} for k,v in sources.items() if k not in disabled and v.get('status')!='ok']}
 
+
+def merge_journal_recoveries(records, recoveries, registry):
+ """Use publisher-verified gap fills only for enabled journals and preserve first seen."""
+ enabled={j['id'] for j in registry['journals'] if j.get('enabled')}
+ by_doi={doi_key(p.get('doi')):p for p in records if p.get('doi')}
+ for p in recoveries:
+  key=doi_key(p.get('doi'))
+  if not key or p.get('source')!='journal' or p.get('journal_id') not in enabled:
+   continue
+  official=by_doi.get(key)
+  if official is None:
+   official=copy.deepcopy(p)
+   records.append(official)
+   by_doi[key]=official
+  else:
+   official['first_seen']=min(official['first_seen'],p['first_seen'])
+   # Keep explicit preprint links when Crossref later provides the same DOI.
+   for kind, entries in p.get('relations',{}).items():
+    linked=official.setdefault('relations',{}).setdefault(kind,[])
+    linked.extend(entry for entry in entries if entry not in linked)
+   if not official.get('abstract') and p.get('abstract'):
+    for field in ('abstract','abstract_source','abstract_source_type','abstract_license','metadata_limited'):
+     if field in p:
+      official[field]=p[field]
+ return records
+
 def build():
  arxiv=json.loads((ROOT/'papers.json').read_text());jpath=ROOT/'journal_records.json';journal=json.loads(jpath.read_text()) if jpath.exists() else {'papers':[],'sources':{}};epath=ROOT/'exoplanet_records.json';exoplanet=json.loads(epath.read_text()) if epath.exists() else {'papers':[],'sources':{}};notes=json.loads((ROOT/'editorial.json').read_text());registry=json.loads((ROOT/'journals.json').read_text())
  config=json.loads((ROOT/'topics.json').read_text())
- records=arxiv['papers']+journal['papers']+exoplanet['papers']
+ recovery_path=ROOT/'journal_recoveries.json'
+ recoveries=json.loads(recovery_path.read_text()) if recovery_path.exists() else []
+ journal_rows=merge_journal_recoveries(journal['papers'],recoveries,registry)
+ records=arxiv['papers']+journal_rows+exoplanet['papers']
  supplement_path=ROOT/'exoplanet_metadata_overrides.json'
  supplements=json.loads(supplement_path.read_text()) if supplement_path.exists() else {}
  apply_publisher_supplements(records,supplements)

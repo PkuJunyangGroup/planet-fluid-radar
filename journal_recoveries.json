@@ -1,0 +1,708 @@
+[
+  {
+    "id": "doi:10.3847/2041-8213/aec003",
+    "doi": "10.3847/2041-8213/aec003",
+    "version_id": "doi:10.3847/2041-8213/aec003",
+    "title": "Storms Are Brewing in Orion: JWST Reveals Substellar Variability, Flares, Dippers, and Transiting Exomoon Candidates",
+    "abstract": "We present the first population-scale JWST/NIRCam time-domain survey of young substellar worlds in the Orion Nebula Cluster (ONC): 36 hr of 1.6 and 2.5 μm monitoring of several hundred sources spanning planetary-mass objects, brown dwarfs, and low-mass stars, with typical point-to-point precisions of ∼0.5% per minute and sensitivity to variability at the parts-per-thousand level. Nearly 40 of the sources have masses below 13 $M_{\\mathrm{Jup}}$, more than doubling the published census of planetary-mass light curves. At an age of ∼1 Myr and with masses of 1–100 $M_{\\mathrm{Jup}}$, the objects in this survey occupy a regime where atmospheres, disks, magnetic activity, and satellite systems are still being shaped by formation. We describe our observing strategy, light-curve extraction, source classification, mass-estimation framework, membership metrics, and provide an overview of the survey results. The light curves reveal widespread variability, including rotational/quasiperiodic modulations, ∼25 substellar dippers, and about 10 flaring sources that provide evidence for magnetic activity into the planetary-mass regime. We also identify candidate transit events in a small number of young (sub)stellar and planetary-mass light curves. Among these is STORM 58 (host mass ∼8.5 $M_{\\mathrm{Jup}}$), a candidate multimoon system with an architecture surprisingly analogous to the moons and rings of the solar system giant planets. If the transiting systems are confirmed, they will demonstrate that young star-forming regions may provide a path towards detecting a population of substellar companions, opening an age, host-mass, and companion parameter space inaccessible to prior surveys. Together, the GO 8155 results open a new frontier for planetary-mass time-domain astrophysics.",
+    "authors": [
+      "Mary Anne Limbach",
+      "Andrew Vanderburg",
+      "Matthew De Furio",
+      "Brooke Kotten",
+      "Melinda Soares-Furtado",
+      "Matson Garza",
+      "Maggie Ju",
+      "Allison M. McCarthy",
+      "Mikayla J. Wilson",
+      "Johanna M. Vos",
+      "Reza Ashtari",
+      "James G. Rogers",
+      "Kyle Franson",
+      "Madyson G. Barber",
+      "Yao Tang",
+      "Adam Kraus",
+      "Kaylee Barrera",
+      "Gabriele Cugno",
+      "Aster G. Barry-Taylor",
+      "Jonathan J. Fortney",
+      "Andrew W. Mann",
+      "Andrew Skemer",
+      "Daniella Bardalez Gagliuffi",
+      "Kevin B. Stevenson",
+      "Aarynn L. Carter",
+      "Jacqueline K. Faherty",
+      "Massimo Robberto",
+      "Fred C. Adams",
+      "Cian O’Toole",
+      "Merle A. Schrader",
+      "Giovanni M. Strampelli"
+    ],
+    "author_affiliations": [
+      {
+        "name": "Mary Anne Limbach",
+        "institutions": [
+          "Department of Astronomy, University of Michigan, Ann Arbor, MI 48109, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0002-9521-9798"
+      },
+      {
+        "name": "Andrew Vanderburg",
+        "institutions": [
+          "Center for Astrophysics, Harvard & Smithsonian, 60 Garden Street, Cambridge, MA 02138, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0001-7246-5438"
+      },
+      {
+        "name": "Matthew De Furio",
+        "institutions": [
+          "Department of Astronomy, The University of Texas at Austin, 2515 Speedway, Stop C1400, Austin, TX 78712, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0003-1863-4960"
+      },
+      {
+        "name": "Brooke Kotten",
+        "institutions": [
+          "Department of Astronomy, University of Michigan, Ann Arbor, MI 48109, USA"
+        ],
+        "orcid": "https://orcid.org/0009-0008-5864-9415"
+      },
+      {
+        "name": "Melinda Soares-Furtado",
+        "institutions": [
+          "Department of Astronomy, University of Wisconsin–Madison, 475 N. Charter Street, Madison, WI 53706, USA",
+          "Department of Physics, University of Wisconsin–Madison, 1150 University Avenue Madison, WI 53706, USA",
+          "Wisconsin Center for Origins Research, University of Wisconsin–Madison, 475 N Charter Street, Madison, WI 53706, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0001-7493-7419"
+      },
+      {
+        "name": "Matson Garza",
+        "institutions": [
+          "Center for Astrophysics, Harvard & Smithsonian, 60 Garden Street, Cambridge, MA 02138, USA"
+        ],
+        "orcid": "https://orcid.org/0009-0004-7835-3356"
+      },
+      {
+        "name": "Maggie Ju",
+        "institutions": [
+          "Department of Physics, University of Wisconsin–Madison, 1150 University Avenue Madison, WI 53706, USA",
+          "Wisconsin Center for Origins Research, University of Wisconsin–Madison, 475 N Charter Street, Madison, WI 53706, USA"
+        ],
+        "orcid": "https://orcid.org/0009-0000-5553-3291"
+      },
+      {
+        "name": "Allison M. McCarthy",
+        "institutions": [
+          "School of Physics, Trinity College Dublin, The University of Dublin, Dublin 2, Ireland"
+        ],
+        "orcid": "https://orcid.org/0000-0003-2015-5029"
+      },
+      {
+        "name": "Mikayla J. Wilson",
+        "institutions": [
+          "Department of Astronomy and Astrophysics, University of California, Santa Cruz, Santa Cruz, CA 95064, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0003-3008-1975"
+      },
+      {
+        "name": "Johanna M. Vos",
+        "institutions": [
+          "School of Physics, Trinity College Dublin, The University of Dublin, Dublin 2, Ireland"
+        ],
+        "orcid": "https://orcid.org/0000-0003-0489-1528"
+      },
+      {
+        "name": "Reza Ashtari",
+        "institutions": [
+          "Johns Hopkins APL, 11100, Johns Hopkins Road, Laurel, MD 20723, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0001-8943-9148"
+      },
+      {
+        "name": "James G. Rogers",
+        "institutions": [
+          "Institute of Astronomy, University of Cambridge, Madingley Road, Cambridge CB3 0HA, UK"
+        ],
+        "orcid": "https://orcid.org/0000-0001-7615-6798"
+      },
+      {
+        "name": "Kyle Franson",
+        "institutions": [
+          "Department of Astronomy, University of Michigan, Ann Arbor, MI 48109, USA",
+          "Department of Astronomy and Astrophysics, University of California, Santa Cruz, Santa Cruz, CA 95064, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0003-4557-414X"
+      },
+      {
+        "name": "Madyson G. Barber",
+        "institutions": [
+          "Department of Physics and Astronomy, The University of North Carolina at Chapel Hill, Chapel Hill, NC 27599-3255, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0002-8399-472X"
+      },
+      {
+        "name": "Yao Tang",
+        "institutions": [
+          "Department of Astronomy and Astrophysics, University of California, Santa Cruz, Santa Cruz, CA 95064, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0003-3980-7808"
+      },
+      {
+        "name": "Adam Kraus",
+        "institutions": [
+          "Department of Astronomy, The University of Texas at Austin, 2515 Speedway, Stop C1400, Austin, TX 78712, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0001-9811-568X"
+      },
+      {
+        "name": "Kaylee Barrera",
+        "institutions": [
+          "Center for Astrophysics, Harvard & Smithsonian, 60 Garden Street, Cambridge, MA 02138, USA"
+        ],
+        "orcid": "https://orcid.org/0009-0002-2901-8661"
+      },
+      {
+        "name": "Gabriele Cugno",
+        "institutions": [
+          "Department of Astrophysics, University of Zürich, Winterthurerstrasse 190, 8057 Zürich, Switzerland"
+        ],
+        "orcid": "https://orcid.org/0000-0001-7255-3251"
+      },
+      {
+        "name": "Aster G. Barry-Taylor",
+        "institutions": [
+          "Department of Astronomy, University of Michigan, Ann Arbor, MI 48109, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0002-0140-4475"
+      },
+      {
+        "name": "Jonathan J. Fortney",
+        "institutions": [
+          "Department of Astronomy and Astrophysics, University of California, Santa Cruz, Santa Cruz, CA 95064, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0002-9843-4354"
+      },
+      {
+        "name": "Andrew W. Mann",
+        "institutions": [
+          "Department of Physics and Astronomy, The University of North Carolina at Chapel Hill, Chapel Hill, NC 27599-3255, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0003-3654-1602"
+      },
+      {
+        "name": "Andrew Skemer",
+        "institutions": [
+          "Department of Astronomy and Astrophysics, University of California, Santa Cruz, Santa Cruz, CA 95064, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0001-6098-3924"
+      },
+      {
+        "name": "Daniella Bardalez Gagliuffi",
+        "institutions": [
+          "Amherst College, Department of Physics & Astronomy, 25 East Drive, Amherst, MA 01002, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0001-8170-7072"
+      },
+      {
+        "name": "Kevin B. Stevenson",
+        "institutions": [
+          "Johns Hopkins APL, 11100, Johns Hopkins Road, Laurel, MD 20723, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0002-7352-7941"
+      },
+      {
+        "name": "Aarynn L. Carter",
+        "institutions": [
+          "Space Telescope Science Institute, 3700 San Martin Drive, Baltimore, MD 21218, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0001-5365-4815"
+      },
+      {
+        "name": "Jacqueline K. Faherty",
+        "institutions": [
+          "Department of Astrophysics, American Museum of Natural History, 79th street and CPW, New York, NY 10023, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0001-6251-0573"
+      },
+      {
+        "name": "Massimo Robberto",
+        "institutions": [
+          "Space Telescope Science Institute, 3700 San Martin Drive, Baltimore, MD 21218, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0002-9573-3199"
+      },
+      {
+        "name": "Fred C. Adams",
+        "institutions": [
+          "Department of Astronomy, University of Michigan, Ann Arbor, MI 48109, USA",
+          "Department of Physics, University of Michigan, Ann Arbor, MI 48109, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0002-8167-1767"
+      },
+      {
+        "name": "Cian O’Toole",
+        "institutions": [
+          "School of Physics, Trinity College Dublin, The University of Dublin, Dublin 2, Ireland"
+        ],
+        "orcid": "https://orcid.org/0000-0002-1699-2222"
+      },
+      {
+        "name": "Merle A. Schrader",
+        "institutions": [
+          "School of Physics, Trinity College Dublin, The University of Dublin, Dublin 2, Ireland"
+        ],
+        "orcid": "https://orcid.org/0009-0008-9086-8095"
+      },
+      {
+        "name": "Giovanni M. Strampelli",
+        "institutions": [
+          "Institute for Astronomy, University of Edinburgh, Royal Observatory, Blackford Hill, Edinburgh, EH9 3HJ, UK"
+        ],
+        "orcid": "https://orcid.org/0000-0002-1652-420X"
+      }
+    ],
+    "institutions": [
+      "Department of Astronomy, University of Michigan, Ann Arbor, MI 48109, USA",
+      "Center for Astrophysics, Harvard & Smithsonian, 60 Garden Street, Cambridge, MA 02138, USA",
+      "Department of Astronomy, The University of Texas at Austin, 2515 Speedway, Stop C1400, Austin, TX 78712, USA",
+      "Department of Astronomy, University of Wisconsin–Madison, 475 N. Charter Street, Madison, WI 53706, USA",
+      "Department of Physics, University of Wisconsin–Madison, 1150 University Avenue Madison, WI 53706, USA",
+      "Wisconsin Center for Origins Research, University of Wisconsin–Madison, 475 N Charter Street, Madison, WI 53706, USA",
+      "School of Physics, Trinity College Dublin, The University of Dublin, Dublin 2, Ireland",
+      "Department of Astronomy and Astrophysics, University of California, Santa Cruz, Santa Cruz, CA 95064, USA",
+      "Johns Hopkins APL, 11100, Johns Hopkins Road, Laurel, MD 20723, USA",
+      "Institute of Astronomy, University of Cambridge, Madingley Road, Cambridge CB3 0HA, UK",
+      "Department of Physics and Astronomy, The University of North Carolina at Chapel Hill, Chapel Hill, NC 27599-3255, USA",
+      "Department of Astrophysics, University of Zürich, Winterthurerstrasse 190, 8057 Zürich, Switzerland",
+      "Amherst College, Department of Physics & Astronomy, 25 East Drive, Amherst, MA 01002, USA",
+      "Space Telescope Science Institute, 3700 San Martin Drive, Baltimore, MD 21218, USA",
+      "Department of Astrophysics, American Museum of Natural History, 79th street and CPW, New York, NY 10023, USA",
+      "Department of Physics, University of Michigan, Ann Arbor, MI 48109, USA",
+      "Institute for Astronomy, University of Edinburgh, Royal Observatory, Blackford Hill, Edinburgh, EH9 3HJ, UK"
+    ],
+    "affiliation_status": "verified",
+    "affiliation_source": "https://iopscience.iop.org/article/10.3847/2041-8213/aec003",
+    "abstract_source": "https://iopscience.iop.org/article/10.3847/2041-8213/aec003",
+    "abstract_source_type": "publisher_abstract",
+    "abstract_license": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "journal",
+    "journal": "The Astrophysical Journal Letters",
+    "journal_id": "2041-8213",
+    "source_group": "planet",
+    "categories": [],
+    "url": "https://doi.org/10.3847/2041-8213/aec003",
+    "published": "2026-12-09",
+    "publication_date": "2026-12-09",
+    "publication_date_source": "https://iopscience.iop.org/article/10.3847/2041-8213/aec003",
+    "publication_dates": {
+      "published-online": "2026-12-09"
+    },
+    "date_kind": "journal",
+    "first_seen": "2026-12-10T02:03:54.128310+00:00",
+    "updated": "2026-12-09",
+    "metadata_source": "https://iopscience.iop.org/article/10.3847/2041-8213/aec003",
+    "relations": {},
+    "metadata_limited": false
+  },
+  {
+    "id": "doi:10.3847/2041-8213/aec1da",
+    "doi": "10.3847/2041-8213/aec1da",
+    "version_id": "doi:10.3847/2041-8213/aec1da",
+    "title": "Storms Are Brewing in Orion: Multiple Candidate Exomoons Transiting the Super-Jupiter STORM 58",
+    "abstract": "JWST time-series observations of the Orion Nebula have revealed that the light curve of STORM 58, an ≈8.5 Jupiter-mass planet located in a dense stellar region near the Trapezium, shows multiple dimming events consistent with transits of orbiting companions. Here, we analyze the STORM 58 light curve and arrive at a tentative physical interpretation of the system. Numerous tests show no indication that the signals are instrumental systematics or contamination from other sources; instead, they appear astrophysical and on target. Most false positive scenarios are ruled out, and we conclude that while transiting clumps of dust could explain the signals, their morphology is more consistent with transiting exomoons. Under this assumption, we infer the presence of three candidate exomoons with radii of $4.5{6}_{-1.51}^{+8.38}$, $6.5{2}_{-1.73}^{+8.16}$, and $8.8{8}_{-1.94}^{+8.53}$ $R_{\\mathrm{\\oplus}}$ and most probable periods of 0.82, ∼1.5, and ∼3 days. Given the very young age of the system (estimates range from 0.1 to 3 Myr) and the likely presence of H/He envelopes, these radii imply moon masses in the range of 0.5–10 $M_{\\mathrm{\\oplus}}$ and moon/planet mass ratios of 10⁻⁴–10⁻³. SED modeling and ≈30% shallower transits at 2.5 μm than 1.6 μm suggest infrared excess emission consistent with an inner disk or ring system near the Roche limit. STORM 58 may therefore represent an infant analog of the Galilean moons of Jupiter and—if confirmed—would provide a first glimpse at satellite formation beyond the solar system.",
+    "authors": [
+      "Andrew Vanderburg",
+      "Mary Anne Limbach",
+      "Yao Tang",
+      "Matson Garza",
+      "Aster G. Barry-Taylor",
+      "Kaylee Barrera",
+      "Reza Ashtari",
+      "Matthew De Furio",
+      "Fred C. Adams",
+      "Madyson G. Barber",
+      "Gabriele Cugno",
+      "Jonathan J. Fortney",
+      "Kyle Franson",
+      "Brooke Kotten",
+      "Adam Kraus",
+      "Maggie Ju",
+      "Andrew W. Mann",
+      "Allison M. McCarthy",
+      "Pablo Mercader-Perez",
+      "James G. Rogers",
+      "Melinda Soares-Furtado",
+      "Kevin B. Stevenson",
+      "Johanna M. Vos",
+      "Mikayla J. Wilson"
+    ],
+    "author_affiliations": [
+      {
+        "name": "Andrew Vanderburg",
+        "institutions": [
+          "Center for Astrophysics, Harvard & Smithsonian, 60 Garden Street, Cambridge, MA 02138, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0001-7246-5438"
+      },
+      {
+        "name": "Mary Anne Limbach",
+        "institutions": [
+          "Department of Astronomy, University of Michigan, Ann Arbor, MI 48109, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0002-9521-9798"
+      },
+      {
+        "name": "Yao Tang",
+        "institutions": [
+          "Department of Astronomy and Astrophysics, University of California, Santa Cruz, Santa Cruz, CA 95064, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0003-3980-7808"
+      },
+      {
+        "name": "Matson Garza",
+        "institutions": [
+          "Center for Astrophysics, Harvard & Smithsonian, 60 Garden Street, Cambridge, MA 02138, USA"
+        ],
+        "orcid": "https://orcid.org/0009-0004-7835-3356"
+      },
+      {
+        "name": "Aster G. Barry-Taylor",
+        "institutions": [
+          "Department of Astronomy, University of Michigan, Ann Arbor, MI 48109, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0002-0140-4475"
+      },
+      {
+        "name": "Kaylee Barrera",
+        "institutions": [
+          "Center for Astrophysics, Harvard & Smithsonian, 60 Garden Street, Cambridge, MA 02138, USA"
+        ],
+        "orcid": "https://orcid.org/0009-0002-2901-8661"
+      },
+      {
+        "name": "Reza Ashtari",
+        "institutions": [
+          "Johns Hopkins APL, 11100, Johns Hopkins Road, Laurel, MD 20723, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0001-8943-9148"
+      },
+      {
+        "name": "Matthew De Furio",
+        "institutions": [
+          "Department of Astronomy, The University of Texas at Austin, 2515 Speedway, Stop C1400, Austin, TX 78712, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0003-1863-4960"
+      },
+      {
+        "name": "Fred C. Adams",
+        "institutions": [
+          "Department of Astronomy, University of Michigan, Ann Arbor, MI 48109, USA",
+          "Department of Physics, University of Michigan, Ann Arbor, MI 48109, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0002-8167-1767"
+      },
+      {
+        "name": "Madyson G. Barber",
+        "institutions": [
+          "Department of Physics and Astronomy, The University of North Carolina at Chapel Hill, Chapel Hill, NC 27599-3255, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0002-8399-472X"
+      },
+      {
+        "name": "Gabriele Cugno",
+        "institutions": [
+          "Department of Astrophysics, University of Zürich, Winterthurerstrasse 190, 8057 Zürich, Switzerland"
+        ],
+        "orcid": "https://orcid.org/0000-0001-7255-3251"
+      },
+      {
+        "name": "Jonathan J. Fortney",
+        "institutions": [
+          "Department of Astronomy and Astrophysics, University of California, Santa Cruz, Santa Cruz, CA 95064, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0002-9843-4354"
+      },
+      {
+        "name": "Kyle Franson",
+        "institutions": [
+          "Department of Astronomy, University of Michigan, Ann Arbor, MI 48109, USA",
+          "Department of Astronomy and Astrophysics, University of California, Santa Cruz, Santa Cruz, CA 95064, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0003-4557-414X"
+      },
+      {
+        "name": "Brooke Kotten",
+        "institutions": [
+          "Department of Astronomy, University of Michigan, Ann Arbor, MI 48109, USA"
+        ],
+        "orcid": "https://orcid.org/0009-0008-5864-9415"
+      },
+      {
+        "name": "Adam Kraus",
+        "institutions": [
+          "Department of Astronomy, The University of Texas at Austin, 2515 Speedway, Stop C1400, Austin, TX 78712, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0001-9811-568X"
+      },
+      {
+        "name": "Maggie Ju",
+        "institutions": [
+          "Department of Physics, University of Wisconsin–Madison, 1150 University Avenue Madison, WI 53706, USA",
+          "Wisconsin Center for Origins Research, University of Wisconsin–Madison, 475 N Charter Street, Madison, WI 53706, USA"
+        ],
+        "orcid": "https://orcid.org/0009-0000-5553-3291"
+      },
+      {
+        "name": "Andrew W. Mann",
+        "institutions": [
+          "Department of Physics and Astronomy, The University of North Carolina at Chapel Hill, Chapel Hill, NC 27599-3255, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0003-3654-1602"
+      },
+      {
+        "name": "Allison M. McCarthy",
+        "institutions": [
+          "School of Physics, Trinity College Dublin, The University of Dublin, Dublin 2, Ireland"
+        ],
+        "orcid": "https://orcid.org/0000-0003-2015-5029"
+      },
+      {
+        "name": "Pablo Mercader-Perez",
+        "institutions": [
+          "Department of Electrical Engineering and Computer Science, MIT, USA",
+          "MIT Kavli Institute for Astrophysics and Space Research, USA"
+        ],
+        "orcid": "https://orcid.org/0009-0006-2956-7969"
+      },
+      {
+        "name": "James G. Rogers",
+        "institutions": [
+          "Institute of Astronomy, University of Cambridge, Madingley Road, Cambridge CB3 0HA, UK"
+        ],
+        "orcid": "https://orcid.org/0000-0001-7615-6798"
+      },
+      {
+        "name": "Melinda Soares-Furtado",
+        "institutions": [
+          "Department of Physics, University of Wisconsin–Madison, 1150 University Avenue Madison, WI 53706, USA",
+          "Wisconsin Center for Origins Research, University of Wisconsin–Madison, 475 N Charter Street, Madison, WI 53706, USA",
+          "Department of Astronomy, University of Wisconsin–Madison, 475 N. Charter St., Madison, WI 53706, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0001-7493-7419"
+      },
+      {
+        "name": "Kevin B. Stevenson",
+        "institutions": [
+          "Johns Hopkins APL, 11100, Johns Hopkins Road, Laurel, MD 20723, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0002-7352-7941"
+      },
+      {
+        "name": "Johanna M. Vos",
+        "institutions": [
+          "School of Physics, Trinity College Dublin, The University of Dublin, Dublin 2, Ireland"
+        ],
+        "orcid": "https://orcid.org/0000-0003-0489-1528"
+      },
+      {
+        "name": "Mikayla J. Wilson",
+        "institutions": [
+          "Department of Astronomy and Astrophysics, University of California, Santa Cruz, Santa Cruz, CA 95064, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0003-3008-1975"
+      }
+    ],
+    "institutions": [
+      "Center for Astrophysics, Harvard & Smithsonian, 60 Garden Street, Cambridge, MA 02138, USA",
+      "Department of Astronomy, University of Michigan, Ann Arbor, MI 48109, USA",
+      "Department of Astronomy and Astrophysics, University of California, Santa Cruz, Santa Cruz, CA 95064, USA",
+      "Johns Hopkins APL, 11100, Johns Hopkins Road, Laurel, MD 20723, USA",
+      "Department of Astronomy, The University of Texas at Austin, 2515 Speedway, Stop C1400, Austin, TX 78712, USA",
+      "Department of Physics, University of Michigan, Ann Arbor, MI 48109, USA",
+      "Department of Physics and Astronomy, The University of North Carolina at Chapel Hill, Chapel Hill, NC 27599-3255, USA",
+      "Department of Astrophysics, University of Zürich, Winterthurerstrasse 190, 8057 Zürich, Switzerland",
+      "Department of Physics, University of Wisconsin–Madison, 1150 University Avenue Madison, WI 53706, USA",
+      "Wisconsin Center for Origins Research, University of Wisconsin–Madison, 475 N Charter Street, Madison, WI 53706, USA",
+      "School of Physics, Trinity College Dublin, The University of Dublin, Dublin 2, Ireland",
+      "Department of Electrical Engineering and Computer Science, MIT, USA",
+      "MIT Kavli Institute for Astrophysics and Space Research, USA",
+      "Institute of Astronomy, University of Cambridge, Madingley Road, Cambridge CB3 0HA, UK",
+      "Department of Astronomy, University of Wisconsin–Madison, 475 N. Charter St., Madison, WI 53706, USA"
+    ],
+    "affiliation_status": "verified",
+    "affiliation_source": "https://iopscience.iop.org/article/10.3847/2041-8213/aec1da",
+    "abstract_source": "https://iopscience.iop.org/article/10.3847/2041-8213/aec1da",
+    "abstract_source_type": "publisher_abstract",
+    "abstract_license": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "journal",
+    "journal": "The Astrophysical Journal Letters",
+    "journal_id": "2041-8213",
+    "source_group": "planet",
+    "categories": [],
+    "url": "https://doi.org/10.3847/2041-8213/aec1da",
+    "published": "2026-12-09",
+    "publication_date": "2026-12-09",
+    "publication_date_source": "https://iopscience.iop.org/article/10.3847/2041-8213/aec1da",
+    "publication_dates": {
+      "published-online": "2026-12-09"
+    },
+    "date_kind": "journal",
+    "first_seen": "2026-12-10T02:03:54.128310+00:00",
+    "updated": "2026-12-09",
+    "metadata_source": "https://iopscience.iop.org/article/10.3847/2041-8213/aec1da",
+    "relations": {},
+    "metadata_limited": false
+  },
+  {
+    "id": "doi:10.3847/1538-4357/aebf75",
+    "doi": "10.3847/1538-4357/aebf75",
+    "version_id": "doi:10.3847/1538-4357/aebf75",
+    "title": "Young Planets around Young Accreting Stars. II. Circumplanetary Disk Formation and Accretion",
+    "abstract": "We present global 3D ideal-MHD simulations of young giant planets in a protoplanetary disk (PPD) undergoing magnetospheric accretion onto its host star. Extending our previous work, we insert three planets with planet-to-star mass ratio q = 0.01 (∼10 Jupiter masses) at 0.45, 0.9, and 1.8 times the magnetospheric truncation radius, $R_{\\mathrm{T}}$, thereby probing the low-density cavity, disk-cavity boundary, and turbulent inner disk. The outermost two planets develop circumplanetary disks (CPDs), whereas the innermost planet forms no persistent bound structure because its high velocity relative to the magnetosphere reduces the effective Bondi radius below the planet’s size. The outermost planet forms a stable, coplanar CPD whose inner region is rotationally supported and rotates at nearly the local Keplerian speed within ∼0.25 Hill radii. High-latitude inflow and midplane decretion produce meridional circulation and continuous recycling between the CPD and surrounding disk. Inflow through the Hill sphere is comparable to previous Hill-based hydrodynamic estimates. The middle planet, located near $R_{\\mathrm{T}}$, develops a persistent polar CPD whose angular-momentum vector is parallel to the disk midplane, demonstrating that coherent circumplanetary structures can form within highly dynamic magnetospheric flows. Based on both the effective Bondi radius and thermal-mass criterion, we identify conditions under which massive giant planets form CPDs in the inner disk. Estimated planetary inflow accretion rates imply mass-doubling timescales ≳10 Myr due to the low disk surface density, suggesting that, in the magnetically active zone, these planets undergo only limited late-stage growth before disk dispersal.",
+    "authors": [
+      "Arturo Cevallos Soto",
+      "Zhaohuan Zhu"
+    ],
+    "author_affiliations": [
+      {
+        "name": "Arturo Cevallos Soto",
+        "institutions": [
+          "Department of Physics and Astronomy, University of Nevada, Las Vegas, 4505 S. Maryland Parkway, Las Vegas, NV 89154, USA",
+          "Nevada Center for Astrophysics, University of Nevada, Las Vegas, 4505 S. Maryland Parkway, Las Vegas, NV 89154, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0003-2975-5362"
+      },
+      {
+        "name": "Zhaohuan Zhu",
+        "institutions": [
+          "Department of Physics and Astronomy, University of Nevada, Las Vegas, 4505 S. Maryland Parkway, Las Vegas, NV 89154, USA",
+          "Nevada Center for Astrophysics, University of Nevada, Las Vegas, 4505 S. Maryland Parkway, Las Vegas, NV 89154, USA"
+        ],
+        "orcid": "https://orcid.org/0000-0003-3616-6822"
+      }
+    ],
+    "institutions": [
+      "Department of Physics and Astronomy, University of Nevada, Las Vegas, 4505 S. Maryland Parkway, Las Vegas, NV 89154, USA",
+      "Nevada Center for Astrophysics, University of Nevada, Las Vegas, 4505 S. Maryland Parkway, Las Vegas, NV 89154, USA"
+    ],
+    "affiliation_status": "verified",
+    "affiliation_source": "https://iopscience.iop.org/article/10.3847/1538-4357/aebf75",
+    "abstract_source": "https://iopscience.iop.org/article/10.3847/1538-4357/aebf75",
+    "abstract_source_type": "publisher_abstract",
+    "abstract_license": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "journal",
+    "journal": "The Astrophysical Journal",
+    "journal_id": "1538-4357",
+    "source_group": "planet",
+    "categories": [],
+    "url": "https://doi.org/10.3847/1538-4357/aebf75",
+    "published": "2026-12-09",
+    "publication_date": "2026-12-09",
+    "publication_date_source": "https://iopscience.iop.org/article/10.3847/1538-4357/aebf75",
+    "publication_dates": {
+      "published-online": "2026-12-09"
+    },
+    "date_kind": "journal",
+    "first_seen": "2026-12-10T02:03:54.128310+00:00",
+    "updated": "2026-12-09",
+    "metadata_source": "https://iopscience.iop.org/article/10.3847/1538-4357/aebf75",
+    "relations": {
+      "has-preprint": [
+        {
+          "id": "https://arxiv.org/abs/2610.38097"
+        }
+      ]
+    },
+    "metadata_limited": false
+  },
+  {
+    "id": "doi:10.3847/1538-4357/aec396",
+    "doi": "10.3847/1538-4357/aec396",
+    "version_id": "doi:10.3847/1538-4357/aec396",
+    "title": "Comet C/2022 E3 (ZTF) After Perihelion: Dust Production and Ice Sublimation",
+    "abstract": "We investigate the post-perihelion activity of comet C/2022 E3 (ZTF) using nine epochs of Zwicky Transient Facility imaging from 2023 January 23 to March 17 and published spatially resolved $H_{\\mathrm{2}}$O observations from February 9. The effective scattering cross section within projected aperture radii of 4000–16,000 km declined by factors of 2.4–2.9. Dust-dynamical modeling reproduces the main morphological and photometric trends. For the adopted grain-size distribution and ejection-speed law, the inferred dust production decreases from approximately 1.4 × 10³ kg s⁻¹ near perihelion to 4.6 × 10² kg s⁻¹ about 60 days later, approximately following ${\\dot{M}}_{{\\rm{d}}}\\propto {r}_{{\\rm{H}}}^{-3.3}$ outside a candidate early-February enhancement. An inferred increase of 10%–15% around February 9 coincides with a steeper radial surface-brightness profile, consistent with a temporary increase in dust supply to the inner coma. At the same epoch, the $H_{\\mathrm{2}}$O rotational-temperature profile shows an antisunward-displaced warm region. An asymmetric distributed-source model can account for this feature, with a preferred effective half-release distance of approximately 300 km. Thermophysical calculations indicate that this release scale can be matched by pure-ice grains with initial radii of order 1 μm. Assigning the entire February 9 scattering cross section within 4000 km to these grains yields a characteristic sublimation rate equivalent to approximately 20% of the measured water production.",
+    "authors": [
+      "Bin Liu",
+      "Xiaoping Zhang",
+      "Wenqi Guo",
+      "Zizhe Cai",
+      "Xiaodong Liu",
+      "Man-To Hui"
+    ],
+    "author_affiliations": [
+      {
+        "name": "Bin Liu",
+        "institutions": [
+          "State Key Laboratory of Lunar and Planetary Sciences, Macau University of Science and Technology, Taipa, Macau 999078, People’s Republic of China"
+        ],
+        "orcid": "https://orcid.org/0009-0004-3405-9235"
+      },
+      {
+        "name": "Xiaoping Zhang",
+        "institutions": [
+          "State Key Laboratory of Lunar and Planetary Sciences, Macau University of Science and Technology, Taipa, Macau 999078, People’s Republic of China",
+          "Macau University of Science and Technology Zhuhai, MUST Science and Technology Research Institute, People’s Republic of China"
+        ],
+        "orcid": "https://orcid.org/0000-0002-4306-5213"
+      },
+      {
+        "name": "Wenqi Guo",
+        "institutions": [
+          "School of Aeronautics and Astronautics, Shenzhen Campus of Sun Yat-sen University, Shenzhen, Guangdong 518107, People’s Republic of China"
+        ],
+        "orcid": null
+      },
+      {
+        "name": "Zizhe Cai",
+        "institutions": [
+          "School of Aeronautics and Astronautics, Shenzhen Campus of Sun Yat-sen University, Shenzhen, Guangdong 518107, People’s Republic of China"
+        ],
+        "orcid": null
+      },
+      {
+        "name": "Xiaodong Liu",
+        "institutions": [
+          "School of Aeronautics and Astronautics, Shenzhen Campus of Sun Yat-sen University, Shenzhen, Guangdong 518107, People’s Republic of China"
+        ],
+        "orcid": "https://orcid.org/0000-0001-9329-0315"
+      },
+      {
+        "name": "Man-To Hui",
+        "institutions": [
+          "Shanghai Astronomical Observatory, Chinese Academy of Sciences, No. 80 Rd Nandan, Shanghai 200030, Mainland, People’s Republic of China"
+        ],
+        "orcid": "https://orcid.org/0000-0001-9067-7477"
+      }
+    ],
+    "institutions": [
+      "State Key Laboratory of Lunar and Planetary Sciences, Macau University of Science and Technology, Taipa, Macau 999078, People’s Republic of China",
+      "Macau University of Science and Technology Zhuhai, MUST Science and Technology Research Institute, People’s Republic of China",
+      "School of Aeronautics and Astronautics, Shenzhen Campus of Sun Yat-sen University, Shenzhen, Guangdong 518107, People’s Republic of China",
+      "Shanghai Astronomical Observatory, Chinese Academy of Sciences, No. 80 Rd Nandan, Shanghai 200030, Mainland, People’s Republic of China"
+    ],
+    "affiliation_status": "verified",
+    "affiliation_source": "https://iopscience.iop.org/article/10.3847/1538-4357/aec396",
+    "abstract_source": "https://iopscience.iop.org/article/10.3847/1538-4357/aec396",
+    "abstract_source_type": "publisher_abstract",
+    "abstract_license": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "journal",
+    "journal": "The Astrophysical Journal",
+    "journal_id": "1538-4357",
+    "source_group": "planet",
+    "categories": [],
+    "url": "https://doi.org/10.3847/1538-4357/aec396",
+    "published": "2026-12-09",
+    "publication_date": "2026-12-09",
+    "publication_date_source": "https://iopscience.iop.org/article/10.3847/1538-4357/aec396",
+    "publication_dates": {
+      "published-online": "2026-12-09"
+    },
+    "date_kind": "journal",
+    "first_seen": "2026-12-10T02:03:54.128310+00:00",
+    "updated": "2026-12-09",
+    "metadata_source": "https://iopscience.iop.org/article/10.3847/1538-4357/aec396",
+    "relations": {},
+    "metadata_limited": false
+  }
+]
