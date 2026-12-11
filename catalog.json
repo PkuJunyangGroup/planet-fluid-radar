@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:37:27.250712+00:00",
+  "generated_at": "2026-12-11T02:12:08.209025+00:00",
   "ai_enabled": false,
   "sources": {
     "astro-ph.EP": {
@@ -260,8 +260,8 @@
       "name": "Exoplanet.eu bibliography",
       "url": "https://exoplanet.eu/bibliography/all/",
       "status": "ok",
-      "last_attempt": "2026-12-10T23:21:46.899481+08:00",
-      "last_success": "2026-12-10T23:21:46.899481+08:00",
+      "last_attempt": "2026-12-11T10:10:11.530840+08:00",
+      "last_success": "2026-12-11T10:10:11.530840+08:00",
       "coverage_since": "2026-09-25",
       "pages_checked": 3,
       "fetched": 29,
@@ -1136,6 +1136,85 @@
           "version_date": "2026-12-09T18:57:01+00:00",
           "metadata_source": null,
           "affiliation_source": "https://arxiv.org/html/2612.15481v1"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "arXiv"
+      ],
+      "journals": [],
+      "source_groups": [],
+      "intake_kind": "recent"
+    },
+    {
+      "id": "2612.15394",
+      "version_id": "2612.15394v1",
+      "title": "Nearly coplanar orbits of giant planets with periods between one month and a century, from Gaia DR4 and Hipparcos",
+      "abstract": "Mutual inclination--the angle between the orbital planes of planets--is a key diagnostic of the architecture and dynamical history of multi-planet systems, but remained so far largely unknown for systems hosting multiple long-period giant planets. Transits and radial velocities are not well suited to measure mutual inclinations. \\emph{Gaia} Data Release 4 (DR4) provided epoch astrometry across the entire sky, enabling three-dimensional orbit characterization. Many of the brightest and nearest known multi-outer giant planet systems have already been extensively monitored with radial velocities, making them prime targets for joint Gaia+RV orbit investigation. Adding \\emph{Hipparcos} astrometry additionally allows to constrain the alignment between planets well sampled by Gaia and those on longer orbits. We identify 39 known systems with at least two giant planets and large predicted astrometric signals and jointly fit Gaia DR4 epoch astrometry and archival RVs, adding Hipparcos intermediate astrometry for 23 systems. Our sample favors a population concentrated at low mutual inclinations. We constrained their population-scale mutual-inclination Fisher width to 9.6 degrees. The predominance of low mutual inclinations is consistent with formation in a common disk and retention or subsequent recovery of alignment.",
+      "published": "2026-12-09T18:05:07Z",
+      "updated": "2026-12-09T18:05:07Z",
+      "authors": [
+        "Kamil K. Kalinowski",
+        "Simon H. Albrecht"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "url": "https://arxiv.org/abs/2612.15394",
+      "pdf": "https://arxiv.org/pdf/2612.15394v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-10T15:21:09.254132+00:00",
+      "version_changed": false,
+      "topics": [
+        "orbital"
+      ],
+      "matches": {},
+      "status": "candidate",
+      "reason": "Original abstract reviewed: joint Gaia, radial-velocity and Hipparcos fits constrain the mutual inclinations of known multi-giant-planet systems, directly testing orbital architecture. Preserve first_seen from the scheduled intake.",
+      "tags": [],
+      "method": "manual",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "Department of Physics and Astronomy, Aarhus University, Ny Munkegade 120, DK-8000 Aarhus C, Denmark"
+      ],
+      "author_affiliations": [
+        {
+          "name": "K. K. Kalinowski",
+          "institutions": [
+            "Department of Physics and Astronomy, Aarhus University, Ny Munkegade 120, DK-8000 Aarhus C, Denmark"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "S. H. Albrecht",
+          "institutions": [
+            "Department of Physics and Astronomy, Aarhus University, Ny Munkegade 120, DK-8000 Aarhus C, Denmark"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.15394v1",
+      "publication_date": "2026-12-10",
+      "publication_date_source": "https://arxiv.org/abs/2612.15394v1",
+      "version_date": "2026-12-09T18:05:07+00:00",
+      "variants": [
+        {
+          "id": "2612.15394",
+          "source": "arXiv",
+          "journal": null,
+          "journal_id": null,
+          "title": "Nearly coplanar orbits of giant planets with periods between one month and a century, from Gaia DR4 and Hipparcos",
+          "url": "https://arxiv.org/abs/2612.15394",
+          "doi": "",
+          "version_id": "2612.15394v1",
+          "first_seen": "2026-12-10T15:21:09.254132+00:00",
+          "publication_date": "2026-12-10",
+          "version_date": "2026-12-09T18:05:07+00:00",
+          "metadata_source": null,
+          "affiliation_source": "https://arxiv.org/html/2612.15394v1"
         }
       ],
       "match_basis": [],
@@ -48860,151 +48939,6 @@
       "intake_kind": "recent"
     },
     {
-      "id": "doi:10.1029/2026je009733",
-      "doi": "10.1029/2026je009733",
-      "version_id": "doi:10.1029/2026je009733",
-      "title": "Quantifying Geomorphological Evidence of Aqueous Minerals on Mars Using Deep Learning",
-      "abstract": "Abstract Water‐related geomorphic features on the Martian surface, such as gullies, channels, and sedimentary fans, provide important evidence of past fluvial activity and the possible presence of water ice. By combining this geomorphological evidence with the spatial distribution of aqueous minerals, it is possible not only to confirm the occurrence of past aqueous activity but also to provide key insights into the geological evolution, hydrological cycles, and atmospheric changes of Mars. Traditional analyses of geomorphological evidence rely primarily on manual visual interpretation and emphasize qualitative explanations based on morphological characteristics and geological context, making it difficult to quantify the strength of associations between different landform types and aqueous‐mineral distributions through visual assessment alone. In this study, we utilized high‐resolution imaging data and existing aqueous mineral detection results to propose a quantifiable geomorphic correlation analysis model based on deep learning, revealing the relationship between geomorphological evidence and mineral distribution. Specifically, we adopted an artificial intelligence model to identify the landforms on the Martian surface and predict aqueous minerals, and at the same time proposed a quantifiable method for analyzing the correlation between landforms and minerals. We conducted tests in the Mawrth Vallis and Nili Fossae areas, and the results indicated that there was a strong correlation between “Textured Terrain” (tex) and “Mixed Terrain” (mix) and aqueous minerals. These results quantify the spatial associations between geomorphological features and predicted aqueous‐mineral distributions in the study areas, providing insights into the geomorphological context of aqueous‐mineral occurrence.",
-      "authors": [
-        "Rong Huang",
-        "Qifang Zheng",
-        "Yusheng Xu",
-        "Hong Tang",
-        "Peiqi Ye",
-        "Sicong Liu",
-        "Xiaohua Tong"
-      ],
-      "author_affiliations": [
-        {
-          "name": "Rong Huang",
-          "institutions": [
-            "College of Surveying and Geo‐Informatics Tongji University Shanghai China",
-            "Shanghai Key Laboratory for Planetary Mapping and Remote Sensing for Deep Space Exploration Shanghai China"
-          ],
-          "orcid": null
-        },
-        {
-          "name": "Qifang Zheng",
-          "institutions": [
-            "College of Surveying and Geo‐Informatics Tongji University Shanghai China"
-          ],
-          "orcid": "https://orcid.org/0009-0004-8478-9551"
-        },
-        {
-          "name": "Yusheng Xu",
-          "institutions": [
-            "College of Surveying and Geo‐Informatics Tongji University Shanghai China",
-            "Shanghai Key Laboratory for Planetary Mapping and Remote Sensing for Deep Space Exploration Shanghai China"
-          ],
-          "orcid": "https://orcid.org/0000-0001-5571-7808"
-        },
-        {
-          "name": "Hong Tang",
-          "institutions": [
-            "Center for Lunar and Planetary Sciences Institute of Geochemistry Chinese Academy of Sciences Guiyang China"
-          ],
-          "orcid": null
-        },
-        {
-          "name": "Peiqi Ye",
-          "institutions": [
-            "College of Surveying and Geo‐Informatics Tongji University Shanghai China"
-          ],
-          "orcid": null
-        },
-        {
-          "name": "Sicong Liu",
-          "institutions": [
-            "College of Surveying and Geo‐Informatics Tongji University Shanghai China",
-            "Shanghai Key Laboratory for Planetary Mapping and Remote Sensing for Deep Space Exploration Shanghai China"
-          ],
-          "orcid": "https://orcid.org/0000-0003-1612-4844"
-        },
-        {
-          "name": "Xiaohua Tong",
-          "institutions": [
-            "College of Surveying and Geo‐Informatics Tongji University Shanghai China",
-            "Shanghai Key Laboratory for Planetary Mapping and Remote Sensing for Deep Space Exploration Shanghai China"
-          ],
-          "orcid": null
-        }
-      ],
-      "institutions": [
-        "College of Surveying and Geo‐Informatics Tongji University Shanghai China",
-        "Shanghai Key Laboratory for Planetary Mapping and Remote Sensing for Deep Space Exploration Shanghai China",
-        "Center for Lunar and Planetary Sciences Institute of Geochemistry Chinese Academy of Sciences Guiyang China"
-      ],
-      "affiliation_status": "verified",
-      "affiliation_source": "https://api.crossref.org/works/10.1029%2F2026je009733",
-      "source": "journal",
-      "journal": "Journal of Geophysical Research: Planets",
-      "journal_id": "2169-9100",
-      "source_group": "planet",
-      "categories": [],
-      "url": "https://doi.org/10.1029/2026je009733",
-      "published": "2026-12-10",
-      "publication_date": "2026-12-10",
-      "publication_date_source": "Crossref publisher metadata",
-      "date_kind": "journal",
-      "first_seen": "2026-12-10T15:21:54.250796+00:00",
-      "updated": "2026-12-10T11:10:35Z",
-      "metadata_source": "https://api.crossref.org/works/10.1029%2F2026je009733",
-      "relations": {},
-      "metadata_limited": false,
-      "publication_dates": {
-        "published-online": "2026-12-10",
-        "published-print": "2026-12"
-      },
-      "topics": [
-        "cryosphere"
-      ],
-      "matches": {
-        "climate": [
-          "hydrological cycle"
-        ],
-        "cryosphere": [
-          "water ice"
-        ]
-      },
-      "status": "candidate",
-      "reason": "关联线索：hydrological cycle、water ice",
-      "tags": [
-        "水循环 · Water cycle",
-        "海冰与表层 · Ice & surface"
-      ],
-      "method": "keyword",
-      "fit_score": 42,
-      "fit_matches": [],
-      "variants": [
-        {
-          "id": "doi:10.1029/2026je009733",
-          "source": "journal",
-          "journal": "Journal of Geophysical Research: Planets",
-          "journal_id": "2169-9100",
-          "title": "Quantifying Geomorphological Evidence of Aqueous Minerals on Mars Using Deep Learning",
-          "url": "https://doi.org/10.1029/2026je009733",
-          "doi": "10.1029/2026je009733",
-          "version_id": "doi:10.1029/2026je009733",
-          "first_seen": "2026-12-10T15:21:54.250796+00:00",
-          "publication_date": "2026-12-10",
-          "version_date": null,
-          "metadata_source": "https://api.crossref.org/works/10.1029%2F2026je009733",
-          "affiliation_source": "https://api.crossref.org/works/10.1029%2F2026je009733"
-        }
-      ],
-      "match_basis": [],
-      "source_types": [
-        "journal"
-      ],
-      "journals": [
-        "Journal of Geophysical Research: Planets"
-      ],
-      "source_groups": [
-        "planet"
-      ],
-      "intake_kind": "recent"
-    },
-    {
       "id": "doi:10.3847/1538-4357/aeb937",
       "doi": "10.3847/1538-4357/aeb937",
       "version_id": "doi:10.3847/1538-4357/aeb937",
@@ -49021,49 +48955,63 @@
         {
           "name": "Evan L. Sneed",
           "institutions": [
-            "University of California"
+            "Department of Earth and Planetary Sciences, University of California, Riverside",
+            "Center for Astrobiology and Analog Worlds, University of California, Riverside"
           ],
-          "orcid": "https://orcid.org/0000-0001-5290-1001"
+          "orcid": "https://orcid.org/0000-0001-5290-1001",
+          "affiliation_source": "https://iopscience.iop.org/article/10.3847/1538-4357/aeb937",
+          "affiliation_checked_at": "2026-12-11"
         },
         {
           "name": "Edward W. Schwieterman",
           "institutions": [
-            "University of California",
-            "Blue Marble Space Institute of Science"
+            "Department of Earth and Planetary Sciences, University of California, Riverside",
+            "Center for Astrobiology and Analog Worlds, University of California, Riverside",
+            "Blue Marble Space Institute of Science, Seattle, WA 98104, USA"
           ],
-          "orcid": "https://orcid.org/0000-0002-2949-2163"
+          "orcid": "https://orcid.org/0000-0002-2949-2163",
+          "affiliation_source": "https://iopscience.iop.org/article/10.3847/1538-4357/aeb937",
+          "affiliation_checked_at": "2026-12-11"
         },
         {
           "name": "Sarah R. Peacock",
           "institutions": [
-            "University of Maryland",
-            "NASA Goddard Space Flight Center"
+            "University of Maryland, Baltimore County",
+            "NASA Goddard Space Flight Center, Greenbelt, MD 20771, USA"
           ],
-          "orcid": "https://orcid.org/0000-0002-1046-025X"
+          "orcid": "https://orcid.org/0000-0002-1046-025X",
+          "affiliation_source": "https://iopscience.iop.org/article/10.3847/1538-4357/aeb937",
+          "affiliation_checked_at": "2026-12-11"
         },
         {
           "name": "Nicholas F. Wogan",
           "institutions": [
-            "SETI Institute",
-            "NASA Ames Research Center"
+            "SETI Institute, Mountain View, CA 94043, USA",
+            "NASA Ames Research Center, Moffett Field, CA 94035, USA"
           ],
-          "orcid": "https://orcid.org/0000-0002-0413-3308"
+          "orcid": "https://orcid.org/0000-0002-0413-3308",
+          "affiliation_source": "https://iopscience.iop.org/article/10.3847/1538-4357/aeb937",
+          "affiliation_checked_at": "2026-12-11"
         },
         {
           "name": "Timothy W. Lyons",
           "institutions": [
-            "University of California"
+            "Department of Earth and Planetary Sciences, University of California, Riverside",
+            "Center for Astrobiology and Analog Worlds, University of California, Riverside"
           ],
-          "orcid": "https://orcid.org/0000-0001-8674-6775"
+          "orcid": "https://orcid.org/0000-0001-8674-6775",
+          "affiliation_source": "https://iopscience.iop.org/article/10.3847/1538-4357/aeb937",
+          "affiliation_checked_at": "2026-12-11"
         }
       ],
       "institutions": [
-        "University of California",
-        "Blue Marble Space Institute of Science",
-        "University of Maryland",
-        "NASA Goddard Space Flight Center",
-        "SETI Institute",
-        "NASA Ames Research Center"
+        "Department of Earth and Planetary Sciences, University of California, Riverside",
+        "Center for Astrobiology and Analog Worlds, University of California, Riverside",
+        "Blue Marble Space Institute of Science, Seattle, WA 98104, USA",
+        "University of Maryland, Baltimore County",
+        "NASA Goddard Space Flight Center, Greenbelt, MD 20771, USA",
+        "SETI Institute, Mountain View, CA 94043, USA",
+        "NASA Ames Research Center, Moffett Field, CA 94035, USA"
       ],
       "affiliation_status": "verified",
       "affiliation_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faeb937",
@@ -50605,6 +50553,7 @@
       "2612.13499",
       "2612.13527",
       "2612.15195",
+      "2612.15394",
       "2612.15481",
       "doi:10.1029/2025je009191",
       "doi:10.1029/2025je009300",
@@ -50931,7 +50880,8 @@
       "2611.36252": "recent",
       "2505.22186": "recent",
       "doi:10.1029/2026je009733": "recent",
-      "doi:10.3847/1538-4357/aeb937": "recent"
+      "doi:10.3847/1538-4357/aeb937": "recent",
+      "2612.15394": "recent"
     },
     "policy": {
       "recent_days": 2,
@@ -52573,26 +52523,13 @@
   "record_count": 4063,
   "merged_count": 45,
   "daily_brief": {
-    "date": "2026-12-10",
-    "built_at": "2026-12-10T15:37:27.250881+00:00",
+    "date": "2026-12-11",
+    "built_at": "2026-12-11T02:12:08.209259+00:00",
     "review_basis": "Automated rule screening; reading review is recorded separately.",
-    "new_count": 10,
-    "recent_ids": [
-      "2612.15481",
-      "2612.15195",
-      "2611.36252",
-      "2505.22186",
-      "doi:10.1029/2026je009733",
-      "doi:10.3847/1538-4357/aeb937",
-      "doi:10.3847/1538-4357/aebf75",
-      "doi:10.3847/1538-4357/aec396",
-      "doi:10.3847/2041-8213/aec1da",
-      "doi:10.3847/2041-8213/aec003"
-    ],
+    "new_count": 0,
+    "recent_ids": [],
     "older_ids": [],
-    "updated_ids": [
-      "2611.16782"
-    ],
+    "updated_ids": [],
     "source_issues": []
   }
 }
