@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:34:11.794531+00:00",
+  "generated_at": "2026-12-12T02:12:25.132303+00:00",
   "ai_enabled": false,
   "sources": {
     "astro-ph.EP": {
@@ -260,12 +260,12 @@
       "name": "Exoplanet.eu bibliography",
       "url": "https://exoplanet.eu/bibliography/all/",
       "status": "ok",
-      "last_attempt": "2026-12-12T00:21:51.873362+08:00",
-      "last_success": "2026-12-12T00:21:51.873362+08:00",
+      "last_attempt": "2026-12-12T10:09:39.738166+08:00",
+      "last_success": "2026-12-12T10:09:39.738166+08:00",
       "coverage_since": "2026-09-25",
-      "pages_checked": 2,
-      "fetched": 14,
-      "retained": 2,
+      "pages_checked": 1,
+      "fetched": 0,
+      "retained": 0,
       "method": "daily incremental bibliography page scan; candidate-only"
     }
   },
@@ -1322,6 +1322,206 @@
           "version_date": "2026-12-10T18:55:46+00:00",
           "metadata_source": null,
           "affiliation_source": "https://arxiv.org/html/2612.17311v1"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "arXiv"
+      ],
+      "journals": [],
+      "source_groups": [],
+      "intake_kind": "recent"
+    },
+    {
+      "id": "2612.17150",
+      "version_id": "2612.17150v1",
+      "title": "Storms are Brewing in Orion: A First Look at Variability Results from a Sample of Young Substellar Worlds",
+      "abstract": "Temporal observations of substellar worlds are a powerful probe of their rotation and atmospheric processes. For young substellar objects, variability can arise from rotational modulation of atmospheric structures or from other sources, and distinguishing between these mechanisms is necessary before using variability to measure rotation. We present a population-level analysis of near-IR variability from JWST GO 8155 at 1.6 and 2.5 $μ$m for substellar objects in the $\\sim$1 Myr Orion Nebula Cluster. The complete survey captures $\\sim$250 unsaturated light curves, but in this \"first look\" paper, we focus on sources with dual-band monitoring (36 sources) and single-band targets of interest (15 additional sources). In the dual-band sample, 29 objects have detectable variability including objects with estimated masses as low as 2.9$M_{\\textrm{Jup}}$. We find that 14 of those 29 have periodic variability signatures that could be attributed to rotationally modulated variability. Their inferred periods span from tens to hundreds of hours with peak-to-peak amplitudes from $<$1\\% to tens of percent. We fit the mass-period relation to sources nearly an order of magnitude less massive than previous studies and find tentative evidence of a positive relation. Together, these results show that variability is common in the planetary-mass regime at an age of $\\sim1$\\,Myr, when rotational modulation, magnetic or accretion-driven processes, and circum-substellar material can produce complex and diverse substellar light curves. Longer continuous monitoring is needed to robustly constrain rotation periods and investigate the evolution of atmospheric variability in the youngest planetary-mass objects and brown dwarfs.",
+      "published": "2026-12-10T17:26:36Z",
+      "updated": "2026-12-10T17:26:36Z",
+      "authors": [
+        "Allison M. McCarthy",
+        "Mary Anne Limbach",
+        "Andrew Vanderburg",
+        "Johanna M. Vos",
+        "Merle A. Schrader",
+        "Daniella Bardalez Gagliuffi",
+        "Matthew De Furio",
+        "Evert Nasedkin",
+        "Reza Ashtari",
+        "Kaylee Barrera",
+        "Kyle Franson",
+        "Matson Garza",
+        "Maggie Ju",
+        "Brooke Kotten",
+        "Melinda Soares-Furtado"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.SR"
+      ],
+      "url": "https://arxiv.org/abs/2612.17150",
+      "pdf": "https://arxiv.org/pdf/2612.17150v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-11T16:21:19.097197+00:00",
+      "version_changed": false,
+      "topics": [
+        "planetary",
+        "detection"
+      ],
+      "matches": {},
+      "status": "candidate",
+      "reason": "Original abstract reviewed: dedicated variability analysis finds rotational candidates and population-level near-IR variability down to planetary masses; distinct from STORM program overview and STORM 58 transit analyses.",
+      "tags": [],
+      "method": "manual",
+      "fit_score": 0,
+      "fit_matches": [
+        "系外行星观测表征"
+      ],
+      "institutions": [
+        "School of Physics, Trinity College Dublin, The University of Dublin, Dublin 2, Ireland",
+        "Department of Astronomy, University of Michigan, Ann Arbor, MI 48109, USA",
+        "Center for Astrophysics, Harvard & Smithsonian, 60 Garden Street, Cambridge, MA 02138, USA",
+        "Department of Physics & Astronomy, Amherst College, 25 East Drive, Amherst, MA 01002, USA",
+        "Department of Astronomy, The University of Texas at Austin, 2515 Speedway, Stop C1400, Austin, TX 78712, USA",
+        "Johns Hopkins APL, 11100 Johns Hopkins Rd, Laurel, MD 20723, USA",
+        "Department of Astronomy & Astrophysics, University of California, Santa Cruz, Santa Cruz, CA 95064, USA",
+        "Department of Physics, University of Wisconsin–Madison, 1150 University Avenue, Madison, WI 53706, USA",
+        "Wisconsin Center for Origins Research, University of Wisconsin–Madison, 475 N Charter St, Madison, WI 53706, USA",
+        "Department of Astronomy, University of Wisconsin–Madison, 475 N. Charter St., Madison, WI 53706, USA"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Allison M. McCarthy",
+          "institutions": [
+            "School of Physics, Trinity College Dublin, The University of Dublin, Dublin 2, Ireland"
+          ],
+          "orcid": "https://orcid.org/0000-0003-2015-5029"
+        },
+        {
+          "name": "Mary Anne Limbach",
+          "institutions": [
+            "Department of Astronomy, University of Michigan, Ann Arbor, MI 48109, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9521-9798"
+        },
+        {
+          "name": "Andrew Vanderburg",
+          "institutions": [
+            "Center for Astrophysics, Harvard & Smithsonian, 60 Garden Street, Cambridge, MA 02138, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7246-5438"
+        },
+        {
+          "name": "Johanna M. Vos",
+          "institutions": [
+            "School of Physics, Trinity College Dublin, The University of Dublin, Dublin 2, Ireland"
+          ],
+          "orcid": "https://orcid.org/0000-0003-0489-1528"
+        },
+        {
+          "name": "Merle A. Schrader",
+          "institutions": [
+            "School of Physics, Trinity College Dublin, The University of Dublin, Dublin 2, Ireland"
+          ],
+          "orcid": "https://orcid.org/0009-0008-9086-8095"
+        },
+        {
+          "name": "Daniella Bardalez Gagliuffi",
+          "institutions": [
+            "Department of Physics & Astronomy, Amherst College, 25 East Drive, Amherst, MA 01002, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0001-8170-7072"
+        },
+        {
+          "name": "Matthew De Furio",
+          "institutions": [
+            "Department of Astronomy, The University of Texas at Austin, 2515 Speedway, Stop C1400, Austin, TX 78712, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1863-4960"
+        },
+        {
+          "name": "Evert Nasedkin",
+          "institutions": [
+            "School of Physics, Trinity College Dublin, The University of Dublin, Dublin 2, Ireland"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9792-3121"
+        },
+        {
+          "name": "Reza Ashtari",
+          "institutions": [
+            "Johns Hopkins APL, 11100 Johns Hopkins Rd, Laurel, MD 20723, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0001-8943-9148"
+        },
+        {
+          "name": "Kaylee Barrera",
+          "institutions": [
+            "Center for Astrophysics, Harvard & Smithsonian, 60 Garden Street, Cambridge, MA 02138, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Kyle Franson",
+          "institutions": [
+            "Department of Astronomy & Astrophysics, University of California, Santa Cruz, Santa Cruz, CA 95064, USA",
+            "Department of Astronomy, University of Michigan, Ann Arbor, MI 48109, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Matson Garza",
+          "institutions": [
+            "Center for Astrophysics, Harvard & Smithsonian, 60 Garden Street, Cambridge, MA 02138, USA"
+          ],
+          "orcid": "https://orcid.org/0009-0004-7835-3356"
+        },
+        {
+          "name": "Maggie Ju",
+          "institutions": [
+            "Department of Physics, University of Wisconsin–Madison, 1150 University Avenue, Madison, WI 53706, USA",
+            "Wisconsin Center for Origins Research, University of Wisconsin–Madison, 475 N Charter St, Madison, WI 53706, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Brooke Kotten",
+          "institutions": [
+            "Department of Astronomy, University of Michigan, Ann Arbor, MI 48109, USA"
+          ],
+          "orcid": "https://orcid.org/0009-0008-5864-9415"
+        },
+        {
+          "name": "Melinda Soares-Furtado",
+          "institutions": [
+            "Department of Physics, University of Wisconsin–Madison, 1150 University Avenue, Madison, WI 53706, USA",
+            "Wisconsin Center for Origins Research, University of Wisconsin–Madison, 475 N Charter St, Madison, WI 53706, USA",
+            "Department of Astronomy, University of Wisconsin–Madison, 475 N. Charter St., Madison, WI 53706, USA"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.17150v1",
+      "publication_date": "2026-12-11",
+      "publication_date_source": "https://arxiv.org/abs/2612.17150v1",
+      "version_date": "2026-12-10T17:26:36+00:00",
+      "variants": [
+        {
+          "id": "2612.17150",
+          "source": "arXiv",
+          "journal": null,
+          "journal_id": null,
+          "title": "Storms are Brewing in Orion: A First Look at Variability Results from a Sample of Young Substellar Worlds",
+          "url": "https://arxiv.org/abs/2612.17150",
+          "doi": "",
+          "version_id": "2612.17150v1",
+          "first_seen": "2026-12-11T16:21:19.097197+00:00",
+          "publication_date": "2026-12-11",
+          "version_date": "2026-12-10T17:26:36+00:00",
+          "metadata_source": null,
+          "affiliation_source": "https://arxiv.org/html/2612.17150v1"
         }
       ],
       "match_basis": [],
@@ -50434,6 +50634,363 @@
       "intake_kind": "recent"
     },
     {
+      "id": "doi:10.1038/s41550-026-03037-8",
+      "version_id": "doi:10.1038/s41550-026-03037-8",
+      "doi": "10.1038/s41550-026-03037-8",
+      "title": "Polyphosphates in samples from asteroid Bennu",
+      "abstract": "Polyphosphates, which can promote chemical reactions in prebiotic environments, have not been detected heretofore in extraterrestrial materials. Their origin and formation mechanism before the emergence of life on Earth thus remain poorly understood. Here we use ion chromatography on water extracts of regolith material from the sample returned from asteroid (101955) Bennu and find evidence of diphosphate, triphosphate and minor tetraphosphates. Further tests with ultrahigh-resolution mass spectrometry confirm the presence of longer polyphosphates up to heptaphosphate. The abundance of polyphosphates as well as Mg- and Na-bearing phosphates as veins, grains and coatings is consistent with the presence of phosphorus-rich fluids in the parent body. Our results suggest that the occurrence of polyphosphates may be widespread in evaporitic environments, not only in asteroid precursors but also on primitive Earth and other planetary bodies. As these polyphosphates are soluble in water, they could have participated in energy transfer since prebiotic chemistry. As adenine and ribose are found in Bennu samples, all the components needed to make adenosine triphosphate are possibly present in extraterrestrial materials.",
+      "authors": [
+        "Hiroshi Naraoka",
+        "Toshihiro Yoshimura",
+        "Yuta Hirakawa",
+        "Stefan Ruchti",
+        "Tanya S. Peretyazhko",
+        "Toshiki Koga",
+        "Yasuhiro Oba",
+        "Yoshinori Takano",
+        "Yoshihiro Furukawa",
+        "Phillippe Schmitt-Kopplin",
+        "Daniel P. Glavin",
+        "Jason P. Dworkin",
+        "Harold C. Connolly",
+        "Dante S. Lauretta"
+      ],
+      "source": "journal",
+      "journal": "Nature Astronomy",
+      "journal_id": "2397-3366",
+      "source_group": "general",
+      "categories": [],
+      "url": "https://doi.org/10.1038/s41550-026-03037-8",
+      "publication_date": "2026-12-11",
+      "published": "2026-12-11",
+      "publication_date_source": "https://www.nature.com/articles/s41550-026-03037-8",
+      "publication_dates": {
+        "published-online": "2026-12-11"
+      },
+      "date_kind": "journal",
+      "first_seen": "2026-12-12T02:07:16.744673+00:00",
+      "updated": "2026-12-11",
+      "metadata_source": "https://www.nature.com/articles/s41550-026-03037-8",
+      "metadata_limited": false,
+      "abstract_source": "https://www.nature.com/articles/s41550-026-03037-8",
+      "abstract_source_type": "publisher_abstract",
+      "abstract_license": "https://creativecommons.org/licenses/by/4.0/",
+      "author_affiliations": [
+        {
+          "name": "Hiroshi Naraoka",
+          "institutions": [
+            "Department of Earth and Planetary Sciences, Kyushu University, Fukuoka, Japan",
+            "Institute of Space and Astronautical Science, Japan Aerospace and Exploration Agency, Sagamihara, Japan"
+          ],
+          "orcid": "https://orcid.org/0000-0002-2373-8759"
+        },
+        {
+          "name": "Toshihiro Yoshimura",
+          "institutions": [
+            "Biogeochemistry Research Center, Japan Agency for Marine-Earth Science and Technology, Yokosuka, Japan"
+          ],
+          "orcid": "https://orcid.org/0000-0003-0478-4239"
+        },
+        {
+          "name": "Yuta Hirakawa",
+          "institutions": [
+            "Biogeochemistry Research Center, Japan Agency for Marine-Earth Science and Technology, Yokosuka, Japan"
+          ],
+          "orcid": "https://orcid.org/0009-0002-5323-4276"
+        },
+        {
+          "name": "Stefan Ruchti",
+          "institutions": [
+            "Technical University Munich, Freising, Germany",
+            "Analytical BioGeoChemistry, Helmholtz Zentrum München, Neuherberg, Germany"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9350-7278"
+        },
+        {
+          "name": "Tanya S. Peretyazhko",
+          "institutions": [
+            "Amentum, National Aeronautics and Space Administration, Johnson Space Center, Houston, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0001-5533-6490"
+        },
+        {
+          "name": "Toshiki Koga",
+          "institutions": [
+            "Biogeochemistry Research Center, Japan Agency for Marine-Earth Science and Technology, Yokosuka, Japan"
+          ],
+          "orcid": "https://orcid.org/0000-0001-5728-0590"
+        },
+        {
+          "name": "Yasuhiro Oba",
+          "institutions": [
+            "Institute of Low Temperature Science, Hokkaido University, Sapporo, Japan"
+          ],
+          "orcid": "https://orcid.org/0000-0002-6852-3604"
+        },
+        {
+          "name": "Yoshinori Takano",
+          "institutions": [
+            "Biogeochemistry Research Center, Japan Agency for Marine-Earth Science and Technology, Yokosuka, Japan"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1151-144X"
+        },
+        {
+          "name": "Yoshihiro Furukawa",
+          "institutions": [
+            "Department of Earth Science, Tohoku University, Sendai, Japan"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7241-530X"
+        },
+        {
+          "name": "Phillippe Schmitt-Kopplin",
+          "institutions": [
+            "Technical University Munich, Freising, Germany",
+            "Analytical BioGeoChemistry, Helmholtz Zentrum München, Neuherberg, Germany",
+            "Center for Astrochemical Studies, Max Planck Institute for Extraterrestrial Physics, Garching, Germany"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Daniel P. Glavin",
+          "institutions": [
+            "Solar System Exploration Division, National Aeronautics and Space Administration, Goddard Space Flight Center, Greenbelt, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7779-7765"
+        },
+        {
+          "name": "Jason P. Dworkin",
+          "institutions": [
+            "Solar System Exploration Division, National Aeronautics and Space Administration, Goddard Space Flight Center, Greenbelt, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0002-3961-8997"
+        },
+        {
+          "name": "Harold C. Connolly",
+          "institutions": [
+            "Department of Geology, School of Earth and Environment, Rowan University, Glassboro, USA",
+            "Department of Earth and Planetary Science, American Museum of Natural History, New York, USA",
+            "Lunar and Planetary Laboratory, University of Arizona, Tucson, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Dante S. Lauretta",
+          "institutions": [
+            "Lunar and Planetary Laboratory, University of Arizona, Tucson, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0002-2597-5950"
+        }
+      ],
+      "institutions": [
+        "Department of Earth and Planetary Sciences, Kyushu University, Fukuoka, Japan",
+        "Institute of Space and Astronautical Science, Japan Aerospace and Exploration Agency, Sagamihara, Japan",
+        "Biogeochemistry Research Center, Japan Agency for Marine-Earth Science and Technology, Yokosuka, Japan",
+        "Technical University Munich, Freising, Germany",
+        "Analytical BioGeoChemistry, Helmholtz Zentrum München, Neuherberg, Germany",
+        "Amentum, National Aeronautics and Space Administration, Johnson Space Center, Houston, USA",
+        "Institute of Low Temperature Science, Hokkaido University, Sapporo, Japan",
+        "Department of Earth Science, Tohoku University, Sendai, Japan",
+        "Center for Astrochemical Studies, Max Planck Institute for Extraterrestrial Physics, Garching, Germany",
+        "Solar System Exploration Division, National Aeronautics and Space Administration, Goddard Space Flight Center, Greenbelt, USA",
+        "Department of Geology, School of Earth and Environment, Rowan University, Glassboro, USA",
+        "Department of Earth and Planetary Science, American Museum of Natural History, New York, USA",
+        "Lunar and Planetary Laboratory, University of Arizona, Tucson, USA"
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://www.nature.com/articles/s41550-026-03037-8",
+      "relations": {},
+      "topics": [
+        "surface",
+        "evolution"
+      ],
+      "matches": {},
+      "status": "candidate",
+      "reason": "Original publisher abstract reviewed: returned Bennu samples constrain phosphorus-rich fluids and evaporitic conditions in a Solar System parent body, not only laboratory prebiotic chemistry.",
+      "tags": [],
+      "method": "manual",
+      "fit_score": 0,
+      "fit_matches": [],
+      "variants": [
+        {
+          "id": "doi:10.1038/s41550-026-03037-8",
+          "source": "journal",
+          "journal": "Nature Astronomy",
+          "journal_id": "2397-3366",
+          "title": "Polyphosphates in samples from asteroid Bennu",
+          "url": "https://doi.org/10.1038/s41550-026-03037-8",
+          "doi": "10.1038/s41550-026-03037-8",
+          "version_id": "doi:10.1038/s41550-026-03037-8",
+          "first_seen": "2026-12-12T02:07:16.744673+00:00",
+          "publication_date": "2026-12-11",
+          "version_date": null,
+          "metadata_source": "https://www.nature.com/articles/s41550-026-03037-8",
+          "affiliation_source": "https://www.nature.com/articles/s41550-026-03037-8"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "journal"
+      ],
+      "journals": [
+        "Nature Astronomy"
+      ],
+      "source_groups": [
+        "general"
+      ],
+      "intake_kind": "recent"
+    },
+    {
+      "id": "exoplanet-bib:33442",
+      "version_id": "exoplanet-bib:33442",
+      "exoplanet_id": "33442",
+      "title": "On the Existence of a Third Planet and an Apsidal Resonance Chain in the Kepler-396 System through TESS Data",
+      "abstract": "The possible existence of a third planet in the Kepler-396 system has been previously proposed. Given that the planetary mass is poorly constrained and the orbit could be either interior or exterior to planet Kepler-396 c, that proposal is not well known in the community. In order to address this and further investigate the Kepler-396 system’s configuration, new TESS data are employed to form a long baseline of transit timing. Using the pixel-level decorrelation technique, the midtransit times are determined. Through the long-baseline transit-timing-variation technique, we perform a comprehensive exploration of the parameter space of the third planet. Two best-fit solutions, derived from different priors on orbital inclinations, have led to reduced chi-square values of 2.24 and 2.34, respectively, compared to 12.97 for the two-planet model. This result strongly suggests the existence of the third planet, i.e., Kepler-396 d. Based on these two best-fit solutions, the masses of Kepler-396 b, c, and d are updated to be around 9, 4, 4 M⊕, and the corresponding orbital periods are 43, 89, 144 days, respectively. With these updated masses, Kepler-396 b is on the border between rocky and volatile-rich, Kepler-396 c is confirmed to be a volatile-rich superpuff planet, and both planets lie in the Neptune savanna. Dynamical simulations with three planets are performed, showing that they are stable for a timescale of 10⁶ yr. The examination of resonant angles leads to the conclusion that planets Kepler-396 b, c, d form a three-body apsidal resonance chain.",
+      "authors": [
+        "Li-Chin Yeh",
+        "Ing-Guey Jiang",
+        "Prangsutip Cherdwongsung",
+        "D. Bisht",
+        "Shraddha Biswas",
+        "Kaviya Parthasarathy",
+        "Hsin-Min Liu"
+      ],
+      "source": "exoplanet.eu",
+      "source_group": "exoplanet bibliography",
+      "journal": "The Astronomical Journal",
+      "url": "https://doi.org/10.3847/1538-3881/aebf78",
+      "doi": "10.3847/1538-3881/aebf78",
+      "publication_date": "2026-12-11",
+      "published": "2026-12-11",
+      "publication_date_source": "https://iopscience.iop.org/article/10.3847/1538-3881/aebf78",
+      "date_kind": "bibliography",
+      "first_seen": "2026-12-12T02:07:16.744673+00:00",
+      "updated": "2026-12-11",
+      "metadata_source": "https://exoplanet.eu/bibliography/all/#publication_33442",
+      "affiliation_status": "verified",
+      "metadata_limited": false,
+      "categories": [],
+      "exoplanet_update_date": "2026-12-11",
+      "relations": {
+        "preprint": [
+          {
+            "id": "https://arxiv.org/abs/2611.17667"
+          }
+        ]
+      },
+      "arxiv_id": "2611.17667",
+      "topics": [
+        "orbital",
+        "detection"
+      ],
+      "matches": {
+        "detection": [
+          "transit timing"
+        ],
+        "evolution": [
+          "volatile"
+        ]
+      },
+      "status": "candidate",
+      "reason": "Original publisher abstract reviewed: long-baseline TTV and dynamical stability/resonant-angle analysis test a third planet and apsidal resonance in Kepler-396; existing allowed bibliography source with explicit preprint link.",
+      "tags": [
+        "岩浆与挥发分 · Magma & volatiles",
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "manual",
+      "fit_score": 40,
+      "fit_matches": [],
+      "abstract_source": "https://iopscience.iop.org/article/10.3847/1538-3881/aebf78",
+      "abstract_source_type": "publisher_abstract",
+      "abstract_license": "https://creativecommons.org/licenses/by/4.0/",
+      "author_affiliations": [
+        {
+          "name": "Li-Chin Yeh",
+          "institutions": [
+            "Institute of Computational and Modeling Science, National Tsing Hua University, Hsinchu 30013, Taiwan"
+          ],
+          "orcid": "https://orcid.org/0000-0001-8677-0521"
+        },
+        {
+          "name": "Ing-Guey Jiang",
+          "institutions": [
+            "Institute of Astronomy, National Tsing Hua University, Hsinchu 30013, Taiwan",
+            "Department of Physics, National Tsing Hua University, Hsinchu 30013, Taiwan"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7359-3300"
+        },
+        {
+          "name": "Prangsutip Cherdwongsung",
+          "institutions": [
+            "Institute of Astronomy, National Tsing Hua University, Hsinchu 30013, Taiwan"
+          ],
+          "orcid": "https://orcid.org/0009-0000-0807-2170"
+        },
+        {
+          "name": "D. Bisht",
+          "institutions": [
+            "Indian Centre for Space Physics, 466, Barakhola, Singabari Road, Netai Nagar, Kolkata, West Bengal, 700099, India"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8988-8434"
+        },
+        {
+          "name": "Shraddha Biswas",
+          "institutions": [
+            "Indian Centre for Space Physics, 466, Barakhola, Singabari Road, Netai Nagar, Kolkata, West Bengal, 700099, India"
+          ],
+          "orcid": "https://orcid.org/0009-0003-8446-4557"
+        },
+        {
+          "name": "Kaviya Parthasarathy",
+          "institutions": [
+            "Institute of Astronomy, National Tsing Hua University, Hsinchu 30013, Taiwan"
+          ],
+          "orcid": "https://orcid.org/0009-0003-9593-7460"
+        },
+        {
+          "name": "Hsin-Min Liu",
+          "institutions": [
+            "Institute of Astronomy, National Tsing Hua University, Hsinchu 30013, Taiwan"
+          ],
+          "orcid": "https://orcid.org/0000-0003-0021-6111"
+        }
+      ],
+      "institutions": [
+        "Institute of Computational and Modeling Science, National Tsing Hua University, Hsinchu 30013, Taiwan",
+        "Institute of Astronomy, National Tsing Hua University, Hsinchu 30013, Taiwan",
+        "Department of Physics, National Tsing Hua University, Hsinchu 30013, Taiwan",
+        "Indian Centre for Space Physics, 466, Barakhola, Singabari Road, Netai Nagar, Kolkata, West Bengal, 700099, India"
+      ],
+      "affiliation_source": "https://iopscience.iop.org/article/10.3847/1538-3881/aebf78",
+      "variants": [
+        {
+          "id": "exoplanet-bib:33442",
+          "source": "exoplanet.eu",
+          "journal": "The Astronomical Journal",
+          "journal_id": null,
+          "title": "On the Existence of a Third Planet and an Apsidal Resonance Chain in the Kepler-396 System through TESS Data",
+          "url": "https://doi.org/10.3847/1538-3881/aebf78",
+          "doi": "10.3847/1538-3881/aebf78",
+          "version_id": "exoplanet-bib:33442",
+          "first_seen": "2026-12-12T02:07:16.744673+00:00",
+          "publication_date": "2026-12-11",
+          "version_date": null,
+          "metadata_source": "https://exoplanet.eu/bibliography/all/#publication_33442",
+          "affiliation_source": "https://iopscience.iop.org/article/10.3847/1538-3881/aebf78"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "exoplanet.eu"
+      ],
+      "journals": [
+        "The Astronomical Journal"
+      ],
+      "source_groups": [
+        "exoplanet bibliography"
+      ],
+      "intake_kind": "recent"
+    },
+    {
       "id": "exoplanet-bib:33610",
       "version_id": "exoplanet-bib:33610",
       "exoplanet_id": "33610",
@@ -50980,6 +51537,7 @@
       "2612.15195",
       "2612.15394",
       "2612.15481",
+      "2612.17150",
       "2612.17311",
       "2612.17332",
       "doi:10.1029/2025je009191",
@@ -51008,6 +51566,7 @@
       "doi:10.1029/2026je010161",
       "doi:10.1038/s41550-026-03012-3",
       "doi:10.1038/s41550-026-03020-3",
+      "doi:10.1038/s41550-026-03037-8",
       "doi:10.1038/s41586-026-11213-z",
       "doi:10.1073/pnas.2613085123",
       "doi:10.1073/pnas.2615294123",
@@ -51069,6 +51628,7 @@
       "doi:10.3847/2041-8213/aec1cc",
       "doi:10.3847/2041-8213/aec1da",
       "doi:10.3847/2041-8213/aec25a",
+      "exoplanet-bib:33442",
       "exoplanet-bib:33610"
     ],
     "kinds": {
@@ -51312,7 +51872,10 @@
       "2612.15394": "recent",
       "2612.17332": "recent",
       "2612.17311": "recent",
-      "doi:10.1029/2026je009729": "recent"
+      "doi:10.1029/2026je009729": "recent",
+      "doi:10.1038/s41550-026-03037-8": "recent",
+      "exoplanet-bib:33442": "recent",
+      "2612.17150": "recent"
     },
     "policy": {
       "recent_days": 2,
@@ -52948,17 +53511,20 @@
       }
     }
   },
-  "record_count": 4112,
+  "record_count": 4114,
   "merged_count": 46,
   "daily_brief": {
     "date": "2026-12-12",
-    "built_at": "2026-12-11T16:34:11.794761+00:00",
+    "built_at": "2026-12-12T02:12:25.132504+00:00",
     "review_basis": "Automated rule screening; reading review is recorded separately.",
-    "new_count": 3,
+    "new_count": 6,
     "recent_ids": [
       "2612.17332",
       "2612.17311",
-      "doi:10.1029/2026je009729"
+      "2612.17150",
+      "doi:10.1029/2026je009729",
+      "doi:10.1038/s41550-026-03037-8",
+      "exoplanet-bib:33442"
     ],
     "older_ids": [],
     "updated_ids": [],
