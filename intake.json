@@ -151,6 +151,7 @@
     "2612.15195",
     "2612.15394",
     "2612.15481",
+    "2612.15650",
     "2612.17150",
     "2612.17311",
     "2612.17332",
@@ -489,7 +490,8 @@
     "doi:10.1029/2026je009729": "recent",
     "doi:10.1038/s41550-026-03037-8": "recent",
     "exoplanet-bib:33442": "recent",
-    "2612.17150": "recent"
+    "2612.17150": "recent",
+    "2612.15650": "one_year_fallback"
   },
   "policy": {
     "recent_days": 2,
@@ -497,8 +499,10 @@
     "min_fallback_score": 65,
     "max_fallback": 3
   },
-  "last_run": "2026-12-12",
+  "last_run": "2026-12-13",
   "mode": "one_year_fallback",
-  "selected": [],
+  "selected": [
+    "2612.15650"
+  ],
   "search_errors": []
 }

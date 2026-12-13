@@ -1,0 +1,35 @@
+import unittest
+from build_catalog import merge_arxiv_recoveries
+
+class ArxivRecoveryTests(unittest.TestCase):
+ def setUp(self):
+  self.cfg={'categories':['astro-ph.EP']}
+  self.known={'id':'2612.15650','version_id':'2612.15650v1','source':'arXiv','categories':['astro-ph.EP'],'first_seen':'2026-12-13T02:00:00Z','abstract':'original abstract','institutions':['Verified institution'],'author_affiliations':[{'name':'Author','institutions':['Verified institution']}],'affiliation_source':'arxiv.org/html/2612.15650v1','affiliation_status':'verified'}
+
+ def test_adds_only_enabled_arxiv(self):
+  bad=dict(self.known,id='2612.16670',version_id='2612.16670v1',categories=['astro-ph.SR'])
+  self.assertEqual(merge_arxiv_recoveries([], [bad,self.known], self.cfg),[self.known])
+
+ def test_same_version_keeps_official_text_and_first_seen_and_fills_metadata(self):
+  raw=dict(self.known,first_seen='2026-12-14T02:00:00Z',abstract='official text',institutions=[],author_affiliations=[],affiliation_status='unavailable',affiliation_source='missing')
+  p,=merge_arxiv_recoveries([raw],[self.known],self.cfg)
+  self.assertEqual(p['first_seen'],self.known['first_seen'])
+  self.assertEqual(p['abstract'],'official text')
+  self.assertEqual(p['author_affiliations'],self.known['author_affiliations'])
+  self.assertEqual(p['affiliation_source'],self.known['affiliation_source'])
+  self.assertEqual(raw['institutions'],[])
+
+ def test_new_version_does_not_inherit_obsolete_byline(self):
+  raw=dict(self.known,version_id='2612.15650v2',first_seen='2026-12-14T02:00:00Z',abstract='new abstract',author_affiliations=[])
+  p,=merge_arxiv_recoveries([raw],[self.known],self.cfg)
+  self.assertEqual(p['first_seen'],self.known['first_seen'])
+  self.assertEqual(p['version_id'],'2612.15650v2')
+  self.assertEqual(p['abstract'],'new abstract')
+  self.assertEqual(p['author_affiliations'],[])
+
+ def test_late_recovered_version_preserves_publication_intake(self):
+  newer=dict(self.known,version_id='2612.15650v2',first_seen='2026-12-14T02:00:00Z',abstract='new version')
+  p,=merge_arxiv_recoveries([self.known],[newer],self.cfg)
+  self.assertEqual(p['first_seen'],self.known['first_seen'])
+  self.assertEqual(p['version_id'],newer['version_id'])
+  self.assertEqual(p['abstract'],'new version')

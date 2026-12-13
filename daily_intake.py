@@ -5,7 +5,7 @@ import json
 import urllib.parse
 from pathlib import Path
 
-from build_catalog import apply_publisher_supplements, match, merge_records
+from build_catalog import apply_publisher_supplements, arxiv_archive, match, merge_records
 from update import classify
 from update_journals import get, parse_record, publisher_abstract
 
@@ -66,6 +66,7 @@ def known(paper, previous):
 def candidates(root, config):
     archives = [json.loads((root / name).read_text())['papers'] for name in
                 ('papers.json', 'journal_records.json', 'exoplanet_records.json')]
+    archives[0] = arxiv_archive(root, archives[0], config)
     records = [paper for archive in archives for paper in archive]
     supplements_path = root / 'exoplanet_metadata_overrides.json'
     supplements = json.loads(supplements_path.read_text()) if supplements_path.exists() else {}

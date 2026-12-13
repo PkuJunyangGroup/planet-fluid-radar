@@ -148,13 +148,42 @@ def merge_journal_recoveries(records, recoveries, registry):
       official[field]=p[field]
  return records
 
+def merge_arxiv_recoveries(records, recoveries, config):
+ """Verified records missed between the announced listing and API checkpoint."""
+ enabled=set(config.get('categories',[]))
+ out={p['id']:p for p in records}
+ for p in recoveries:
+  key=p.get('id','')
+  recovered_version=re.fullmatch(re.escape(key)+r'v([1-9]\d*)',p.get('version_id','')) if key else None
+  if p.get('source')!='arXiv' or not recovered_version or not enabled.intersection(p.get('categories',[])):
+   continue
+  official=out.get(key)
+  if official is None:
+   out[key]=copy.deepcopy(p)
+   continue
+  live_version=re.fullmatch(re.escape(key)+r'v([1-9]\d*)',official.get('version_id',''))
+  recovery_newer=live_version and int(recovered_version[1])>int(live_version[1])
+  merged=copy.deepcopy(p if recovery_newer else official)
+  merged['first_seen']=min(official['first_seen'],p['first_seen'])
+  if official.get('version_id')==p['version_id']:
+   for field in ('abstract','abstract_source','institutions','author_affiliations','affiliation_status','affiliation_source'):
+    if not official.get(field) or (field.startswith('affiliation_') and not official.get('author_affiliations')):
+     if field in p:merged[field]=copy.deepcopy(p[field])
+  out[key]=merged
+ return list(out.values())
+
+def arxiv_archive(root, records, config):
+ path=root/'arxiv_recoveries.json'
+ return merge_arxiv_recoveries(records,json.loads(path.read_text()),config) if path.exists() else records
+
 def build():
  arxiv=json.loads((ROOT/'papers.json').read_text());jpath=ROOT/'journal_records.json';journal=json.loads(jpath.read_text()) if jpath.exists() else {'papers':[],'sources':{}};epath=ROOT/'exoplanet_records.json';exoplanet=json.loads(epath.read_text()) if epath.exists() else {'papers':[],'sources':{}};notes=json.loads((ROOT/'editorial.json').read_text());registry=json.loads((ROOT/'journals.json').read_text())
  config=json.loads((ROOT/'topics.json').read_text())
  recovery_path=ROOT/'journal_recoveries.json'
  recoveries=json.loads(recovery_path.read_text()) if recovery_path.exists() else []
  journal_rows=merge_journal_recoveries(journal['papers'],recoveries,registry)
- records=arxiv['papers']+journal_rows+exoplanet['papers']
+ arxiv_rows=arxiv_archive(ROOT,arxiv['papers'],config)
+ records=arxiv_rows+journal_rows+exoplanet['papers']
  supplement_path=ROOT/'exoplanet_metadata_overrides.json'
  supplements=json.loads(supplement_path.read_text()) if supplement_path.exists() else {}
  apply_publisher_supplements(records,supplements)
@@ -209,7 +238,7 @@ def build():
     if author_override_matches(item,a,p,parent_names):
      a.update(name_zh=item['name_zh'],name_source=item['source'])
  sources={**arxiv['sources'],**{'journal:'+k:v for k,v in journal['sources'].items()},**exoplanet.get('sources',{})}
- d={**arxiv,'generated_at':dt.datetime.now(dt.timezone.utc).isoformat(),'papers':papers,'intake':intake,'topic_filter_ids':[t['id'] for t in config['topics'] if t['id'] in display_ids],'sources':sources,'journals':registry,'monthly_statistics':journal.get('monthly_statistics',{}),'record_count':len(arxiv['papers'])+len(journal['papers'])+len(exoplanet['papers']),'merged_count':sum(len(p['variants'])-1 for p in papers)}
+ d={**arxiv,'generated_at':dt.datetime.now(dt.timezone.utc).isoformat(),'papers':papers,'intake':intake,'topic_filter_ids':[t['id'] for t in config['topics'] if t['id'] in display_ids],'sources':sources,'journals':registry,'monthly_statistics':journal.get('monthly_statistics',{}),'record_count':len(arxiv_rows)+len(journal['papers'])+len(exoplanet['papers']),'merged_count':sum(len(p['variants'])-1 for p in papers)}
  d['daily_brief']=daily_brief(papers,sources,registry,dt.datetime.now(dt.timezone.utc))
  (ROOT/'catalog.json').write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
  print(len(papers),'catalog items;',d['merged_count'],'duplicates linked')
