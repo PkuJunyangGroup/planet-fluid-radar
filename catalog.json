@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:29:41.494924+00:00",
+  "generated_at": "2026-12-16T02:07:28.844071+00:00",
   "ai_enabled": false,
   "sources": {
     "astro-ph.EP": {
@@ -260,11 +260,11 @@
       "name": "Exoplanet.eu bibliography",
       "url": "https://exoplanet.eu/bibliography/all/",
       "status": "ok",
-      "last_attempt": "2026-12-16T04:18:04.808956+08:00",
-      "last_success": "2026-12-16T04:18:04.808956+08:00",
+      "last_attempt": "2026-12-16T10:05:37.339500+08:00",
+      "last_success": "2026-12-16T10:05:37.339500+08:00",
       "coverage_since": "2026-09-25",
-      "pages_checked": 2,
-      "fetched": 1,
+      "pages_checked": 1,
+      "fetched": 0,
       "retained": 0,
       "method": "daily incremental bibliography page scan; candidate-only"
     }
@@ -1056,98 +1056,141 @@
   "repository": "https://github.com/PkuJunyangGroup/planet-fluid-radar",
   "papers": [
     {
-      "id": "2612.22639",
-      "version_id": "2612.22639v1",
-      "title": "From protoplanetary disks to the elemental diversity of planets I. The imprint of amorphous carbon release on disk compositional evolution",
-      "abstract": "About half of the ISM carbon budget is locked in a refractory phase that is not readily released from solids and may even leave refractory residue upon thermal processing, implying solid carbon at high temperatures in disks, inconsistent with Solar System data. JWST observations of protoplanetary disks reveal abundant, warm gas phase hydrocarbons. The release of refractory carbon might explain that. Here, we investigate release of highly refractory amorphous carbon via gas--grain chemical (chemisputtering) reactions while introducing a comprehensive compositional model for planet formation studies. Solids are treated with the two-population dust model; phase changes are solved explicitly and a physical limit to the maximum diffusive flux is imposed. Without early mass infall, chemisputtering is confined to the innermost fractions of an au, producing, at most, short initial bursts of released carbon that are not observable in evolved systems. The carbon destruction front lies inward of 1 au which would over-enrich the inner Solar System in carbon. With inner disk infall, significant carbon depletion is achieved and released hydrocarbons can diffuse outward, remaining in the gas phase for longer due to the irreversible nature of the process and aiding at obtaining C/O ratios up to 1.5. However, the latest stages are typically dominated by CO, bringing the C/O back to unity. The results hint at a hot inner disk as the melting pot for carbon release explaining at the same time the Solar System chondrites' carbon depletion. A very high C/O ratio in disk as hinted at by JWST observations is challenging to achieve, especially around colder M dwarfs. A base composition more favorable to thermal destruction, inclusion of additional destruction mechanisms, or a likely more mixed makeup, would also allow colder disks to match observational constraints. (abridged)",
-      "published": "2026-12-14T16:35:50Z",
-      "updated": "2026-12-14T16:35:50Z",
+      "id": "2612.22891",
+      "version_id": "2612.22891v1",
+      "title": "Stellar Obliquities from Giant Planets to Stellar Companions in the Gaia DR4 Gold Sample",
+      "abstract": "Stellar obliquity encodes information about companion formation and dynamical evolution, but measurements remain scarce at orbital separations of 1-3 au. We address this gap statistically by combining ${\\it Gaia}$ DR4 astrometric orbits from the gold sample of dark companions below $120\\,M_{\\rm J}$ with rotational modulation from the ${\\it TESS}$ All-Sky Rotation Survey. If spins and orbits are aligned, hosts with edge-on orbits should exhibit larger modulation amplitudes than hosts with face-on orbits. The companions, predominantly orbiting K dwarfs, are divided into giant planets (companion-to-host mass ratio, $q<0.0276$), brown dwarfs ($0.0276\\leq q<0.1$), and stellar companions ($q\\geq0.1$). The modulation amplitude increases with orbital inclination at $3.1σ$ for giant planets and $2.8σ$ for brown dwarfs, reaching $4.4σ$ for the combined population, for which forward modeling yields an obliquity dispersion of $15^{+7}_{-8}\\,^\\circ$. Stellar companions show no detectable inclination dependence, with a lower amplitude slope than their substellar counterparts ($2.3σ$) and a larger inferred obliquity dispersion of $57^{+39}_{-20}\\,^\\circ$. A complementary analysis of ${\\it Gaia}$ epoch photometry shows a similar contrast between giant-planet and stellar-companion hosts. The low stellar obliquities of cold Jupiters and brown dwarfs are consistent with formation in circumstellar disks, whereas low-mass stellar companions may include a misaligned component, possibly originating from turbulent fragmentation of the cloud core.",
+      "published": "2026-12-14T18:44:39Z",
+      "updated": "2026-12-14T18:44:39Z",
       "authors": [
-        "Remo Burn",
-        "Thomas Henning",
-        "Hubert Klahr",
-        "Alessandro Morbidelli"
+        "Xian-Yu Wang"
       ],
       "doi": "",
       "categories": [
-        "astro-ph.EP"
+        "astro-ph.EP",
+        "astro-ph.SR"
       ],
-      "url": "https://arxiv.org/abs/2612.22639",
-      "pdf": "https://arxiv.org/pdf/2612.22639v1",
+      "url": "https://arxiv.org/abs/2612.22891",
+      "pdf": "https://arxiv.org/pdf/2612.22891v1",
       "source": "arXiv",
       "first_seen": "2026-12-15T20:17:30.118615+00:00",
       "version_changed": false,
       "topics": [
-        "evolution"
+        "planetary",
+        "orbital"
       ],
-      "matches": {
-        "evolution": [
-          "planet formation"
-        ]
-      },
+      "matches": {},
       "status": "candidate",
-      "reason": "关联线索：planet formation",
-      "tags": [],
-      "method": "keyword",
-      "fit_score": 38,
-      "fit_matches": [
-        "系外行星观测表征"
+      "reason": "Full original abstract reviewed: Gaia/TESS statistical inference of stellar obliquities includes a distinct cold giant-planet population at 1–3 au.",
+      "tags": [
+        "云与辐射 · Clouds & radiation"
       ],
+      "method": "manual",
+      "fit_score": 0,
+      "fit_matches": [],
       "institutions": [
-        "Max Planck Institute for Astronomy, Königstuhl 17, 69117 Heidelberg, Germany",
-        "Collége de France, CNRS, PSL Univ., Sorbonne Univ., Paris, 75014, France",
-        "Laboratoire Lagrange, UMR7293, Université Côte d’Azur, CNRS, Observatoire de la Côte d’Azur, Bouldervard de l’Observatoire, 06304, Nice Cedex 4, France"
+        "Department of Astronomy, Indiana University, 727 East 3rd Street, Bloomington, IN 47405-7105, USA"
       ],
       "author_affiliations": [
         {
-          "name": "Remo Burn",
+          "name": "Xian-Yu Wang",
           "institutions": [
-            "Max Planck Institute for Astronomy, Königstuhl 17, 69117 Heidelberg, Germany"
+            "Department of Astronomy, Indiana University, 727 East 3rd Street, Bloomington, IN 47405-7105, USA"
           ],
-          "orcid": null
-        },
-        {
-          "name": "Thomas Henning",
-          "institutions": [
-            "Max Planck Institute for Astronomy, Königstuhl 17, 69117 Heidelberg, Germany"
-          ],
-          "orcid": null
-        },
-        {
-          "name": "Hubert Klahr",
-          "institutions": [
-            "Max Planck Institute for Astronomy, Königstuhl 17, 69117 Heidelberg, Germany"
-          ],
-          "orcid": null
-        },
-        {
-          "name": "Alessandro Morbidelli",
-          "institutions": [
-            "Collége de France, CNRS, PSL Univ., Sorbonne Univ., Paris, 75014, France"
-          ],
-          "orcid": null
+          "orcid": "https://orcid.org/0000-0002-0376-6365"
         }
       ],
       "affiliation_status": "verified",
-      "affiliation_source": "https://arxiv.org/html/2612.22639v1",
+      "affiliation_source": "https://arxiv.org/html/2612.22891v1",
       "publication_date": "2026-12-15",
-      "publication_date_source": "https://arxiv.org/abs/2612.22639v1",
-      "version_date": "2026-12-14T16:35:50+00:00",
+      "publication_date_source": "https://arxiv.org/abs/2612.22891v1",
+      "version_date": "2026-12-14T18:44:39+00:00",
       "variants": [
         {
-          "id": "2612.22639",
+          "id": "2612.22891",
           "source": "arXiv",
           "journal": null,
           "journal_id": null,
-          "title": "From protoplanetary disks to the elemental diversity of planets I. The imprint of amorphous carbon release on disk compositional evolution",
-          "url": "https://arxiv.org/abs/2612.22639",
+          "title": "Stellar Obliquities from Giant Planets to Stellar Companions in the Gaia DR4 Gold Sample",
+          "url": "https://arxiv.org/abs/2612.22891",
           "doi": "",
-          "version_id": "2612.22639v1",
+          "version_id": "2612.22891v1",
           "first_seen": "2026-12-15T20:17:30.118615+00:00",
           "publication_date": "2026-12-15",
-          "version_date": "2026-12-14T16:35:50+00:00",
+          "version_date": "2026-12-14T18:44:39+00:00",
           "metadata_source": null,
-          "affiliation_source": "https://arxiv.org/html/2612.22639v1"
+          "affiliation_source": "https://arxiv.org/html/2612.22891v1"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "arXiv"
+      ],
+      "journals": [],
+      "source_groups": [],
+      "intake_kind": "recent"
+    },
+    {
+      "id": "2612.22729",
+      "version_id": "2612.22729v1",
+      "title": "A Unified Thermodynamic Criterion for Super-Earth and Mini-Neptune Atmospheric Retention",
+      "abstract": "When a protoplanetary disk disperses, a planet's H/He envelope loses its confining pressure. Whether the envelope is then lost depends on whether the gas is bound, whether enough energy is available to unbind it, and whether it can escape in the time available. We write all three in terms of the Bernoulli number B = c_p T - GM/r, which is constant along a hydrostatic adiabat. Gas is lost only if the core's heat can make B positive and the Parker-type outflow can empty the envelope before the planet cools. The two conditions meet at a heating parameter H* = grad_ad*Lambda - 1, where Lambda = ln(t_w/t_B0) is the rate-limit exponent for a time window t_w. For a 5 Earth-mass planet at 1000 K, H* ~ 8.7 for t_w = 1 Gyr, the energy condition gives an upper bound M_atm/M_core < ~7% (full release of the core's heat), in the range separating mini-Neptunes from super-Earths, and the rate condition places the end of loss at R_B/r_RCB ~ 28 for t_w of order 10 Myr, consistent with published core-powered mass-loss models. Adding an energy budget and an accretion phase gives one time-dependent model from accretion through disk dispersal to late times, whose energy and rate limits take the form of those of earlier work. Integrating the energy budget along the contraction path reduces the retained fraction to an analytic sequence of limits, an energy-conserving stage followed by a rate-limited stage, which reproduces the numerical integration in more than 99% of starting states for 1-8 Earth masses at 1000 K. The model yields the retained fraction over core mass and period, with a transition whose radius slope is close to the observed -0.09 (+0.02/-0.04).",
+      "published": "2026-12-14T17:20:52Z",
+      "updated": "2026-12-14T17:20:52Z",
+      "authors": [
+        "Niraj K. Inamdar"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP",
+        "physics.geo-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.22729",
+      "pdf": "https://arxiv.org/pdf/2612.22729v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-15T20:17:30.118615+00:00",
+      "version_changed": false,
+      "topics": [
+        "planetary",
+        "evolution"
+      ],
+      "matches": {},
+      "status": "candidate",
+      "reason": "Full original abstract reviewed: energy and escape-rate limits for retention of primordial envelopes on super-Earths and mini-Neptunes.",
+      "tags": [
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "manual",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [],
+      "author_affiliations": [
+        {
+          "name": "Niraj K. Inamdar",
+          "institutions": [],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "unavailable",
+      "affiliation_source": "https://arxiv.org/html/2612.22729v1",
+      "publication_date": "2026-12-15",
+      "publication_date_source": "https://arxiv.org/abs/2612.22729v1",
+      "version_date": "2026-12-14T17:20:52+00:00",
+      "variants": [
+        {
+          "id": "2612.22729",
+          "source": "arXiv",
+          "journal": null,
+          "journal_id": null,
+          "title": "A Unified Thermodynamic Criterion for Super-Earth and Mini-Neptune Atmospheric Retention",
+          "url": "https://arxiv.org/abs/2612.22729",
+          "doi": "",
+          "version_id": "2612.22729v1",
+          "first_seen": "2026-12-15T20:17:30.118615+00:00",
+          "publication_date": "2026-12-15",
+          "version_date": "2026-12-14T17:20:52+00:00",
+          "metadata_source": null,
+          "affiliation_source": "https://arxiv.org/html/2612.22729v1"
         }
       ],
       "match_basis": [],
@@ -22530,84 +22573,6 @@
           "version_date": "2026-11-04T10:37:48+00:00",
           "metadata_source": null,
           "affiliation_source": "https://arxiv.org/html/2511.14581v3"
-        }
-      ],
-      "match_basis": [],
-      "source_types": [
-        "arXiv"
-      ],
-      "journals": [],
-      "source_groups": [],
-      "intake_kind": "recent"
-    },
-    {
-      "id": "2510.26483",
-      "version_id": "2510.26483v2",
-      "title": "In space there will be no need to scream -- Limits to the presence of giant planets in the $ζ^2$ Ret system",
-      "abstract": "The search for life beyond our Solar system has been a long and difficult endeavour. The majority of current efforts are focused on the potential detection of biosignatures. However, their detection and interpretation are extremely challenging. Technosignatures appear as an attractive alternative, given their expected univocal interpretation. In recent years, the number of publications discussing them have skyrocketted, both in their more rigurous and speculative sides. In this article, we explore the 28.8 years of archival radial velocity data of $ζ^2$ Ret with the aim of detecting the proposed giant planet Calpamos, suspected source of a signal of technological origin. We performed a global model fitting the radial velocity data along with activity indicators and modelled the stellar magnetic cycle and rotation. The analysis rules out the presence of the proposed planet, as well as of any other planets more massive than 2-20 $\\mathrm{M}_\\oplus$ $m_{p}$ sin $i$, depending on orbital period. We show that the previously identified long-period RV signal is definitively caused by the magnetic cycle of the star.",
-      "published": "2025-10-30T13:36:46Z",
-      "updated": "2026-12-14T18:54:26Z",
-      "authors": [
-        "A. Suárez Mascareño"
-      ],
-      "doi": "",
-      "categories": [
-        "astro-ph.EP"
-      ],
-      "url": "https://arxiv.org/abs/2510.26483",
-      "pdf": "https://arxiv.org/pdf/2510.26483v2",
-      "source": "arXiv",
-      "first_seen": "2026-12-15T20:17:30.118615+00:00",
-      "version_changed": false,
-      "topics": [
-        "detection"
-      ],
-      "matches": {
-        "detection": [
-          "radial velocity",
-          "biosignature"
-        ]
-      },
-      "status": "candidate",
-      "reason": "关联线索：radial velocity、biosignature",
-      "tags": [],
-      "method": "keyword",
-      "fit_score": 36,
-      "fit_matches": [],
-      "institutions": [
-        "Instituto de Astrofísica de Canarias, c/ Vía Láctea s/n, 38205 La Laguna, Tenerife, Spain",
-        "Departamento de Astrofísica, Universidad de La Laguna, 38206 La Laguna, Tenerife, Spain"
-      ],
-      "author_affiliations": [
-        {
-          "name": "A. Suárez Mascareño",
-          "institutions": [
-            "Instituto de Astrofísica de Canarias, c/ Vía Láctea s/n, 38205 La Laguna, Tenerife, Spain",
-            "Departamento de Astrofísica, Universidad de La Laguna, 38206 La Laguna, Tenerife, Spain"
-          ],
-          "orcid": null
-        }
-      ],
-      "affiliation_status": "verified",
-      "affiliation_source": "https://arxiv.org/html/2510.26483v2",
-      "publication_date": "2025-10-30",
-      "publication_date_source": "https://arxiv.org/abs/2510.26483v2",
-      "version_date": "2026-12-14T18:54:26+00:00",
-      "variants": [
-        {
-          "id": "2510.26483",
-          "source": "arXiv",
-          "journal": null,
-          "journal_id": null,
-          "title": "In space there will be no need to scream -- Limits to the presence of giant planets in the $ζ^2$ Ret system",
-          "url": "https://arxiv.org/abs/2510.26483",
-          "doi": "",
-          "version_id": "2510.26483v2",
-          "first_seen": "2026-12-15T20:17:30.118615+00:00",
-          "publication_date": "2025-10-30",
-          "version_date": "2026-12-14T18:54:26+00:00",
-          "metadata_source": null,
-          "affiliation_source": "https://arxiv.org/html/2510.26483v2"
         }
       ],
       "match_basis": [],
@@ -51302,6 +51267,7 @@
         "published-print": "2026-12"
       },
       "topics": [
+        "planetary",
         "cryosphere"
       ],
       "matches": {
@@ -51310,12 +51276,12 @@
         ]
       },
       "status": "candidate",
-      "reason": "关联线索：water ice",
+      "reason": "Full publisher-deposited abstract read. Mars-specific sensitivity of Curiosity DAN water-equivalent hydrogen estimates to temperature and thermal-neutron scattering; model sensitivity rather than a new in situ water measurement.",
       "tags": [
         "云与辐射 · Clouds & radiation",
         "反演与数值方法 · Inverse & numerical methods"
       ],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 38,
       "fit_matches": [],
       "variants": [
@@ -51360,13 +51326,15 @@
         {
           "name": "Edward D. Young",
           "institutions": [
-            "University of California"
+            "Department of Earth, Planetary, and Space Sciences, University of California, Los Angeles"
           ],
-          "orcid": "https://orcid.org/0000-0002-1299-0801"
+          "orcid": "https://orcid.org/0000-0002-1299-0801",
+          "affiliation_source": "https://arxiv.org/html/2608.14518v3",
+          "affiliation_checked_at": "2026-12-16"
         }
       ],
       "institutions": [
-        "University of California"
+        "Department of Earth, Planetary, and Space Sciences, University of California, Los Angeles"
       ],
       "affiliation_status": "verified",
       "affiliation_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faec42d",
@@ -51402,13 +51370,13 @@
         ]
       },
       "status": "candidate",
-      "reason": "关联线索：sub neptune、magma ocean",
+      "reason": "Full original abstract read. Models cooling-driven convective surface renewal and hydrogen ingassing into sub-Neptune magma oceans. Journal version of arXiv:2608.14518v3, not an independent record.",
       "tags": [
         "岩浆与挥发分 · Magma & volatiles",
         "海冰与表层 · Ice & surface",
         "流体与不稳定性 · Fluid dynamics"
       ],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 46,
       "fit_matches": [],
       "variants": [
@@ -51566,13 +51534,13 @@
         ]
       },
       "status": "candidate",
-      "reason": "关联线索：hot jupiter、transmission spectrum、transmission spectra",
+      "reason": "Full publisher abstract read. Two-component retrieval of averaged JWST spectra predicts the limb spectra withheld from that fit. Journal version of arXiv:2609.20923v2, not an independent record.",
       "tags": [
         "云与辐射 · Clouds & radiation",
         "光谱与相曲线 · Spectra & phase curves",
         "反演与数值方法 · Inverse & numerical methods"
       ],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 55,
       "fit_matches": [
         "系外行星观测表征"
@@ -52523,6 +52491,8 @@
       "2612.17311",
       "2612.17332",
       "2612.22639",
+      "2612.22729",
+      "2612.22891",
       "doi:10.1029/2025je009191",
       "doi:10.1029/2025je009300",
       "doi:10.1029/2025je009316",
@@ -52873,7 +52843,9 @@
       "2510.26483": "recent",
       "doi:10.1029/2026je009688": "recent",
       "doi:10.3847/1538-4357/aec42d": "recent",
-      "doi:10.3847/2041-8213/aec925": "recent"
+      "doi:10.3847/2041-8213/aec925": "recent",
+      "2612.22729": "recent",
+      "2612.22891": "recent"
     },
     "policy": {
       "recent_days": 2,
@@ -52884,8 +52856,8 @@
     "last_run": "2026-12-16",
     "mode": "recent",
     "selected": [
-      "2612.22639",
-      "2510.26483",
+      "2612.22729",
+      "2612.22891",
       "doi:10.1029/2026je009688",
       "doi:10.3847/1538-4357/aec42d",
       "doi:10.3847/2041-8213/aec925"
@@ -54515,12 +54487,12 @@
   "merged_count": 46,
   "daily_brief": {
     "date": "2026-12-16",
-    "built_at": "2026-12-15T20:29:41.495134+00:00",
+    "built_at": "2026-12-16T02:07:28.844234+00:00",
     "review_basis": "Automated rule screening; reading review is recorded separately.",
     "new_count": 5,
     "recent_ids": [
-      "2612.22639",
-      "2510.26483",
+      "2612.22891",
+      "2612.22729",
       "doi:10.1029/2026je009688",
       "doi:10.3847/1538-4357/aec42d",
       "doi:10.3847/2041-8213/aec925"
