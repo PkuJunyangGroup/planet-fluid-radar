@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:31:11.301026+00:00",
+  "generated_at": "2026-12-18T02:05:24.316022+00:00",
   "ai_enabled": false,
   "sources": {
     "astro-ph.EP": {
@@ -260,12 +260,12 @@
       "name": "Exoplanet.eu bibliography",
       "url": "https://exoplanet.eu/bibliography/all/",
       "status": "ok",
-      "last_attempt": "2026-12-17T15:14:37.442003+08:00",
-      "last_success": "2026-12-17T15:14:37.442003+08:00",
+      "last_attempt": "2026-12-18T10:03:28.117708+08:00",
+      "last_success": "2026-12-18T10:03:28.117708+08:00",
       "coverage_since": "2026-09-25",
-      "pages_checked": 1,
-      "fetched": 0,
-      "retained": 0,
+      "pages_checked": 3,
+      "fetched": 39,
+      "retained": 2,
       "method": "daily incremental bibliography page scan; candidate-only"
     }
   },
@@ -1056,6 +1056,227 @@
   "repository": "https://github.com/PkuJunyangGroup/planet-fluid-radar",
   "papers": [
     {
+      "id": "2612.27218",
+      "version_id": "2612.27218v1",
+      "title": "Stellar and Planetary Oscillations including Rotation and Tides (SPORT): GPU-accelerated, non-perturbative calculations of normal modes and driven waves in rapid rotators",
+      "abstract": "Rapid rotation complicates the process of computing asteroseismic oscillations and tidally driven waves in stars and gaseous planets. Centrifugal flattening and the Coriolis force add significantly to the numerical expense of such calculations, by making the eigenvalue and boundary value problems governing linear oscillations irreducibly two-dimensional. We present a domain-decomposed collocation method for computing both the oscillation modes and dynamical tides of centrifugally flattened fluid bodies that is fully non-perturbative with respect to the effects of barotropic rotation. Our approach includes a new spheroidal coordinate mapping, a parallelizable method for building global solutions from discrete boundary Green's functions computed independently in local subdomains, and an improved treatment of viscous dissipation in distorted bodies. We provide an open-source implementation of our method that uses JAX to enable GPU-acceleration and automatic differentiation.",
+      "published": "2026-12-16T18:58:52Z",
+      "updated": "2026-12-16T18:58:52Z",
+      "authors": [
+        "Janosz W. Dewberry",
+        "Christopher R. Mankovich",
+        "Guangyi Zhang",
+        "Yubo Su",
+        "Samantha C. Wu",
+        "Mithi Alexa C. de los Reyes"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.SR"
+      ],
+      "url": "https://arxiv.org/abs/2612.27218",
+      "pdf": "https://arxiv.org/pdf/2612.27218v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-17T07:13:58.460933+00:00",
+      "version_changed": false,
+      "topics": [
+        "planetary",
+        "models"
+      ],
+      "matches": {},
+      "status": "candidate",
+      "reason": "Full original abstract read. Calculations include a Saturn interior with a fuzzy core (Figure 9), not only general stellar or numerical methods.",
+      "tags": [
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "manual",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "Department of Astronomy, University of Massachusetts Amherst, 710 N Pleasant St, Amherst, MA 01003, USA",
+        "Jet Propulsion Laboratory, California Institute of Technology, 4800 Oak Grove Dr., Pasadena, CA 91109, USA",
+        "Division of Physics, Mathematics and Astronomy, California Institute of Technology, Pasadena, CA 91125, USA",
+        "Canadian Institute for Theoretical Astrophysics, 60 St. George Street, Toronto, ON M5S 3H8, Canada",
+        "Center for Interdisciplinary Exploration & Research in Astrophysics (CIERA), Physics & Astronomy, Northwestern University, Evanston, IL 60202, USA",
+        "Department of Physics and Astronomy, Amherst College, 6 East Drive, Amherst, MA 01002, USA"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Janosz W. Dewberry",
+          "institutions": [
+            "Department of Astronomy, University of Massachusetts Amherst, 710 N Pleasant St, Amherst, MA 01003, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Christopher R. Mankovich",
+          "institutions": [
+            "Jet Propulsion Laboratory, California Institute of Technology, 4800 Oak Grove Dr., Pasadena, CA 91109, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0002-4940-9929"
+        },
+        {
+          "name": "Guangyi Zhang",
+          "institutions": [
+            "Division of Physics, Mathematics and Astronomy, California Institute of Technology, Pasadena, CA 91125, USA"
+          ],
+          "orcid": "https://orcid.org/0009-0001-3587-0378"
+        },
+        {
+          "name": "Yubo Su",
+          "institutions": [
+            "Canadian Institute for Theoretical Astrophysics, 60 St. George Street, Toronto, ON M5S 3H8, Canada"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Samantha C. Wu",
+          "institutions": [
+            "Center for Interdisciplinary Exploration & Research in Astrophysics (CIERA), Physics & Astronomy, Northwestern University, Evanston, IL 60202, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0003-2872-5153"
+        },
+        {
+          "name": "Mithi Alexa C. de los Reyes",
+          "institutions": [
+            "Department of Physics and Astronomy, Amherst College, 6 East Drive, Amherst, MA 01002, USA"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.27218v1",
+      "publication_date": "2026-12-17",
+      "publication_date_source": "https://arxiv.org/abs/2612.27218v1",
+      "version_date": "2026-12-16T18:58:52+00:00",
+      "variants": [
+        {
+          "id": "2612.27218",
+          "source": "arXiv",
+          "journal": null,
+          "journal_id": null,
+          "title": "Stellar and Planetary Oscillations including Rotation and Tides (SPORT): GPU-accelerated, non-perturbative calculations of normal modes and driven waves in rapid rotators",
+          "url": "https://arxiv.org/abs/2612.27218",
+          "doi": "",
+          "version_id": "2612.27218v1",
+          "first_seen": "2026-12-17T07:13:58.460933+00:00",
+          "publication_date": "2026-12-17",
+          "version_date": "2026-12-16T18:58:52+00:00",
+          "metadata_source": null,
+          "affiliation_source": "https://arxiv.org/html/2612.27218v1"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "arXiv"
+      ],
+      "journals": [],
+      "source_groups": [],
+      "intake_kind": "recent"
+    },
+    {
+      "id": "2612.27197",
+      "version_id": "2612.27197v1",
+      "title": "Close-in planets are more common around stars with Gaia DR4 giant planets",
+      "abstract": "Whether close-in planets are more common in systems with outer giant planets provides a test of how planetary systems form. We combine a uniform sample of close-in planet candidates (0.5-16 d, 2-20 $\\mathrm{R}_\\oplus$) detected in TESS with outer giant planets from the Gaia DR4 exoplanet candidate catalogue. These outer planets are selected using Gaia data alone and consist mostly of super-Jupiters at 2-3 au. We measure the enhancement factor, $f = P(\\mathrm{inner}\\mid\\mathrm{outer})/P(\\mathrm{inner})$, starting with Gaia's outer giants, and calibrate TESS's sensitivity using control samples matched to each Gaia host. Based on 11 joint systems, weighted by the reliabilities of both planets, close-in planets are $f = 3.10^{+1.18}_{-0.94}$ times as common around stars with a Gaia giant planet as around similar field stars, with $f>1$ at 99.7 per cent probability; for sub-Neptunes (2-4 $\\mathrm{R}_\\oplus$), we find $f = 3.79^{+1.75}_{-1.33}$. Combined with published TESS occurrence rates, this implies that $29^{+11}_{-9}$ per cent of stars with a Gaia giant planet host a close-in planet of 2-20 $\\mathrm{R}_\\oplus$. Our result is robust to different selection criteria, agrees with most previous findings. These results favour a picture in which the formation of inner and outer planets is mutually enhanced, rather than one in which outer giants suppress the formation of inner planets.",
+      "published": "2026-12-16T18:53:36Z",
+      "updated": "2026-12-16T18:53:36Z",
+      "authors": [
+        "Kaiming Cui",
+        "David J. Armstrong",
+        "Andreas Hadjigeorghiou",
+        "Marina Lafarga"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "url": "https://arxiv.org/abs/2612.27197",
+      "pdf": "https://arxiv.org/pdf/2612.27197v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-17T07:13:58.460933+00:00",
+      "version_changed": false,
+      "topics": [
+        "planetary",
+        "orbital",
+        "detection"
+      ],
+      "matches": {},
+      "status": "candidate",
+      "reason": "Full original abstract read. Quantifies association of short-period planets and Gaia outer giant candidates with sensitivity-matched TESS controls; does not establish a causal enhancement.",
+      "tags": [],
+      "method": "manual",
+      "fit_score": 0,
+      "fit_matches": [
+        "行星轨道与演化"
+      ],
+      "institutions": [
+        "Department of Physics, University of Warwick, Gibbet Hill Road, Coventry CV4 7AL, UK",
+        "Centre for Exoplanets and Habitability, University of Warwick, Gibbet Hill Road, Coventry CV4 7AL, UK"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Kaiming Cui",
+          "institutions": [],
+          "orcid": null
+        },
+        {
+          "name": "David J. Armstrong",
+          "institutions": [
+            "Department of Physics, University of Warwick, Gibbet Hill Road, Coventry CV4 7AL, UK",
+            "Centre for Exoplanets and Habitability, University of Warwick, Gibbet Hill Road, Coventry CV4 7AL, UK"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Andreas Hadjigeorghiou",
+          "institutions": [
+            "Department of Physics, University of Warwick, Gibbet Hill Road, Coventry CV4 7AL, UK",
+            "Centre for Exoplanets and Habitability, University of Warwick, Gibbet Hill Road, Coventry CV4 7AL, UK"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Marina Lafarga",
+          "institutions": [
+            "Department of Physics, University of Warwick, Gibbet Hill Road, Coventry CV4 7AL, UK",
+            "Centre for Exoplanets and Habitability, University of Warwick, Gibbet Hill Road, Coventry CV4 7AL, UK"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.27197v1",
+      "publication_date": "2026-12-17",
+      "publication_date_source": "https://arxiv.org/abs/2612.27197v1",
+      "version_date": "2026-12-16T18:53:36+00:00",
+      "variants": [
+        {
+          "id": "2612.27197",
+          "source": "arXiv",
+          "journal": null,
+          "journal_id": null,
+          "title": "Close-in planets are more common around stars with Gaia DR4 giant planets",
+          "url": "https://arxiv.org/abs/2612.27197",
+          "doi": "",
+          "version_id": "2612.27197v1",
+          "first_seen": "2026-12-17T07:13:58.460933+00:00",
+          "publication_date": "2026-12-17",
+          "version_date": "2026-12-16T18:53:36+00:00",
+          "metadata_source": null,
+          "affiliation_source": "https://arxiv.org/html/2612.27197v1"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "arXiv"
+      ],
+      "journals": [],
+      "source_groups": [],
+      "intake_kind": "recent"
+    },
+    {
       "id": "2612.27142",
       "version_id": "2612.27142v1",
       "title": "Storms are Brewing in Orion: A Search for Additional Transiting Companions to Young Substellar Hosts in JWST Monitoring of the ONC",
@@ -1095,6 +1316,7 @@
       "first_seen": "2026-12-17T07:13:58.460933+00:00",
       "version_changed": false,
       "topics": [
+        "planetary",
         "detection"
       ],
       "matches": {
@@ -1103,9 +1325,9 @@
         ]
       },
       "status": "candidate",
-      "reason": "关联线索：exomoon",
+      "reason": "Full original abstract read. A separate search of the same JWST GO 8155 observations, not independent confirmation of STORM 58. Three significant single events unconfirmed; the occurrence limit applies to near-equal-mass binaries.",
       "tags": [],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 43,
       "fit_matches": [
         "系外行星观测表征"
@@ -1289,118 +1511,6 @@
           "version_date": "2026-12-16T18:31:21+00:00",
           "metadata_source": null,
           "affiliation_source": "https://arxiv.org/html/2612.27142v1"
-        }
-      ],
-      "match_basis": [],
-      "source_types": [
-        "arXiv"
-      ],
-      "journals": [],
-      "source_groups": [],
-      "intake_kind": "recent"
-    },
-    {
-      "id": "2612.26862",
-      "version_id": "2612.26862v1",
-      "title": "The VLA Study at High Angular Resolution of Disc Substructures (V-SHARDS) II. Characterizing the dust content in the rings of GM Aur",
-      "abstract": "Characterizing the dust content of protoplanetary disks is key to understanding the beginning stages of planet formation. We characterize the dust properties in the first (B40) and second (B84) rings of the transitional disk around GM Aur by modeling previously reported ALMA and new high-resolution VLA Ka (9.1 mm) observations. We inferred the radial variations in dust properties by modeling ALMA Band 6, 4, and VLA Ka observations, convolved at a common resolution of 70 mas. To better constrain the results, we incorporated informed priors from a lower-resolution (0.22\") dataset including Band 3 and 7 observations. We explored refractory organics (\"DSHARP\") and simple amorphous carbons (\"Zubko\") across a porosity grid (0%, 30%, 50%, 70%, 90%). The VLA Ka data resolve B40 and B84, as well as compact free-free emission at the star position. GM Aur's multi-wavelength observations are equally well reproduced by compact \"DSHARP\" and 90% porous \"Zubko\" grains. The two mixtures yield different optical properties, particularly at 9 mm, where \"DSHARP\" 0% predicts optical depths $\\sim$ 1 in B40. We measure grain sizes in the 1-10 cm range for both B40 and B84. Within individual rings, we observe uniform grain sizes, suggesting that fragmentation or bouncing, rather than radial drift, acts as the primary growth barrier in GM Aur. The \"Zubko\" 90% model yields dust masses $\\sim 67 M_\\oplus$ in B40 and $\\sim 43 M_\\oplus$ in B84. The compact \"DSHARP\" model yields $\\sim 173 M_\\oplus$ and $\\sim 126 M_\\oplus$, respectively.",
-      "published": "2026-12-16T16:05:27Z",
-      "updated": "2026-12-16T16:05:27Z",
-      "authors": [
-        "Elena M. Viscardi",
-        "Enrique Macías",
-        "Carlos Carrasco-González",
-        "Sean Andrews",
-        "Guillem Anglada",
-        "Xue-Ning Bai",
-        "Til Birnstiel",
-        "John Carpenter",
-        "Claire J. Chandler",
-        "Catherine Espaillat",
-        "Mario Flock",
-        "Thomas K. Henning",
-        "Jane Huang",
-        "Andrea Isella",
-        "Haochang Jiang",
-        "Mayra Osorio",
-        "Laura M. Pérez",
-        "Christophe Pinte",
-        "Álvaro Ribas",
-        "Luca Ricci",
-        "Aníbal Sierra",
-        "David J. Wilner",
-        "Zhaohuan Zhu"
-      ],
-      "doi": "",
-      "categories": [
-        "astro-ph.EP"
-      ],
-      "url": "https://arxiv.org/abs/2612.26862",
-      "pdf": "https://arxiv.org/pdf/2612.26862v1",
-      "source": "arXiv",
-      "first_seen": "2026-12-17T07:13:58.460933+00:00",
-      "version_changed": false,
-      "topics": [
-        "evolution"
-      ],
-      "matches": {
-        "evolution": [
-          "planet formation"
-        ]
-      },
-      "status": "candidate",
-      "reason": "关联线索：planet formation",
-      "tags": [],
-      "method": "keyword",
-      "fit_score": 31,
-      "fit_matches": [],
-      "author_affiliation_status": "unavailable",
-      "institutions": [
-        "European Southern Observatory (ESO), Karl-Schwarzschild-Str. 2, Garching bei München, Germany.",
-        "Instituto de Radioastronomía y Astrofísica, Universidad Nacional Autónoma de México, Apartado Postal 3-72, Morelia 58090, Michoacán, México",
-        "Center for Astrophysics | Harvard & Smithsonian, 60 Garden Street, Cambridge, MA 02138, USA",
-        "Instituto de Astrofísica de Andalucía, CSIC, Glorieta de la Astronomía s/n, E-18008 Granada, Spain",
-        "Institute for Advanced Study, Tsinghua University, Beijing 100084, China",
-        "Department of Astronomy, Tsinghua University, Beijing 100084, China",
-        "Ludwig-Maximilians-Universität München, Universitäts-Sternwarte, Scheinerstr. 1, 81679 München, Germany",
-        "Exzellenzcluster ORIGINS, Boltzmannstr. 2, 85748 Garching, Germany",
-        "Joint ALMA Observatory, Avenida Alonso de Córdova 3107, Vitacura, Santiago, Chile",
-        "National Radio Astronomy Observatory, PO Box O, Socorro, NM 87801, USA",
-        "Department of Astronomy, Boston University, 725 Commonwealth Avenue, Boston, MA 02215, USA",
-        "Max-Planck-Institut für Astronomie (MPIA), Königstuhl 17, D-69117 Heidelberg, Germany",
-        "Department of Astronomy, Columbia University, 538 W. 120th Street, Pupin Hall, New York, NY, USA",
-        "Department of Physics and Astronomy, Rice University, 6100 Main St, Houston, TX 77005, USA",
-        "Rice Space Institute, Rice University, 6100 Main St, Houston, TX 77005, USA",
-        "Departamento de Astronomía, Universidad de Chile, Camino El Observatorio 1515, Las Condes, Santiago, Chile",
-        "School of Physics and Astronomy, Monash University, Clayton VIC 3800, Australia",
-        "Univ. Grenoble Alpes, CNRS, IPAG, 38000 Grenoble, France",
-        "Astronomy Unit, Department of Physics and Astronomy, Queen Mary University of London, Mile End Road, London E1 4NS, UK",
-        "Julius-Maximilians-Universität Würzburg, Fakultät für Physik und Astronomie, Institut für Theoretische Physik und Astrophysik, Lehrstuhl für Astronomie, Emil-Fischer-Str. 31, D-97074 Würzburg, Germany",
-        "Universidad Nacional Autónoma de México, Instituto de Astronomía, A.P. 70-264, 04510 Ciudad de México, México",
-        "Nevada Center for Astrophysics, University of Nevada, Las Vegas, 4505 South Maryland Parkway, Las Vegas, NV 89154, USA",
-        "Department of Physics and Astronomy, University of Nevada, Las Vegas, 4505 South Maryland Parkway, Las Vegas, NV 89154, USA"
-      ],
-      "author_affiliations": [],
-      "affiliation_status": "verified",
-      "affiliation_source": "https://arxiv.org/html/2612.26862v1",
-      "publication_date": "2026-12-17",
-      "publication_date_source": "https://arxiv.org/abs/2612.26862v1",
-      "version_date": "2026-12-16T16:05:27+00:00",
-      "variants": [
-        {
-          "id": "2612.26862",
-          "source": "arXiv",
-          "journal": null,
-          "journal_id": null,
-          "title": "The VLA Study at High Angular Resolution of Disc Substructures (V-SHARDS) II. Characterizing the dust content in the rings of GM Aur",
-          "url": "https://arxiv.org/abs/2612.26862",
-          "doi": "",
-          "version_id": "2612.26862v1",
-          "first_seen": "2026-12-17T07:13:58.460933+00:00",
-          "publication_date": "2026-12-17",
-          "version_date": "2026-12-16T16:05:27+00:00",
-          "metadata_source": null,
-          "affiliation_source": "https://arxiv.org/html/2612.26862v1"
         }
       ],
       "match_basis": [],
@@ -3075,7 +3185,8 @@
       "topics": [
         "planetary",
         "models",
-        "detection"
+        "detection",
+        "chemistry"
       ],
       "matches": {
         "planetary": [
@@ -3124,7 +3235,21 @@
         "University College London, Department of Physics & Astronomy, Gower St, London, WC1E 6BT, United Kingdom",
         "Department of Physics and Astronomy, University of Exeter, Exeter EX4 4QL, UK",
         "School of Earth and Space Exploration, Arizona State University, Tempe, AZ, USA",
-        "Astronomy Department, University of Maryland, College Park, 4296 Stadium Dr., College Park, MD 20742 USA"
+        "Astronomy Department, University of Maryland, College Park, 4296 Stadium Dr., College Park, MD 20742 USA",
+        "Space Telescope Science Institute",
+        "University of Virginia",
+        "University of St Andrews",
+        "University of Chicago",
+        "University of Michigan",
+        "Arizona State University",
+        "Universidad Adolfo Ibáñez",
+        "Max-Planck-Institut für Astronomie",
+        "Max Planck Institute for Astronomy",
+        "the University of Chicago",
+        "Ludwig Maximilian University",
+        "University College London",
+        "University of Exeter",
+        "University of Maryland"
       ],
       "author_affiliations": [
         {
@@ -3268,6 +3393,147 @@
             "Astronomy Department, University of Maryland, College Park, 4296 Stadium Dr., College Park, MD 20742 USA"
           ],
           "orcid": null
+        },
+        {
+          "name": "Måns Holmberg",
+          "institutions": [
+            "Space Telescope Science Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0002-0931-735X"
+        },
+        {
+          "name": "Néstor Espinoza",
+          "institutions": [
+            "Space Telescope Science Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0001-9513-1449"
+        },
+        {
+          "name": "Yanbo Pan",
+          "institutions": [
+            "University of Virginia"
+          ],
+          "orcid": "https://orcid.org/0009-0002-8461-6111"
+        },
+        {
+          "name": "Ryan J. MacDonald",
+          "institutions": [
+            "University of St Andrews"
+          ],
+          "orcid": "https://orcid.org/0000-0003-4816-3469"
+        },
+        {
+          "name": "Maria E. Steinrueck",
+          "institutions": [
+            "University of Chicago"
+          ],
+          "orcid": "https://orcid.org/0000-0001-8342-1895"
+        },
+        {
+          "name": "Thomas Kennedy",
+          "institutions": [
+            "University of Michigan"
+          ],
+          "orcid": "https://orcid.org/0000-0002-2984-3250"
+        },
+        {
+          "name": "Dominic Samra",
+          "institutions": [
+            "University of Chicago"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8956-2047"
+        },
+        {
+          "name": "Luis Welbanks",
+          "institutions": [
+            "Arizona State University"
+          ],
+          "orcid": "https://orcid.org/0000-0003-0156-4564"
+        },
+        {
+          "name": "Rafael Brahm",
+          "institutions": [
+            "Universidad Adolfo Ibáñez"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9158-7315"
+        },
+        {
+          "name": "Eva-Maria Ahrer",
+          "institutions": [
+            "Max-Planck-Institut für Astronomie"
+          ],
+          "orcid": "https://orcid.org/0000-0003-0973-8426"
+        },
+        {
+          "name": "Duncan A. Christie",
+          "institutions": [
+            "Max Planck Institute for Astronomy"
+          ],
+          "orcid": "https://orcid.org/0000-0002-4997-0847"
+        },
+        {
+          "name": "Wolf Cukier",
+          "institutions": [
+            "the University of Chicago"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8658-3811"
+        },
+        {
+          "name": "Carlos Gascón",
+          "institutions": [
+            "Space Telescope Science Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0001-5097-9251"
+        },
+        {
+          "name": "Kevin Heng",
+          "institutions": [
+            "Ludwig Maximilian University",
+            "University College London"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1907-5910"
+        },
+        {
+          "name": "Nathan J. Mayne",
+          "institutions": [
+            "University of Exeter"
+          ],
+          "orcid": "https://orcid.org/0000-0001-6707-4563"
+        },
+        {
+          "name": "Matthew C. Nixon",
+          "institutions": [
+            "Arizona State University"
+          ],
+          "orcid": "https://orcid.org/0000-0001-8236-5553"
+        },
+        {
+          "name": "Diana Powell",
+          "institutions": [
+            "University of Chicago"
+          ],
+          "orcid": "https://orcid.org/0000-0002-4250-0957"
+        },
+        {
+          "name": "Emily Rauscher",
+          "institutions": [
+            "University of Michigan"
+          ],
+          "orcid": "https://orcid.org/0000-0003-3963-9672"
+        },
+        {
+          "name": "Yoav Rotman",
+          "institutions": [
+            "Arizona State University"
+          ],
+          "orcid": "https://orcid.org/0000-0003-4459-9054"
+        },
+        {
+          "name": "Arjun B. Savel",
+          "institutions": [
+            "University of Maryland"
+          ],
+          "orcid": "https://orcid.org/0000-0002-2454-768X"
         }
       ],
       "affiliation_status": "verified",
@@ -3290,14 +3556,36 @@
           "version_date": "2026-11-30T18:59:58+00:00",
           "metadata_source": null,
           "affiliation_source": "https://arxiv.org/html/2611.41912v1"
+        },
+        {
+          "id": "doi:10.3847/2041-8213/aec87f",
+          "source": "journal",
+          "journal": "The Astrophysical Journal Letters",
+          "journal_id": "2041-8213",
+          "title": "JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability in Kepler-12 b",
+          "url": "https://doi.org/10.3847/2041-8213/aec87f",
+          "doi": "10.3847/2041-8213/aec87f",
+          "version_id": "doi:10.3847/2041-8213/aec87f",
+          "first_seen": "2026-12-18T02:00:04.028668+00:00",
+          "publication_date": "2026-12-17",
+          "version_date": null,
+          "metadata_source": "https://api.crossref.org/works/10.3847%2F2041-8213%2Faec87f",
+          "affiliation_source": "https://api.crossref.org/works/10.3847%2F2041-8213%2Faec87f"
         }
       ],
-      "match_basis": [],
-      "source_types": [
-        "arXiv"
+      "match_basis": [
+        "exact title + author"
       ],
-      "journals": [],
-      "source_groups": [],
+      "source_types": [
+        "arXiv",
+        "journal"
+      ],
+      "journals": [
+        "The Astrophysical Journal Letters"
+      ],
+      "source_groups": [
+        "planet"
+      ],
       "intake_kind": "recent"
     },
     {
@@ -20344,94 +20632,6 @@
       "source_groups": [
         "planet"
       ],
-      "intake_kind": "recent"
-    },
-    {
-      "id": "2609.18334",
-      "version_id": "2609.18334v3",
-      "title": "Bridging magnetothermal winds and photoevaporation to model discs dispersal",
-      "abstract": "Protoplanetary disc dispersal is driven by two processes usually modelled separately: photoevaporative and magnetohydrodynamic (MHD) disc winds. Global simulations indicate that in the inner disc the two form a single magnetothermal wind. We assemble a closed-form model of that wind and follow the disc until it disperses. Each radius carries one outflow, a magnetised wind, a thermally loaded magnetised wind or a thermal wind, chosen by whether the X-ray heating front reaches the magnetic base and by where the base lies among the critical points of the field line. If the field scales with the gas column as $B_z\\proptoΣ^q$ with $q\\le1/2$, depletion alone cannot demagnetise the disc, so we prescribe four histories of the magnetic flux: retained, lost, concentrated and dispersed. For q=0.3, dispersing flux leaves a weakly accreting disc that lasts ~5 Myr and that a thermal wind clears from the outside in. In the other histories most of the accretion happens in the first 0.5 Myr. The wind torque, not the heating, then opens a cavity, and a thermal wind clears the disc from the inside out within ~ 3 Myr. When the magnetic flux is concentrated, the cavity keeps accreting for ~0.7 Myr. For q=0, all three histories keeping magnetic flux in the inner disc lead to an accreting cavity. The lever arm of the outflow falls from 8-15 where the field loads the wind to ~2 at 3-30 au by 1 Myr.",
-      "published": "2026-09-16T08:56:36Z",
-      "updated": "2026-12-16T15:33:15Z",
-      "authors": [
-        "Giovanni Picogna",
-        "Barbara Ercolano"
-      ],
-      "doi": "",
-      "categories": [
-        "astro-ph.EP",
-        "astro-ph.IM"
-      ],
-      "url": "https://arxiv.org/abs/2609.18334",
-      "pdf": "https://arxiv.org/pdf/2609.18334v3",
-      "source": "arXiv",
-      "first_seen": "2026-12-17T07:13:58.460933+00:00",
-      "version_changed": false,
-      "topics": [],
-      "matches": {
-        "gfd": [
-          "thermal wind"
-        ]
-      },
-      "status": "candidate",
-      "reason": "关联线索：thermal wind",
-      "tags": [
-        "反演与数值方法 · Inverse & numerical methods"
-      ],
-      "method": "keyword",
-      "fit_score": 30,
-      "fit_matches": [],
-      "institutions": [
-        "Universitäts-Sternwarte, Ludwig-Maximilians-Universität München, Scheinerstr. 1, D-81679 München, Germany",
-        "Excellence Cluster Origins, Boltzmannstrasse 2, D-85748 Garching bei München, Germany",
-        "Max-Planck-Institut für Extraterrestrische Physik, Giessenbachstr. 1, 85748 Garching, Germany"
-      ],
-      "author_affiliations": [
-        {
-          "name": "Giovanni Picogna",
-          "institutions": [
-            "Universitäts-Sternwarte, Ludwig-Maximilians-Universität München, Scheinerstr. 1, D-81679 München, Germany"
-          ],
-          "orcid": null
-        },
-        {
-          "name": "Barbara Ercolano",
-          "institutions": [
-            "Universitäts-Sternwarte, Ludwig-Maximilians-Universität München, Scheinerstr. 1, D-81679 München, Germany",
-            "Excellence Cluster Origins, Boltzmannstrasse 2, D-85748 Garching bei München, Germany",
-            "Max-Planck-Institut für Extraterrestrische Physik, Giessenbachstr. 1, 85748 Garching, Germany"
-          ],
-          "orcid": null
-        }
-      ],
-      "affiliation_status": "verified",
-      "affiliation_source": "https://arxiv.org/html/2609.18334v3",
-      "publication_date": "2026-09-16",
-      "publication_date_source": "https://arxiv.org/abs/2609.18334v3",
-      "version_date": "2026-12-16T15:33:15+00:00",
-      "variants": [
-        {
-          "id": "2609.18334",
-          "source": "arXiv",
-          "journal": null,
-          "journal_id": null,
-          "title": "Bridging magnetothermal winds and photoevaporation to model discs dispersal",
-          "url": "https://arxiv.org/abs/2609.18334",
-          "doi": "",
-          "version_id": "2609.18334v3",
-          "first_seen": "2026-12-17T07:13:58.460933+00:00",
-          "publication_date": "2026-09-16",
-          "version_date": "2026-12-16T15:33:15+00:00",
-          "metadata_source": null,
-          "affiliation_source": "https://arxiv.org/html/2609.18334v3"
-        }
-      ],
-      "match_basis": [],
-      "source_types": [
-        "arXiv"
-      ],
-      "journals": [],
-      "source_groups": [],
       "intake_kind": "recent"
     },
     {
@@ -53241,6 +53441,374 @@
       "intake_kind": "recent"
     },
     {
+      "id": "doi:10.1126/science.ads9600",
+      "doi": "10.1126/science.ads9600",
+      "version_id": "doi:10.1126/science.ads9600",
+      "title": "Lander observations of a rock with centimeter-sized olivine clasts sourced from the lunar mantle",
+      "abstract": "The composition of the lunar mantle records information about the formation and evolution of the Moon. However, no lunar samples are known to be directly derived from the mantle. We use data from the Smart Lander for Investigating Moon to study a rock located at the landing site, near Shioli crater. The mineralogy, clast size, and Mg# (molar ratio between Mg and Fe) of the rock indicate that its olivine content was sourced from the lunar mantle. Combining this in-situ measurement with global observations from orbit by the Selenological and Engineering Explorer (Kaguya), we calculate the Mg# of the shallow part of the mantle. The resulting value is consistent with models of lunar mantle overturn and constrains the bulk composition of the Moon.",
+      "authors": [
+        "Makiko Ohtake",
+        "Kazuto Saiki",
+        "Yusuke Nakauchi",
+        "Hiroshi Nagaoka",
+        "Risa Miyazaki",
+        "Masaki N. Nishino",
+        "Satoru Yamamoto",
+        "Hiroyuki Sato",
+        "Chikatoshi Honda",
+        "Yoshiaki Ishihara",
+        "Ryusuke Nishitani",
+        "Iori Kajitani",
+        "Yasuhiro Yokota",
+        "Shinichiro Sakai",
+        "Shujiro Sawai",
+        "Seisuke Fukuda",
+        "Kenichi Kushiki"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Makiko Ohtake",
+          "institutions": [
+            "Institute for Planetary Materials, Okayama University, Misasa, Japan.",
+            "School of Computer Science and Engineering, The University of Aizu, Aizu-Wakamatsu, Japan.",
+            "Human Spaceflight Technology Directorate, Japan Aerospace Exploration Agency, Tsukuba, Japan."
+          ],
+          "orcid": "https://orcid.org/0000-0001-9464-3012"
+        },
+        {
+          "name": "Kazuto Saiki",
+          "institutions": [
+            "Earth and Space Exploration Center, Ritsumeikan University, Kusatsu, Japan."
+          ],
+          "orcid": "https://orcid.org/0000-0002-4714-3709"
+        },
+        {
+          "name": "Yusuke Nakauchi",
+          "institutions": [
+            "Earth and Space Exploration Center, Ritsumeikan University, Kusatsu, Japan."
+          ],
+          "orcid": "https://orcid.org/0000-0002-3745-460X"
+        },
+        {
+          "name": "Hiroshi Nagaoka",
+          "institutions": [
+            "Earth and Space Exploration Center, Ritsumeikan University, Kusatsu, Japan."
+          ],
+          "orcid": "https://orcid.org/0000-0001-8103-3872"
+        },
+        {
+          "name": "Risa Miyazaki",
+          "institutions": [
+            "Institute of Space and Astronautical Science, Japan Aerospace Exploration Agency, Sagamihara, Japan."
+          ],
+          "orcid": "https://orcid.org/0000-0002-3435-4099"
+        },
+        {
+          "name": "Masaki N. Nishino",
+          "institutions": [
+            "Institute of Space and Astronautical Science, Japan Aerospace Exploration Agency, Sagamihara, Japan."
+          ],
+          "orcid": "https://orcid.org/0000-0001-5992-445X"
+        },
+        {
+          "name": "Satoru Yamamoto",
+          "institutions": [
+            "Geological Survey of Japan, National Institute of Advanced Industrial Science and Technology, Tsukuba, Japan."
+          ],
+          "orcid": "https://orcid.org/0000-0002-0086-8227"
+        },
+        {
+          "name": "Hiroyuki Sato",
+          "institutions": [
+            "Institute of Space and Astronautical Science, Japan Aerospace Exploration Agency, Sagamihara, Japan."
+          ],
+          "orcid": "https://orcid.org/0009-0009-2763-3207"
+        },
+        {
+          "name": "Chikatoshi Honda",
+          "institutions": [
+            "School of Computer Science and Engineering, The University of Aizu, Aizu-Wakamatsu, Japan."
+          ],
+          "orcid": "https://orcid.org/0000-0003-4921-5435"
+        },
+        {
+          "name": "Yoshiaki Ishihara",
+          "institutions": [
+            "Human Spaceflight Technology Directorate, Japan Aerospace Exploration Agency, Tsukuba, Japan."
+          ],
+          "orcid": "https://orcid.org/0000-0002-0375-6300"
+        },
+        {
+          "name": "Ryusuke Nishitani",
+          "institutions": [
+            "Human Spaceflight Technology Directorate, Japan Aerospace Exploration Agency, Tsukuba, Japan."
+          ],
+          "orcid": "https://orcid.org/0000-0002-3763-0095"
+        },
+        {
+          "name": "Iori Kajitani",
+          "institutions": [
+            "Institute of Space and Astronautical Science, Japan Aerospace Exploration Agency, Sagamihara, Japan."
+          ],
+          "orcid": "https://orcid.org/0009-0002-9985-5852"
+        },
+        {
+          "name": "Yasuhiro Yokota",
+          "institutions": [
+            "Institute of Space and Astronautical Science, Japan Aerospace Exploration Agency, Sagamihara, Japan.",
+            "Earth-Life Science Institute, Institute of Science Tokyo, Tokyo, Japan."
+          ],
+          "orcid": "https://orcid.org/0000-0001-9230-974X"
+        },
+        {
+          "name": "Shinichiro Sakai",
+          "institutions": [
+            "Institute of Space and Astronautical Science, Japan Aerospace Exploration Agency, Sagamihara, Japan."
+          ],
+          "orcid": "https://orcid.org/0009-0007-4685-3622"
+        },
+        {
+          "name": "Shujiro Sawai",
+          "institutions": [
+            "Institute of Space and Astronautical Science, Japan Aerospace Exploration Agency, Sagamihara, Japan."
+          ],
+          "orcid": "https://orcid.org/0009-0004-9945-6354"
+        },
+        {
+          "name": "Seisuke Fukuda",
+          "institutions": [
+            "Institute of Space and Astronautical Science, Japan Aerospace Exploration Agency, Sagamihara, Japan."
+          ],
+          "orcid": "https://orcid.org/0009-0002-4524-0350"
+        },
+        {
+          "name": "Kenichi Kushiki",
+          "institutions": [
+            "Space Exploration Innovation Hub Center, Japan Aerospace Exploration Agency, Sagamihara, Japan."
+          ],
+          "orcid": "https://orcid.org/0000-0002-6840-092X"
+        }
+      ],
+      "institutions": [
+        "Institute for Planetary Materials, Okayama University, Misasa, Japan.",
+        "School of Computer Science and Engineering, The University of Aizu, Aizu-Wakamatsu, Japan.",
+        "Human Spaceflight Technology Directorate, Japan Aerospace Exploration Agency, Tsukuba, Japan.",
+        "Earth and Space Exploration Center, Ritsumeikan University, Kusatsu, Japan.",
+        "Institute of Space and Astronautical Science, Japan Aerospace Exploration Agency, Sagamihara, Japan.",
+        "Geological Survey of Japan, National Institute of Advanced Industrial Science and Technology, Tsukuba, Japan.",
+        "Earth-Life Science Institute, Institute of Science Tokyo, Tokyo, Japan.",
+        "Space Exploration Innovation Hub Center, Japan Aerospace Exploration Agency, Sagamihara, Japan."
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://api.crossref.org/works/10.1126%2Fscience.ads9600",
+      "source": "journal",
+      "journal": "Science",
+      "journal_id": "1095-9203",
+      "source_group": "general",
+      "categories": [],
+      "url": "https://doi.org/10.1126/science.ads9600",
+      "published": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_date_source": "https://doi.org/10.1126/science.ads9600",
+      "date_kind": "journal",
+      "first_seen": "2026-12-18T02:00:04.028668+00:00",
+      "updated": "2026-12-18T02:00:04.028668+00:00",
+      "metadata_source": "https://api.crossref.org/works/10.1126%2Fscience.ads9600",
+      "relations": {},
+      "metadata_limited": false,
+      "publication_dates": {
+        "published-online": "2026-12-17"
+      },
+      "abstract_source": "https://doi.org/10.1126/science.ads9600",
+      "abstract_source_type": "publisher",
+      "topics": [
+        "planetary",
+        "surface",
+        "evolution"
+      ],
+      "matches": {
+        "evolution": [
+          "mantle"
+        ]
+      },
+      "status": "candidate",
+      "reason": "Full original publisher-deposited abstract read. SLIM in-situ rock observations and Kaguya orbital data constrain lunar mantle provenance and composition; not a returned mantle sample.",
+      "tags": [],
+      "method": "manual",
+      "fit_score": 31,
+      "fit_matches": [],
+      "variants": [
+        {
+          "id": "doi:10.1126/science.ads9600",
+          "source": "journal",
+          "journal": "Science",
+          "journal_id": "1095-9203",
+          "title": "Lander observations of a rock with centimeter-sized olivine clasts sourced from the lunar mantle",
+          "url": "https://doi.org/10.1126/science.ads9600",
+          "doi": "10.1126/science.ads9600",
+          "version_id": "doi:10.1126/science.ads9600",
+          "first_seen": "2026-12-18T02:00:04.028668+00:00",
+          "publication_date": "2026-12-17",
+          "version_date": null,
+          "metadata_source": "https://api.crossref.org/works/10.1126%2Fscience.ads9600",
+          "affiliation_source": "https://api.crossref.org/works/10.1126%2Fscience.ads9600"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "journal"
+      ],
+      "journals": [
+        "Science"
+      ],
+      "source_groups": [
+        "general"
+      ],
+      "intake_kind": "recent"
+    },
+    {
+      "id": "doi:10.3847/1538-4357/aec689",
+      "doi": "10.3847/1538-4357/aec689",
+      "version_id": "doi:10.3847/1538-4357/aec689",
+      "title": "Planetary Habitable Zones around Magnetized White Dwarfs",
+      "abstract": "White dwarfs are known to host remnant planetary material, indicating that rocky objects can survive post-main-sequence evolution and migrate into very close orbits. However, the decline in white dwarf luminosity makes it difficult for a planet to remain habitable for long when relying only on the white dwarf’s radiative heating. While several nonradiative energy sources have been proposed, the role of white dwarf magnetism in planetary energy budgets remains largely unexplored. We examine whether magnetic unipolar induction could provide sustained heating for close-in rocky planets. By coupling white dwarf cooling tracks with an orbit-dependent induction model, we evaluate the contribution of ohmic dissipation to planetary surface energy budgets and estimate the upper limit with efficient heat deposition. It is possible for induction heating to supply a nearly steady surface energy flux for certain orbital distances and stellar spins, partially offsetting the decline in white dwarf irradiation at late times. This leads to a persistent outer temperate region and, in some cases, a narrow inner zone that emerges after substantial cooling, identifying magnetic induction as a viable long-lived supplement to radiative heating.",
+      "authors": [
+        "Xueyuan Wang",
+        "Cong Yu",
+        "Bo Ma",
+        "Di-Chang Chen",
+        "Jianheng Guo"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Xueyuan Wang",
+          "institutions": [
+            "Sun Yat-sen University",
+            "International Centre of Supernovae"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Cong Yu",
+          "institutions": [
+            "Sun Yat-sen University",
+            "CSST Science Center for the Guangdong-Hong Kong-Macau Greater Bay Area",
+            "Macau University of Science and Technology",
+            "International Centre of Supernovae"
+          ],
+          "orcid": "https://orcid.org/0000-0003-0454-7890",
+          "name_zh": "余聪",
+          "name_source": "https://spa.sysu.edu.cn/en/teacher/2649"
+        },
+        {
+          "name": "Bo Ma",
+          "institutions": [
+            "Sun Yat-sen University",
+            "CSST Science Center for the Guangdong-Hong Kong-Macau Greater Bay Area"
+          ],
+          "orcid": "https://orcid.org/0000-0002-0378-2023",
+          "name_zh": "马波",
+          "name_source": "https://spa.sysu.edu.cn/zh-hans/teacher/172"
+        },
+        {
+          "name": "Di-Chang Chen",
+          "institutions": [
+            "Sun Yat-sen University",
+            "CSST Science Center for the Guangdong-Hong Kong-Macau Greater Bay Area"
+          ],
+          "orcid": "https://orcid.org/0000-0003-0707-3213"
+        },
+        {
+          "name": "Jianheng Guo",
+          "institutions": [
+            "Yunnan Observatories",
+            "University of Chinese Academy of Sciences",
+            "Key Laboratory for the Structure and Evolution of Celestial Objects"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8869-6510"
+        }
+      ],
+      "institutions": [
+        "Sun Yat-sen University",
+        "International Centre of Supernovae",
+        "CSST Science Center for the Guangdong-Hong Kong-Macau Greater Bay Area",
+        "Macau University of Science and Technology",
+        "Yunnan Observatories",
+        "University of Chinese Academy of Sciences",
+        "Key Laboratory for the Structure and Evolution of Celestial Objects"
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faec689",
+      "source": "journal",
+      "journal": "The Astrophysical Journal",
+      "journal_id": "1538-4357",
+      "source_group": "planet",
+      "categories": [],
+      "url": "https://doi.org/10.3847/1538-4357/aec689",
+      "published": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "publication_date_source": "https://doi.org/10.3847/1538-4357/aec689",
+      "date_kind": "journal",
+      "first_seen": "2026-12-18T02:00:04.028668+00:00",
+      "updated": "2026-12-18T02:00:04.028668+00:00",
+      "metadata_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faec689",
+      "relations": {},
+      "metadata_limited": false,
+      "publication_dates": {
+        "published-online": "2026-12-17"
+      },
+      "abstract_source": "https://doi.org/10.3847/1538-4357/aec689",
+      "abstract_source_type": "publisher",
+      "topics": [
+        "planetary"
+      ],
+      "matches": {
+        "planetary": [
+          "habitable zone"
+        ]
+      },
+      "status": "candidate",
+      "reason": "Full original publisher-deposited abstract read. Magnetic induction as a conditional contribution to the surface energy budget and habitable zone of rocky planets; journal version of arXiv:2611.33711, not counted twice.",
+      "tags": [
+        "云与辐射 · Clouds & radiation",
+        "宜居性 · Habitability",
+        "海冰与表层 · Ice & surface"
+      ],
+      "method": "manual",
+      "fit_score": 50,
+      "fit_matches": [
+        "行星气候与模式"
+      ],
+      "variants": [
+        {
+          "id": "doi:10.3847/1538-4357/aec689",
+          "source": "journal",
+          "journal": "The Astrophysical Journal",
+          "journal_id": "1538-4357",
+          "title": "Planetary Habitable Zones around Magnetized White Dwarfs",
+          "url": "https://doi.org/10.3847/1538-4357/aec689",
+          "doi": "10.3847/1538-4357/aec689",
+          "version_id": "doi:10.3847/1538-4357/aec689",
+          "first_seen": "2026-12-18T02:00:04.028668+00:00",
+          "publication_date": "2026-12-17",
+          "version_date": null,
+          "metadata_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faec689",
+          "affiliation_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faec689"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "journal"
+      ],
+      "journals": [
+        "The Astrophysical Journal"
+      ],
+      "source_groups": [
+        "planet"
+      ],
+      "intake_kind": "recent"
+    },
+    {
       "id": "exoplanet-bib:33442",
       "version_id": "exoplanet-bib:33442",
       "exoplanet_id": "33442",
@@ -53951,6 +54519,8 @@
       "2612.24871",
       "2612.26862",
       "2612.27142",
+      "2612.27197",
+      "2612.27218",
       "doi:10.1029/2025je009191",
       "doi:10.1029/2025je009300",
       "doi:10.1029/2025je009316",
@@ -53985,6 +54555,7 @@
       "doi:10.1073/pnas.2615294123",
       "doi:10.1073/pnas.2616582123",
       "doi:10.1126/science.adp0865",
+      "doi:10.1126/science.ads9600",
       "doi:10.1126/science.adz5646",
       "doi:10.1175/jas-d-25-0238.1",
       "doi:10.1177/15311074261493349",
@@ -54031,6 +54602,7 @@
       "doi:10.3847/1538-4357/aec25e",
       "doi:10.3847/1538-4357/aec396",
       "doi:10.3847/1538-4357/aec42d",
+      "doi:10.3847/1538-4357/aec689",
       "doi:10.3847/2041-8213/aea906",
       "doi:10.3847/2041-8213/aeb00b",
       "doi:10.3847/2041-8213/aeb41e",
@@ -54047,6 +54619,7 @@
       "doi:10.3847/2041-8213/aec21c",
       "doi:10.3847/2041-8213/aec25a",
       "doi:10.3847/2041-8213/aec5c3",
+      "doi:10.3847/2041-8213/aec87f",
       "doi:10.3847/2041-8213/aec91c",
       "doi:10.3847/2041-8213/aec925",
       "exoplanet-bib:33442",
@@ -54316,7 +54889,12 @@
       "2612.27142": "recent",
       "2612.26862": "recent",
       "2609.18334": "recent",
-      "2603.05322": "recent"
+      "2603.05322": "recent",
+      "2612.27218": "recent",
+      "doi:10.3847/1538-4357/aec689": "recent",
+      "doi:10.3847/2041-8213/aec87f": "recent",
+      "doi:10.1126/science.ads9600": "recent",
+      "2612.27197": "recent"
     },
     "policy": {
       "recent_days": 2,
@@ -54324,13 +54902,15 @@
       "min_fallback_score": 65,
       "max_fallback": 3
     },
-    "last_run": "2026-12-17",
+    "last_run": "2026-12-18",
     "mode": "recent",
     "selected": [
       "2612.27142",
-      "2612.26862",
-      "2609.18334",
-      "2603.05322"
+      "2612.27197",
+      "2612.27218",
+      "doi:10.1126/science.ads9600",
+      "doi:10.3847/1538-4357/aec689",
+      "doi:10.3847/2041-8213/aec87f"
     ],
     "search_errors": []
   },
@@ -55953,21 +56533,16 @@
       }
     }
   },
-  "record_count": 4250,
-  "merged_count": 47,
+  "record_count": 4255,
+  "merged_count": 48,
   "daily_brief": {
-    "date": "2026-12-17",
-    "built_at": "2026-12-17T07:31:11.301206+00:00",
+    "date": "2026-12-18",
+    "built_at": "2026-12-18T02:05:24.316165+00:00",
     "review_basis": "Automated rule screening; reading review is recorded separately.",
-    "new_count": 7,
+    "new_count": 2,
     "recent_ids": [
-      "2612.27142",
-      "2612.26862",
-      "2609.18334",
-      "2612.24871",
-      "doi:10.1038/s41586-026-11395-6",
-      "doi:10.3847/2041-8213/aec5c3",
-      "doi:10.3847/2041-8213/aec91c"
+      "doi:10.1126/science.ads9600",
+      "doi:10.3847/1538-4357/aec689"
     ],
     "older_ids": [],
     "updated_ids": [],
