@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-18T06:31:44.567300+00:00",
+  "generated_at": "2026-12-19T06:09:23.835660+00:00",
   "ai_enabled": false,
   "sources": {
     "astro-ph.EP": {
-      "last_attempt": "2026-12-18T06:31:44.567300+00:00",
-      "last_success": "2026-12-18T06:31:44.567300+00:00",
+      "last_attempt": "2026-12-19T06:09:23.835660+00:00",
+      "last_success": "2026-12-19T06:09:23.835660+00:00",
       "status": "ok",
-      "fetched": 11
+      "fetched": 0
     },
     "physics.ao-ph": {
-      "last_attempt": "2026-12-18T06:31:44.567300+00:00",
-      "last_success": "2026-12-18T06:31:44.567300+00:00",
+      "last_attempt": "2026-12-19T06:09:23.835660+00:00",
+      "last_success": "2026-12-19T06:09:23.835660+00:00",
       "status": "ok",
-      "fetched": 4
+      "fetched": 0
     },
     "physics.geo-ph": {
-      "last_attempt": "2026-12-18T06:31:44.567300+00:00",
-      "last_success": "2026-12-18T06:31:44.567300+00:00",
+      "last_attempt": "2026-12-19T06:09:23.835660+00:00",
+      "last_success": "2026-12-19T06:09:23.835660+00:00",
       "status": "ok",
-      "fetched": 8
+      "fetched": 0
     },
     "physics.flu-dyn": {
-      "last_attempt": "2026-12-18T06:31:44.567300+00:00",
-      "last_success": "2026-12-18T06:31:44.567300+00:00",
+      "last_attempt": "2026-12-19T06:09:23.835660+00:00",
+      "last_success": "2026-12-19T06:09:23.835660+00:00",
       "status": "ok",
-      "fetched": 25
+      "fetched": 0
     }
   },
   "topics": [
@@ -840,7 +840,9 @@
       "first_seen": "2026-12-18T06:31:44.567300+00:00",
       "version_changed": false,
       "topics": [
-        "planetary"
+        "planetary",
+        "chemistry",
+        "detection"
       ],
       "matches": {
         "planetary": [
@@ -850,11 +852,11 @@
         ]
       },
       "status": "candidate",
-      "reason": "关联线索：hot jupiter、exoplanetary atmosphere、planetary climate",
+      "reason": "Full original abstract read. Both near-IR sodium doublets contribute on WASP-121 b and WASP-189 b; K2166 has incomplete wavelength coverage. No wind interpretation is established.",
       "tags": [
         "光谱与相曲线 · Spectra & phase curves"
       ],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 50,
       "fit_matches": [
         "行星气候与模式"
@@ -1636,8 +1638,8 @@
       "version_changed": false,
       "topics": [
         "planetary",
-        "models",
-        "climate"
+        "climate",
+        "models"
       ],
       "matches": {
         "planetary": [
@@ -1653,7 +1655,7 @@
         ]
       },
       "status": "candidate",
-      "reason": "关联线索：tidally locked、habitable zone、climate model、global climate model、climate dynamics",
+      "reason": "Full original abstract read. Matched stellar-spectrum Isca experiments; circulation weakens and nightside clouds build before runaway. Synchronous G-star control is artificial. Abstract and main text quote different threshold differences.",
       "tags": [
         "云与辐射 · Clouds & radiation",
         "环流与波动 · Circulation & waves",
@@ -1662,7 +1664,7 @@
         "海冰与表层 · Ice & surface",
         "反演与数值方法 · Inverse & numerical methods"
       ],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 59,
       "fit_matches": [
         "行星气候与模式"
@@ -1737,6 +1739,8 @@
       "first_seen": "2026-12-18T06:31:44.567300+00:00",
       "version_changed": false,
       "topics": [
+        "planetary",
+        "surface",
         "evolution"
       ],
       "matches": {
@@ -1745,12 +1749,12 @@
         ]
       },
       "status": "candidate",
-      "reason": "关联线索：planetesimal",
+      "reason": "Full original abstract read. Hayabusa2 samples and isotope constraints applied to models of Ryugu parent body thermal evolution and aqueous convection. ArXiv links the journal DOI; no independently confirmed journal date.",
       "tags": [
         "流体与不稳定性 · Fluid dynamics",
         "反演与数值方法 · Inverse & numerical methods"
       ],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 31,
       "fit_matches": [],
       "institutions": [],
@@ -4754,11 +4758,12 @@
       "version_changed": true,
       "topics": [
         "planetary",
+        "physics",
         "evolution"
       ],
       "matches": {},
       "status": "candidate",
-      "reason": "Full original abstract reviewed: energy and escape-rate limits for retention of primordial envelopes on super-Earths and mini-Neptunes.",
+      "reason": "Full v2 original abstract read. Includes energy and rate constraints in a time-dependent model. Existing work, first_seen unchanged.",
       "tags": [
         "反演与数值方法 · Inverse & numerical methods"
       ],
@@ -66869,6 +66874,8 @@
       "first_seen": "2026-12-18T06:31:44.567300+00:00",
       "version_changed": false,
       "topics": [
+        "planetary",
+        "surface",
         "evolution"
       ],
       "matches": {
@@ -66877,9 +66884,9 @@
         ]
       },
       "status": "candidate",
-      "reason": "关联线索：planet formation",
+      "reason": "Full original abstract read. Physical evolution of volatile composition of 3I/ATLAS with a model-based initial CO/CO2 constraint; age dominated by kinematic prior.",
       "tags": [],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 31,
       "fit_matches": [],
       "institutions": [
@@ -94013,15 +94020,19 @@
       "method": "keyword",
       "fit_score": 20,
       "fit_matches": [],
-      "institutions": [],
+      "institutions": [
+        "††affiliation: 1Universidad de Buenos Aires (UBA), Facultad de Ciencias Exactas y Naturales, Departamento de Física, Ciudad Universitaria, 1428 Buenos Aires, Argentina 2CONICET-UBA, Instituto de Física Interdisciplinaria y Aplicada (INFINA), Ciudad Universitaria, 1428 Buenos Aires, Argentina 3CNRS-CONICET-UBA, Institut Franco-Argentin de Dynamique des Fluides pour l’Environnement (IFADyFE), IRL2027, Ciudad Universitaria, 1428 Buenos Aires, Argentina 4Univ. Lille, CNRS, ONERA, Arts et Metiers Institute of Technology, Centrale Lille, UMR 9014-LMFL-Laboratoire de Mécanique des Fluides de Lille - Kampé de Fériet, F-59000 Lille, France 5Institute of Physics, University of Oldenburg, Küpkersweg 70, 26129 Oldenburg, Germany"
+      ],
       "author_affiliations": [],
-      "affiliation_status": "pending",
+      "affiliation_status": "verified",
       "intro_en": "We study the dynamics of inertial particles in turbulence using datasets obtained from both direct numerical simulations and laboratory experiments of turbulent swirling flows. By analyzing time series of particle velocity increments at different scales, we show that their evolution is consistent with a Markov process across the inertial range.",
       "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
       "intro_kind": "abstract_excerpt",
       "intro_basis": "英文摘要节选",
       "publication_date": "2025-12-06",
       "publication_date_source": "https://arxiv.org/abs/2512.05855v2",
+      "author_affiliation_status": "unavailable",
+      "affiliation_source": "https://arxiv.org/html/2512.05855v2",
       "version_date": "2026-12-17T14:00:34+00:00"
     },
     {
@@ -94233,15 +94244,35 @@
       "method": "keyword",
       "fit_score": 20,
       "fit_matches": [],
-      "institutions": [],
-      "author_affiliations": [],
-      "affiliation_status": "pending",
+      "institutions": [
+        "Department of Chemistry, The Pennsylvania State University, University Park, Pennsylvania, 16802, USA",
+        "Department of Chemical Engineering, The Pennsylvania State University, University Park, Pennsylvania, 16802, USA"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Parvin Bayati",
+          "institutions": [
+            "Department of Chemistry, The Pennsylvania State University, University Park, Pennsylvania, 16802, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Stewart A. Mallory",
+          "institutions": [
+            "Department of Chemistry, The Pennsylvania State University, University Park, Pennsylvania, 16802, USA",
+            "Department of Chemical Engineering, The Pennsylvania State University, University Park, Pennsylvania, 16802, USA"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
       "intro_en": "The directed motion of active colloids is governed by spatial variations in surface chemistry that generate effective interfacial flows, yet the resulting slip distributions remain extremely difficult to measure directly. We introduce a physics-informed neural network framework that infers the slip distribution driving propulsion from partial observations of the surrounding flow.",
       "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
       "intro_kind": "abstract_excerpt",
       "intro_basis": "英文摘要节选",
       "publication_date": "2025-11-28",
       "publication_date_source": "https://arxiv.org/abs/2511.22723v2",
+      "affiliation_source": "https://arxiv.org/html/2511.22723v2",
       "version_date": "2026-12-17T17:21:12+00:00"
     },
     {
@@ -102382,15 +102413,41 @@
       "method": "keyword",
       "fit_score": 0,
       "fit_matches": [],
-      "institutions": [],
-      "author_affiliations": [],
-      "affiliation_status": "pending",
+      "institutions": [
+        "Dipartimento di Matematica, Università di Pisa Largo Pontecorvo 5, 56127 Pisa, Italia",
+        "Scuola Normale Superiore, Classe di Scienze Piazza dei Cavalieri, 7, 56126 Pisa, Italia"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Francesco Grotto",
+          "institutions": [
+            "Dipartimento di Matematica, Università di Pisa Largo Pontecorvo 5, 56127 Pisa, Italia"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Marco Romito",
+          "institutions": [
+            "Dipartimento di Matematica, Università di Pisa Largo Pontecorvo 5, 56127 Pisa, Italia"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Milo Viviani",
+          "institutions": [
+            "Scuola Normale Superiore, Classe di Scienze Piazza dei Cavalieri, 7, 56126 Pisa, Italia"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
       "intro_en": "The continuation of point vortex dynamics after a vortex collapse is investigated by means of a regularization procedure consisting in introducing a small stochastic diffusive term, that corresponds to a vanishing viscosity. In contrast with deterministic regularization, in which a cutoff interaction selects in the limit a single trajectory of the system after collapse, the zero-noise method produces a probability distribution supported by trajectories satisfying relevant conservation laws of the point vortex system.",
       "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
       "intro_kind": "abstract_excerpt",
       "intro_basis": "英文摘要节选",
       "publication_date": "2023-07-11",
       "publication_date_source": "https://arxiv.org/abs/2307.05133v2",
+      "affiliation_source": "https://arxiv.org/html/2307.05133v2",
       "version_date": "2026-12-17T14:14:42+00:00"
     },
     {
