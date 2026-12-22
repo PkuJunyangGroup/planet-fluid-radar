@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-22T02:05:42.816666+00:00",
+  "generated_at": "2026-12-22T07:59:21.009232+00:00",
   "ai_enabled": false,
   "sources": {
     "astro-ph.EP": {
-      "last_attempt": "2026-12-21T07:13:27.667100+00:00",
-      "last_success": "2026-12-21T07:13:27.667100+00:00",
+      "last_attempt": "2026-12-22T07:30:13.614525+00:00",
+      "last_success": "2026-12-22T07:30:13.614525+00:00",
       "status": "ok",
-      "fetched": 0
+      "fetched": 1
     },
     "physics.ao-ph": {
-      "last_attempt": "2026-12-21T07:13:27.667100+00:00",
-      "last_success": "2026-12-21T07:13:27.667100+00:00",
+      "last_attempt": "2026-12-22T07:30:13.614525+00:00",
+      "last_success": "2026-12-22T07:30:13.614525+00:00",
       "status": "ok",
-      "fetched": 0
+      "fetched": 1
     },
     "physics.geo-ph": {
-      "last_attempt": "2026-12-21T07:13:27.667100+00:00",
-      "last_success": "2026-12-21T07:13:27.667100+00:00",
+      "last_attempt": "2026-12-22T07:30:13.614525+00:00",
+      "last_success": "2026-12-22T07:30:13.614525+00:00",
       "status": "ok",
-      "fetched": 0
+      "fetched": 1
     },
     "physics.flu-dyn": {
-      "last_attempt": "2026-12-21T07:13:27.667100+00:00",
-      "last_success": "2026-12-21T07:13:27.667100+00:00",
+      "last_attempt": "2026-12-22T07:30:13.614525+00:00",
+      "last_success": "2026-12-22T07:30:13.614525+00:00",
       "status": "ok",
-      "fetched": 0
+      "fetched": 5
     },
     "journal:1476-4687": {
       "name": "Nature",
       "status": "ok",
-      "last_attempt": "2026-12-21T07:14:13.644067+00:00",
-      "last_success": "2026-12-21T07:14:13.644067+00:00",
-      "fetched": 2,
-      "retained": 0,
+      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
+      "last_success": "2026-12-22T07:30:59.411080+00:00",
+      "fetched": 35,
+      "retained": 2,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
     },
     "journal:1095-9203": {
       "name": "Science",
       "status": "ok",
-      "last_attempt": "2026-12-21T07:14:13.644067+00:00",
-      "last_success": "2026-12-21T07:14:13.644067+00:00",
+      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
+      "last_success": "2026-12-22T07:30:59.411080+00:00",
       "fetched": 0,
       "retained": 0,
       "method": "Crossref publisher metadata",
@@ -48,20 +48,21 @@
     },
     "journal:1091-6490": {
       "name": "PNAS",
-      "status": "ok",
-      "last_attempt": "2026-12-21T07:14:13.644067+00:00",
+      "status": "error",
+      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
       "last_success": "2026-12-21T07:14:13.644067+00:00",
       "fetched": 0,
       "retained": 0,
       "method": "Crossref publisher metadata",
-      "coverage_since": "2026-08-01"
+      "coverage_since": "2026-08-01",
+      "error": "TimeoutError"
     },
     "journal:1752-0908": {
       "name": "Nature Geoscience",
       "status": "ok",
-      "last_attempt": "2026-12-21T07:14:13.644067+00:00",
-      "last_success": "2026-12-21T07:14:13.644067+00:00",
-      "fetched": 0,
+      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
+      "last_success": "2026-12-22T07:30:59.411080+00:00",
+      "fetched": 1,
       "retained": 0,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-07-26"
@@ -69,9 +70,9 @@
     "journal:2397-3366": {
       "name": "Nature Astronomy",
       "status": "ok",
-      "last_attempt": "2026-12-21T07:14:13.644067+00:00",
-      "last_success": "2026-12-21T07:14:13.644067+00:00",
-      "fetched": 0,
+      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
+      "last_success": "2026-12-22T07:30:59.411080+00:00",
+      "fetched": 1,
       "retained": 0,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-07-26"
@@ -79,9 +80,9 @@
     "journal:1758-6798": {
       "name": "Nature Climate Change",
       "status": "ok",
-      "last_attempt": "2026-12-21T07:14:13.644067+00:00",
-      "last_success": "2026-12-21T07:14:13.644067+00:00",
-      "fetched": 0,
+      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
+      "last_success": "2026-12-22T07:30:59.411080+00:00",
+      "fetched": 3,
       "retained": 0,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-07-26"
@@ -89,30 +90,30 @@
     "journal:1520-0469": {
       "name": "Journal of the Atmospheric Sciences",
       "status": "ok",
-      "last_attempt": "2026-12-21T07:14:13.644067+00:00",
-      "last_success": "2026-12-21T07:14:13.644067+00:00",
-      "fetched": 9,
-      "retained": 4,
+      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
+      "last_success": "2026-12-22T07:30:59.411080+00:00",
+      "fetched": 2,
+      "retained": 1,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
     },
     "journal:1680-7324": {
       "name": "Atmospheric Chemistry and Physics",
       "status": "ok",
-      "last_attempt": "2026-12-21T07:14:13.644067+00:00",
-      "last_success": "2026-12-21T07:14:13.644067+00:00",
-      "fetched": 38,
-      "retained": 8,
+      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
+      "last_success": "2026-12-22T07:30:59.411080+00:00",
+      "fetched": 29,
+      "retained": 9,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
     },
     "journal:2169-8996": {
       "name": "Journal of Geophysical Research: Atmospheres",
       "status": "ok",
-      "last_attempt": "2026-12-21T07:14:13.644067+00:00",
-      "last_success": "2026-12-21T07:14:13.644067+00:00",
-      "fetched": 52,
-      "retained": 22,
+      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
+      "last_success": "2026-12-22T07:30:59.411080+00:00",
+      "fetched": 3,
+      "retained": 2,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
     },
@@ -159,18 +160,18 @@
     "journal:1520-0442": {
       "name": "Journal of Climate",
       "status": "ok",
-      "last_attempt": "2026-12-21T07:14:13.644067+00:00",
-      "last_success": "2026-12-21T07:14:13.644067+00:00",
-      "fetched": 11,
-      "retained": 10,
+      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
+      "last_success": "2026-12-22T07:30:59.411080+00:00",
+      "fetched": 19,
+      "retained": 16,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
     },
     "journal:1432-0894": {
       "name": "Climate Dynamics",
       "status": "ok",
-      "last_attempt": "2026-12-21T07:14:13.644067+00:00",
-      "last_success": "2026-12-21T07:14:13.644067+00:00",
+      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
+      "last_success": "2026-12-22T07:30:59.411080+00:00",
       "fetched": 0,
       "retained": 0,
       "method": "Crossref publisher metadata",
@@ -179,28 +180,28 @@
     "journal:1814-9332": {
       "name": "Climate of the Past",
       "status": "ok",
-      "last_attempt": "2026-12-21T07:14:13.644067+00:00",
-      "last_success": "2026-12-21T07:14:13.644067+00:00",
-      "fetched": 4,
-      "retained": 3,
+      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
+      "last_success": "2026-12-22T07:30:59.411080+00:00",
+      "fetched": 10,
+      "retained": 8,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
     },
     "journal:1477-870X": {
       "name": "Quarterly Journal of the Royal Meteorological Society",
       "status": "ok",
-      "last_attempt": "2026-12-21T07:14:13.644067+00:00",
-      "last_success": "2026-12-21T07:14:13.644067+00:00",
-      "fetched": 38,
-      "retained": 19,
+      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
+      "last_success": "2026-12-22T07:30:59.411080+00:00",
+      "fetched": 3,
+      "retained": 1,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
     },
     "journal:1557-8070": {
       "name": "Astrobiology",
       "status": "ok",
-      "last_attempt": "2026-12-21T07:14:13.644067+00:00",
-      "last_success": "2026-12-21T07:14:13.644067+00:00",
+      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
+      "last_success": "2026-12-22T07:30:59.411080+00:00",
       "fetched": 0,
       "retained": 0,
       "method": "Crossref publisher metadata",
@@ -209,18 +210,18 @@
     "journal:1944-8007": {
       "name": "Geophysical Research Letters",
       "status": "ok",
-      "last_attempt": "2026-12-21T07:14:13.644067+00:00",
-      "last_success": "2026-12-21T07:14:13.644067+00:00",
-      "fetched": 5,
-      "retained": 2,
+      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
+      "last_success": "2026-12-22T07:30:59.411080+00:00",
+      "fetched": 285,
+      "retained": 111,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
     },
     "journal:2169-9100": {
       "name": "Journal of Geophysical Research: Planets",
       "status": "ok",
-      "last_attempt": "2026-12-21T07:14:13.644067+00:00",
-      "last_success": "2026-12-21T07:14:13.644067+00:00",
+      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
+      "last_success": "2026-12-22T07:30:59.411080+00:00",
       "fetched": 0,
       "retained": 0,
       "method": "Crossref publisher metadata",
@@ -229,30 +230,30 @@
     "journal:1538-4357": {
       "name": "The Astrophysical Journal",
       "status": "ok",
-      "last_attempt": "2026-12-21T07:14:13.644067+00:00",
-      "last_success": "2026-12-21T07:14:13.644067+00:00",
-      "fetched": 5,
-      "retained": 0,
+      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
+      "last_success": "2026-12-22T07:30:59.411080+00:00",
+      "fetched": 41,
+      "retained": 5,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
     },
     "journal:2041-8213": {
       "name": "The Astrophysical Journal Letters",
       "status": "ok",
-      "last_attempt": "2026-12-21T07:14:13.644067+00:00",
-      "last_success": "2026-12-21T07:14:13.644067+00:00",
-      "fetched": 0,
-      "retained": 0,
+      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
+      "last_success": "2026-12-22T07:30:59.411080+00:00",
+      "fetched": 10,
+      "retained": 4,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
     },
     "journal:0012-821X": {
       "name": "Earth and Planetary Science Letters",
       "status": "ok",
-      "last_attempt": "2026-12-21T07:14:13.644067+00:00",
-      "last_success": "2026-12-21T07:14:13.644067+00:00",
-      "fetched": 1,
-      "retained": 0,
+      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
+      "last_success": "2026-12-22T07:30:59.411080+00:00",
+      "fetched": 11,
+      "retained": 3,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
     },
@@ -260,12 +261,12 @@
       "name": "Exoplanet.eu bibliography",
       "url": "https://exoplanet.eu/bibliography/all/",
       "status": "ok",
-      "last_attempt": "2026-12-22T10:03:13.401448+08:00",
-      "last_success": "2026-12-22T10:03:13.401448+08:00",
+      "last_attempt": "2026-12-22T15:30:55.560505+08:00",
+      "last_success": "2026-12-22T15:30:55.560505+08:00",
       "coverage_since": "2026-09-25",
-      "pages_checked": 3,
-      "fetched": 31,
-      "retained": 4,
+      "pages_checked": 2,
+      "fetched": 4,
+      "retained": 0,
       "method": "daily incremental bibliography page scan; candidate-only"
     }
   },
@@ -55042,11 +55043,262 @@
       "intake_kind": "recent"
     },
     {
+      "id": "doi:10.3847/1538-4357/aec008",
+      "doi": "10.3847/1538-4357/aec008",
+      "version_id": "doi:10.3847/1538-4357/aec008",
+      "title": "Like Star, Like Planet: Investigating the Effects of [Fe/H] and Planet Properties on the Chemical Composition of Host Stars",
+      "abstract": "Abstract The chemical composition of a host star may be influenced by the presence of close-in planets. To investigate this planet–star connection, we homogeneously derived stellar parameters T eff , log g , [Fe/H] and abundances ( log ϵ ( X ) ) of nine refractory elements (Mg, Si, Ca, Sc, Ti, Cr, Mn, Fe, and Ni) using a spectral synthesis pipeline assuming 1D LTE atmospheric models. We applied this method to 139 stars from the HARPS and HARPS-N surveys, including confirmed planet hosts and stars without exoplanets. Our method was validated against Gaia-ESO benchmark stars, yielding precisions of T eff = 116 K, log g = 0.11 dex, [Fe/H] = 0.08. and log ϵ ( X ) = 0.12 dex. Through a chemical abundance doppelganger analysis, we find that planet hosts with −0.50 ≤ [Fe/H] ≤ −0.25 exhibit larger abundances (up to 0.25 dex) of α -elements (Mg, Si, Ti) compared to nonhosts; this difference diminishes with increasing [Fe/H]. For stars with [Fe/H] > 0, we observe a possible statistically significant anticorrelation ( p < 0.05) between the Ti abundance difference and m sin i [ M ⊕ ] from a bootstrap analysis. Conversely, stars with [Fe/H] > 0 show signs of a potential correlation between the iron-peak (Mn and Ni) abundance difference and planet orbital period, suggesting that stars with higher iron-peak compositions and [Fe/H] < 0 could host planets with longer orbital periods. Additionally, single-planet hosts show an α -element abundance difference up to 0.6 dex lower than stars hosting at least four planets. These findings indicate that exoplanet system diversity may be influenced by host star chemical composition, beyond just [Fe/H].",
+      "authors": [
+        "Francisco Mendez-Trujillo",
+        "Rana Ezzeddine",
+        "Jason Dittmann"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Francisco Mendez-Trujillo",
+          "institutions": [
+            "University of Florida"
+          ],
+          "orcid": "https://orcid.org/0000-0003-2926-9073"
+        },
+        {
+          "name": "Rana Ezzeddine",
+          "institutions": [
+            "University of Florida"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8504-8470"
+        },
+        {
+          "name": "Jason Dittmann",
+          "institutions": [
+            "University of Florida"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7730-2240"
+        }
+      ],
+      "institutions": [
+        "University of Florida"
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faec008",
+      "source": "journal",
+      "journal": "The Astrophysical Journal",
+      "journal_id": "1538-4357",
+      "source_group": "planet",
+      "categories": [],
+      "url": "https://doi.org/10.3847/1538-4357/aec008",
+      "published": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "publication_date_source": "Crossref publisher metadata",
+      "date_kind": "journal",
+      "first_seen": "2026-12-22T07:30:59.411080+00:00",
+      "updated": "2026-12-22T06:02:30Z",
+      "metadata_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faec008",
+      "relations": {
+        "has-part": [
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3847/1538-4357/aec008/data1",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3847/1538-4357/aec008/data2",
+            "asserted-by": "subject"
+          }
+        ]
+      },
+      "metadata_limited": false,
+      "publication_dates": {
+        "published-online": "2026-12-22",
+        "published-print": "2027-01-01"
+      },
+      "topics": [
+        "models"
+      ],
+      "matches": {
+        "models": [
+          "atmospheric model"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：atmospheric model",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 35,
+      "fit_matches": [],
+      "variants": [
+        {
+          "id": "doi:10.3847/1538-4357/aec008",
+          "source": "journal",
+          "journal": "The Astrophysical Journal",
+          "journal_id": "1538-4357",
+          "title": "Like Star, Like Planet: Investigating the Effects of [Fe/H] and Planet Properties on the Chemical Composition of Host Stars",
+          "url": "https://doi.org/10.3847/1538-4357/aec008",
+          "doi": "10.3847/1538-4357/aec008",
+          "version_id": "doi:10.3847/1538-4357/aec008",
+          "first_seen": "2026-12-22T07:30:59.411080+00:00",
+          "publication_date": "2026-12-22",
+          "version_date": null,
+          "metadata_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faec008",
+          "affiliation_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faec008"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "journal"
+      ],
+      "journals": [
+        "The Astrophysical Journal"
+      ],
+      "source_groups": [
+        "planet"
+      ],
+      "intake_kind": "recent"
+    },
+    {
+      "id": "doi:10.3847/2041-8213/aeace2",
+      "doi": "10.3847/2041-8213/aeace2",
+      "version_id": "doi:10.3847/2041-8213/aeace2",
+      "title": "The Dense, Rocky Core of Haumea Revealed by Satellite Dynamics",
+      "abstract": "Abstract The icy dwarf planets in the outer solar system are among the most enigmatic bodies known, showing activity ranging from atmospheric resurfacing to possible cryovolcanism. Yet the study of their interiors remains largely theoretical, with few empirical measurements to guide our understanding. The orbits of their moons offer a way to break this deadlock, providing a direct probe of dwarf planet interiors. Here, we present a detailed investigation of Haumea’s interior derived from the motion of its satellite system. Fitting a new dynamical model to two decades of precise Hubble Space Telescope (HST) astrometry, we simultaneously measure Haumea’s dynamical oblateness, J 2 , and the masses of its satellites. Our analysis of the J 2 measurement combined with occultation-derived shape models conclusively shows that Haumea has a dense rocky core overlaid with an ice-rich mantle. However, the current dataset is not constraining enough to fully determine the detailed internal structure (core/mantle density, two-layer versus three-layer, etc.). We do find a slight preference for models where Haumea retains a frozen-in fossil figure, but more data are needed to statistically confirm this. Future observations of the satellite system, as well as observations of stellar occultations, are needed to fully test this hypothesis and should substantially tighten constraints on Haumea’s interior. Taken together with other recent evidence for geophysical and geochemical evolution of dwarf planets, our work shows that dense rocky cores and subsurface oceans are likely to be ubiquitous among the trans-Neptunian dwarf planets.",
+      "authors": [
+        "Benjamin Proudfoot",
+        "Darin Ragozzine",
+        "Will Grundy",
+        "Flavia L. Rommel",
+        "Bryan J. Holler"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Benjamin Proudfoot",
+          "institutions": [
+            "University of Central Florida"
+          ],
+          "orcid": "https://orcid.org/0000-0002-1788-870X"
+        },
+        {
+          "name": "Darin Ragozzine",
+          "institutions": [
+            "Brigham Young University"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1080-9770"
+        },
+        {
+          "name": "Will Grundy",
+          "institutions": [
+            "Northern Arizona University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8296-6540"
+        },
+        {
+          "name": "Flavia L. Rommel",
+          "institutions": [
+            "University of Central Florida"
+          ],
+          "orcid": "https://orcid.org/0000-0002-6085-3182"
+        },
+        {
+          "name": "Bryan J. Holler",
+          "institutions": [
+            "Space Telescope Science Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0002-6117-0164"
+        }
+      ],
+      "institutions": [
+        "University of Central Florida",
+        "Brigham Young University",
+        "Northern Arizona University",
+        "Space Telescope Science Institute"
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://api.crossref.org/works/10.3847%2F2041-8213%2Faeace2",
+      "source": "journal",
+      "journal": "The Astrophysical Journal Letters",
+      "journal_id": "2041-8213",
+      "source_group": "planet",
+      "categories": [],
+      "url": "https://doi.org/10.3847/2041-8213/aeace2",
+      "published": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "publication_date_source": "Crossref publisher metadata",
+      "date_kind": "journal",
+      "first_seen": "2026-12-22T02:00:00+00:00",
+      "updated": "2026-12-21T08:58:42Z",
+      "metadata_source": "https://api.crossref.org/works/10.3847%2F2041-8213%2Faeace2",
+      "relations": {
+        "is-supplemented-by": [
+          {
+            "id-type": "doi",
+            "id": "10.17909/qwfv-qj17",
+            "asserted-by": "subject"
+          }
+        ],
+        "has-preprint": [
+          {
+            "id-type": "arxiv",
+            "id": "arXiv:2609.36037",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "metadata_limited": false,
+      "publication_dates": {
+        "published-online": "2026-12-21",
+        "published-print": "2027-01-01"
+      },
+      "topics": [
+        "planetary",
+        "evolution",
+        "orbital"
+      ],
+      "matches": {
+        "evolution": [
+          "mantle"
+        ]
+      },
+      "status": "candidate",
+      "reason": "Original publisher-deposited abstract read. HST satellite astrometry and occultation shape constrain Haumea’s differentiated interior; not a detection of an ocean.",
+      "tags": [],
+      "method": "manual",
+      "fit_score": 31,
+      "fit_matches": [],
+      "variants": [
+        {
+          "id": "doi:10.3847/2041-8213/aeace2",
+          "source": "journal",
+          "journal": "The Astrophysical Journal Letters",
+          "journal_id": "2041-8213",
+          "title": "The Dense, Rocky Core of Haumea Revealed by Satellite Dynamics",
+          "url": "https://doi.org/10.3847/2041-8213/aeace2",
+          "doi": "10.3847/2041-8213/aeace2",
+          "version_id": "doi:10.3847/2041-8213/aeace2",
+          "first_seen": "2026-12-22T02:00:00+00:00",
+          "publication_date": "2026-12-21",
+          "version_date": null,
+          "metadata_source": "https://api.crossref.org/works/10.3847%2F2041-8213%2Faeace2",
+          "affiliation_source": "https://api.crossref.org/works/10.3847%2F2041-8213%2Faeace2"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "journal"
+      ],
+      "journals": [
+        "The Astrophysical Journal Letters"
+      ],
+      "source_groups": [
+        "planet"
+      ],
+      "intake_kind": "recent"
+    },
+    {
       "id": "doi:10.3847/2041-8213/aecb71",
       "doi": "10.3847/2041-8213/aecb71",
       "version_id": "doi:10.3847/2041-8213/aecb71",
       "title": "Revisiting Sub-Neptune Population Synthesis: The Role of Core Luminosity in Boil-off, Photoevaporation, and the Radius Distribution",
-      "abstract": "The observed bimodal radius distribution of close-in small planets provides important constraints on their formation and evolution. Two atmospheric escape mechanisms, photoevaporation and core-powered mass loss, have been widely invoked to explain this distribution. In this work, we revisit the physical assumptions underlying these models and investigate the role of core luminosity in driving outflows and shaping the radius distribution. We develop a population-synthesis framework based on the SEAMIST evolution model, which self-consistently couples the two mass-loss mechanisms while accounting for envelope metallicity. We find that envelope metallicity strongly affects the resulting radius distribution, with 50–100× solar metallicity providing a good match to the observed population. Boil-off generally dominates atmospheric mass loss, while photoevaporation typically removes at most 3 wt% of the envelope mass. We find that core luminosity contributes only ∼10%–20% of the thermal energy available for envelope re-equilibration during boil-off, producing an absolute mass-loss enhancement of only ∼0.4 wt%. Its effect is larger during photoevaporation, where the longer mass-loss timescale allows core heating to accumulate. Nevertheless, core luminosity has little impact on the long-term planetary radius distribution. These results suggest that core-powered mass loss is better understood as a modification to atmospheric escape through its lower-boundary conditions rather than as a distinct mass-loss mechanism. In our best-fit model, the radiative atmosphere contributes a significant ∼20% of the total optical radius. Consequently, we highlight the need for improved radiative-atmosphere modeling in sub-Neptune evolution models to better understand the observed population distribution.",
+      "abstract": "Abstract The observed bimodal radius distribution of close-in small planets provides important constraints on their formation and evolution. Two atmospheric escape mechanisms, photoevaporation and core-powered mass loss, have been widely invoked to explain this distribution. In this work, we revisit the physical assumptions underlying these models and investigate the role of core luminosity in driving outflows and shaping the radius distribution. We develop a population-synthesis framework based on the SEAMIST evolution model, which self-consistently couples the two mass-loss mechanisms while accounting for envelope metallicity. We find that envelope metallicity strongly affects the resulting radius distribution, with 50–100× solar metallicity providing a good match to the observed population. Boil-off generally dominates atmospheric mass loss, while photoevaporation typically removes at most 3 wt% of the envelope mass. We find that core luminosity contributes only ∼10%–20% of the thermal energy available for envelope re-equilibration during boil-off, producing an absolute mass-loss enhancement of only ∼0.4 wt%. Its effect is larger during photoevaporation, where the longer mass-loss timescale allows core heating to accumulate. Nevertheless, core luminosity has little impact on the long-term planetary radius distribution. These results suggest that core-powered mass loss is better understood as a modification to atmospheric escape through its lower-boundary conditions rather than as a distinct mass-loss mechanism. In our best-fit model, the radiative atmosphere contributes a significant ∼20% of the total optical radius. Consequently, we highlight the need for improved radiative-atmosphere modeling in sub-Neptune evolution models to better understand the observed population distribution.",
       "authors": [
         "Yao Tang",
         "Jonathan J. Fortney",
@@ -55057,42 +55309,34 @@
         {
           "name": "Yao Tang",
           "institutions": [
-            "University of California, Santa Cruz"
+            "University of California"
           ],
-          "orcid": "https://orcid.org/0000-0003-3980-7808",
-          "affiliation_source": "https://arxiv.org/pdf/2610.37789v1#page=1",
-          "affiliation_checked_at": "2026-12-22"
+          "orcid": "https://orcid.org/0000-0003-3980-7808"
         },
         {
           "name": "Jonathan J. Fortney",
           "institutions": [
-            "University of California, Santa Cruz"
+            "University of California"
           ],
-          "orcid": "https://orcid.org/0000-0002-9843-4354",
-          "affiliation_source": "https://arxiv.org/pdf/2610.37789v1#page=1",
-          "affiliation_checked_at": "2026-12-22"
+          "orcid": "https://orcid.org/0000-0002-9843-4354"
         },
         {
           "name": "Natalie Batalha",
           "institutions": [
-            "University of California, Santa Cruz"
+            "University of California"
           ],
-          "orcid": "https://orcid.org/0000-0002-7030-9519",
-          "affiliation_source": "https://arxiv.org/pdf/2610.37789v1#page=1",
-          "affiliation_checked_at": "2026-12-22"
+          "orcid": "https://orcid.org/0000-0002-7030-9519"
         },
         {
           "name": "Ruth Murray-Clay",
           "institutions": [
-            "University of California, Santa Cruz"
+            "University of California"
           ],
-          "orcid": "https://orcid.org/0000-0001-5061-0462",
-          "affiliation_source": "https://arxiv.org/pdf/2610.37789v1#page=1",
-          "affiliation_checked_at": "2026-12-22"
+          "orcid": "https://orcid.org/0000-0001-5061-0462"
         }
       ],
       "institutions": [
-        "University of California, Santa Cruz"
+        "University of California"
       ],
       "affiliation_status": "verified",
       "affiliation_source": "https://api.crossref.org/works/10.3847%2F2041-8213%2Faecb71",
@@ -55104,7 +55348,7 @@
       "url": "https://doi.org/10.3847/2041-8213/aecb71",
       "published": "2026-12-21",
       "publication_date": "2026-12-21",
-      "publication_date_source": "https://doi.org/10.3847/2041-8213/aecb71",
+      "publication_date_source": "Crossref publisher metadata",
       "date_kind": "journal",
       "first_seen": "2026-12-22T02:00:00+00:00",
       "updated": "2026-12-21T10:59:48Z",
@@ -55123,8 +55367,6 @@
         "published-online": "2026-12-21",
         "published-print": "2027-01-01"
       },
-      "abstract_source": "https://doi.org/10.3847/2041-8213/aecb71",
-      "abstract_source_type": "publisher",
       "topics": [
         "planetary",
         "evolution",
@@ -55179,7 +55421,7 @@
       "doi": "10.3847/2041-8213/aeca46",
       "version_id": "doi:10.3847/2041-8213/aeca46",
       "title": "The Search for the Planet Predicted by a Velocity Kink in the HD 97048 Protoplanetary Disk",
-      "abstract": "Localized kinks in protoplanetary disk gas kinematics offer a promising indirect route to discovering newborn planets, yet independent confirmation of these candidates remains elusive. We present the latest targeted direct-imaging test of the kink-planet paradigm using JWST/NIRCam observations of HD 97048, a benchmark system wherein a 2–3 M Jup planet has been predicted at a projected separation of 0.″45. We perform coronagraphic imaging with the F200W and F444W filters using angular differential imaging (ADI) and reference star differential imaging (RDI). The F200W ADI results reveal a 5.3 σ companion candidate offset by 34° in position angle from the predicted planet location, with a clump at the same position in the F200W RDI data, but no corresponding detection in F444W with either method. The F200W flux of 4.5 × 10 −4 Jy indicates a planet mass of 9.2 M Jup for a 1 Myr planet under AMES-Cond evolutionary models and assuming no local disk extinction. The F444W upper limit is compatible with this photometric interpretation. Residual ADI systematics and structured scattered light from the disk prevent us from confirming the planetary nature of this source. At the outer edge of the scattered-light disk, our F200W data reach a detection limit of 1.7 × 10 −6 Jy, corresponding to 0.4 M Jup under the same evolutionary model assumptions. The RDI analysis further resolves the disk rings in total intensity and reveals azimuth-dependent brightness asymmetries that may trace shadows or intrinsic nonaxisymmetric structure.",
+      "abstract": "Abstract Localized kinks in protoplanetary disk gas kinematics offer a promising indirect route to discovering newborn planets, yet independent confirmation of these candidates remains elusive. We present the latest targeted direct-imaging test of the kink-planet paradigm using JWST/NIRCam observations of HD 97048, a benchmark system wherein a 2–3 M Jup planet has been predicted at a projected separation of 0 . ″ 45 . We perform coronagraphic imaging with the F200W and F444W filters using angular differential imaging (ADI) and reference star differential imaging (RDI). The F200W ADI results reveal a 5.3 σ companion candidate offset by 34 ∘ in position angle from the predicted planet location, with a clump at the same position in the F200W RDI data, but no corresponding detection in F444W with either method. The F200W flux of 4.5 × 10 −4 Jy indicates a planet mass of 9.2 M Jup for a 1 Myr planet under AMES-Cond evolutionary models and assuming no local disk extinction. The F444W upper limit is compatible with this photometric interpretation. Residual ADI systematics and structured scattered light from the disk prevent us from confirming the planetary nature of this source. At the outer edge of the scattered-light disk, our F200W data reach a detection limit of 1.7 × 10 −6 Jy, corresponding to 0.4 M Jup under the same evolutionary model assumptions. The RDI analysis further resolves the disk rings in total intensity and reveals azimuth-dependent brightness asymmetries that may trace shadows or intrinsic nonaxisymmetric structure.",
       "authors": [
         "Camryn Mullin",
         "Ruobing Dong",
@@ -55302,7 +55544,7 @@
       "url": "https://doi.org/10.3847/2041-8213/aeca46",
       "published": "2026-12-21",
       "publication_date": "2026-12-21",
-      "publication_date_source": "https://doi.org/10.3847/2041-8213/aeca46",
+      "publication_date_source": "Crossref publisher metadata",
       "date_kind": "journal",
       "first_seen": "2026-12-22T02:00:00+00:00",
       "updated": "2026-12-21T11:05:18Z",
@@ -55340,8 +55582,6 @@
         "published-online": "2026-12-21",
         "published-print": "2027-01-01"
       },
-      "abstract_source": "https://doi.org/10.3847/2041-8213/aeca46",
-      "abstract_source_type": "publisher",
       "topics": [
         "planetary",
         "detection",
@@ -55375,145 +55615,6 @@
           "version_date": null,
           "metadata_source": "https://api.crossref.org/works/10.3847%2F2041-8213%2Faeca46",
           "affiliation_source": "https://api.crossref.org/works/10.3847%2F2041-8213%2Faeca46"
-        }
-      ],
-      "match_basis": [],
-      "source_types": [
-        "journal"
-      ],
-      "journals": [
-        "The Astrophysical Journal Letters"
-      ],
-      "source_groups": [
-        "planet"
-      ],
-      "intake_kind": "recent"
-    },
-    {
-      "id": "doi:10.3847/2041-8213/aeace2",
-      "doi": "10.3847/2041-8213/aeace2",
-      "version_id": "doi:10.3847/2041-8213/aeace2",
-      "title": "The Dense, Rocky Core of Haumea Revealed by Satellite Dynamics",
-      "abstract": "The icy dwarf planets in the outer solar system are among the most enigmatic bodies known, showing activity ranging from atmospheric resurfacing to possible cryovolcanism. Yet the study of their interiors remains largely theoretical, with few empirical measurements to guide our understanding. The orbits of their moons offer a way to break this deadlock, providing a direct probe of dwarf planet interiors. Here, we present a detailed investigation of Haumea’s interior derived from the motion of its satellite system. Fitting a new dynamical model to two decades of precise Hubble Space Telescope (HST) astrometry, we simultaneously measure Haumea’s dynamical oblateness, J₂ , and the masses of its satellites. Our analysis of the J₂ measurement combined with occultation-derived shape models conclusively shows that Haumea has a dense rocky core overlaid with an ice-rich mantle. However, the current dataset is not constraining enough to fully determine the detailed internal structure (core/mantle density, two-layer versus three-layer, etc.). We do find a slight preference for models where Haumea retains a frozen-in fossil figure, but more data are needed to statistically confirm this. Future observations of the satellite system, as well as observations of stellar occultations, are needed to fully test this hypothesis and should substantially tighten constraints on Haumea’s interior. Taken together with other recent evidence for geophysical and geochemical evolution of dwarf planets, our work shows that dense rocky cores and subsurface oceans are likely to be ubiquitous among the trans-Neptunian dwarf planets.",
-      "authors": [
-        "Benjamin Proudfoot",
-        "Darin Ragozzine",
-        "Will Grundy",
-        "Flavia L. Rommel",
-        "Bryan J. Holler"
-      ],
-      "author_affiliations": [
-        {
-          "name": "Benjamin Proudfoot",
-          "institutions": [
-            "University of Central Florida"
-          ],
-          "orcid": "https://orcid.org/0000-0002-1788-870X"
-        },
-        {
-          "name": "Darin Ragozzine",
-          "institutions": [
-            "Brigham Young University"
-          ],
-          "orcid": "https://orcid.org/0000-0003-1080-9770"
-        },
-        {
-          "name": "Will Grundy",
-          "institutions": [
-            "Northern Arizona University"
-          ],
-          "orcid": "https://orcid.org/0000-0002-8296-6540"
-        },
-        {
-          "name": "Flavia L. Rommel",
-          "institutions": [
-            "University of Central Florida"
-          ],
-          "orcid": "https://orcid.org/0000-0002-6085-3182"
-        },
-        {
-          "name": "Bryan J. Holler",
-          "institutions": [
-            "Space Telescope Science Institute"
-          ],
-          "orcid": "https://orcid.org/0000-0002-6117-0164"
-        }
-      ],
-      "institutions": [
-        "University of Central Florida",
-        "Brigham Young University",
-        "Northern Arizona University",
-        "Space Telescope Science Institute"
-      ],
-      "affiliation_status": "verified",
-      "affiliation_source": "https://api.crossref.org/works/10.3847%2F2041-8213%2Faeace2",
-      "source": "journal",
-      "journal": "The Astrophysical Journal Letters",
-      "journal_id": "2041-8213",
-      "source_group": "planet",
-      "categories": [],
-      "url": "https://doi.org/10.3847/2041-8213/aeace2",
-      "published": "2026-12-21",
-      "publication_date": "2026-12-21",
-      "publication_date_source": "https://doi.org/10.3847/2041-8213/aeace2",
-      "date_kind": "journal",
-      "first_seen": "2026-12-22T02:00:00+00:00",
-      "updated": "2026-12-21T08:58:42Z",
-      "metadata_source": "https://api.crossref.org/works/10.3847%2F2041-8213%2Faeace2",
-      "relations": {
-        "is-supplemented-by": [
-          {
-            "id-type": "doi",
-            "id": "10.17909/qwfv-qj17",
-            "asserted-by": "subject"
-          }
-        ],
-        "has-preprint": [
-          {
-            "id-type": "arxiv",
-            "id": "arXiv:2609.36037",
-            "asserted-by": "object"
-          }
-        ]
-      },
-      "metadata_limited": false,
-      "publication_dates": {
-        "published-online": "2026-12-21",
-        "published-print": "2027-01-01"
-      },
-      "abstract_source": "https://doi.org/10.3847/2041-8213/aeace2",
-      "abstract_source_type": "publisher",
-      "topics": [
-        "planetary",
-        "evolution",
-        "orbital"
-      ],
-      "matches": {
-        "evolution": [
-          "mantle"
-        ]
-      },
-      "status": "candidate",
-      "reason": "Original publisher-deposited abstract read. HST satellite astrometry and occultation shape constrain Haumea’s differentiated interior; not a detection of an ocean.",
-      "tags": [],
-      "method": "manual",
-      "fit_score": 31,
-      "fit_matches": [],
-      "variants": [
-        {
-          "id": "doi:10.3847/2041-8213/aeace2",
-          "source": "journal",
-          "journal": "The Astrophysical Journal Letters",
-          "journal_id": "2041-8213",
-          "title": "The Dense, Rocky Core of Haumea Revealed by Satellite Dynamics",
-          "url": "https://doi.org/10.3847/2041-8213/aeace2",
-          "doi": "10.3847/2041-8213/aeace2",
-          "version_id": "doi:10.3847/2041-8213/aeace2",
-          "first_seen": "2026-12-22T02:00:00+00:00",
-          "publication_date": "2026-12-21",
-          "version_date": null,
-          "metadata_source": "https://api.crossref.org/works/10.3847%2F2041-8213%2Faeace2",
-          "affiliation_source": "https://api.crossref.org/works/10.3847%2F2041-8213%2Faeace2"
         }
       ],
       "match_basis": [],
@@ -56323,6 +56424,7 @@
       "doi:10.3847/1538-4357/aebbb7",
       "doi:10.3847/1538-4357/aebe31",
       "doi:10.3847/1538-4357/aebf75",
+      "doi:10.3847/1538-4357/aec008",
       "doi:10.3847/1538-4357/aec24b",
       "doi:10.3847/1538-4357/aec25d",
       "doi:10.3847/1538-4357/aec25e",
@@ -56640,7 +56742,8 @@
       "doi:10.3847/2041-8213/aec5ef": "recent",
       "doi:10.3847/2041-8213/aeace2": "recent",
       "doi:10.3847/2041-8213/aecb71": "recent",
-      "doi:10.3847/2041-8213/aeca46": "recent"
+      "doi:10.3847/2041-8213/aeca46": "recent",
+      "doi:10.3847/1538-4357/aec008": "recent"
     },
     "policy": {
       "recent_days": 2,
@@ -56651,9 +56754,7 @@
     "last_run": "2026-12-22",
     "mode": "recent",
     "selected": [
-      "doi:10.3847/2041-8213/aeace2",
-      "doi:10.3847/2041-8213/aeca46",
-      "doi:10.3847/2041-8213/aecb71"
+      "doi:10.3847/1538-4357/aec008"
     ],
     "search_errors": []
   },
@@ -56917,16 +57018,16 @@
       "2026-11": {
         "count": 410,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1476-4687/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
-        "count": 297,
+        "count": 312,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
-        "through": "2026-12-21",
-        "source_url": "https://api.crossref.org/journals/1476-4687/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-21%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
+        "through": "2026-12-22",
+        "source_url": "https://api.crossref.org/journals/1476-4687/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "1095-9203": {
@@ -56982,16 +57083,16 @@
       "2026-11": {
         "count": 171,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1095-9203/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
         "count": 134,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
-        "through": "2026-12-21",
-        "source_url": "https://api.crossref.org/journals/1095-9203/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-21%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
+        "through": "2026-12-22",
+        "source_url": "https://api.crossref.org/journals/1095-9203/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "1091-6490": {
@@ -57047,16 +57148,16 @@
       "2026-11": {
         "count": 394,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1091-6490/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
-        "count": 238,
+        "count": 265,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
-        "through": "2026-12-21",
-        "source_url": "https://api.crossref.org/journals/1091-6490/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-21%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
+        "through": "2026-12-22",
+        "source_url": "https://api.crossref.org/journals/1091-6490/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "1752-0908": {
@@ -57112,16 +57213,16 @@
       "2026-11": {
         "count": 17,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1752-0908/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
-        "count": 9,
+        "count": 10,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
-        "through": "2026-12-21",
-        "source_url": "https://api.crossref.org/journals/1752-0908/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-21%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
+        "through": "2026-12-22",
+        "source_url": "https://api.crossref.org/journals/1752-0908/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "2397-3366": {
@@ -57177,16 +57278,16 @@
       "2026-11": {
         "count": 19,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/2397-3366/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
         "count": 15,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
-        "through": "2026-12-21",
-        "source_url": "https://api.crossref.org/journals/2397-3366/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-21%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
+        "through": "2026-12-22",
+        "source_url": "https://api.crossref.org/journals/2397-3366/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "1758-6798": {
@@ -57242,16 +57343,16 @@
       "2026-11": {
         "count": 25,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1758-6798/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
-        "count": 21,
+        "count": 22,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
-        "through": "2026-12-21",
-        "source_url": "https://api.crossref.org/journals/1758-6798/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-21%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
+        "through": "2026-12-22",
+        "source_url": "https://api.crossref.org/journals/1758-6798/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "1520-0469": {
@@ -57307,16 +57408,16 @@
       "2026-11": {
         "count": 12,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1520-0469/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
-        "count": 15,
+        "count": 17,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
-        "through": "2026-12-21",
-        "source_url": "https://api.crossref.org/journals/1520-0469/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-21%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
+        "through": "2026-12-22",
+        "source_url": "https://api.crossref.org/journals/1520-0469/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "1680-7324": {
@@ -57372,16 +57473,16 @@
       "2026-11": {
         "count": 82,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1680-7324/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
-        "count": 53,
+        "count": 54,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
-        "through": "2026-12-21",
-        "source_url": "https://api.crossref.org/journals/1680-7324/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-21%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
+        "through": "2026-12-22",
+        "source_url": "https://api.crossref.org/journals/1680-7324/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "2169-8996": {
@@ -57437,16 +57538,16 @@
       "2026-11": {
         "count": 100,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/2169-8996/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
-        "count": 76,
+        "count": 79,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
-        "through": "2026-12-21",
-        "source_url": "https://api.crossref.org/journals/2169-8996/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-21%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
+        "through": "2026-12-22",
+        "source_url": "https://api.crossref.org/journals/2169-8996/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "1520-0485": {
@@ -57676,18 +57777,18 @@
         "source_url": "https://api.crossref.org/journals/1520-0442/works?filter=from-pub-date%3A2026-10-01%2Cuntil-pub-date%3A2026-10-31%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-11": {
-        "count": 66,
+        "count": 63,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1520-0442/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
-        "count": 64,
+        "count": 66,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
-        "through": "2026-12-21",
-        "source_url": "https://api.crossref.org/journals/1520-0442/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-21%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
+        "through": "2026-12-22",
+        "source_url": "https://api.crossref.org/journals/1520-0442/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "1432-0894": {
@@ -57743,16 +57844,16 @@
       "2026-11": {
         "count": 35,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1432-0894/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
         "count": 28,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
-        "through": "2026-12-21",
-        "source_url": "https://api.crossref.org/journals/1432-0894/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-21%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
+        "through": "2026-12-22",
+        "source_url": "https://api.crossref.org/journals/1432-0894/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "1814-9332": {
@@ -57808,16 +57909,16 @@
       "2026-11": {
         "count": 12,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1814-9332/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
         "count": 3,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
-        "through": "2026-12-21",
-        "source_url": "https://api.crossref.org/journals/1814-9332/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-21%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
+        "through": "2026-12-22",
+        "source_url": "https://api.crossref.org/journals/1814-9332/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "1477-870X": {
@@ -57873,16 +57974,16 @@
       "2026-11": {
         "count": 22,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1477-870X/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
         "count": 13,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
-        "through": "2026-12-21",
-        "source_url": "https://api.crossref.org/journals/1477-870X/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-21%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
+        "through": "2026-12-22",
+        "source_url": "https://api.crossref.org/journals/1477-870X/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "1557-8070": {
@@ -57938,16 +58039,16 @@
       "2026-11": {
         "count": 6,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1557-8070/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
         "count": 1,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
-        "through": "2026-12-21",
-        "source_url": "https://api.crossref.org/journals/1557-8070/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-21%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
+        "through": "2026-12-22",
+        "source_url": "https://api.crossref.org/journals/1557-8070/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "1944-8007": {
@@ -58003,16 +58104,16 @@
       "2026-11": {
         "count": 196,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1944-8007/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
-        "count": 83,
+        "count": 86,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
-        "through": "2026-12-21",
-        "source_url": "https://api.crossref.org/journals/1944-8007/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-21%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
+        "through": "2026-12-22",
+        "source_url": "https://api.crossref.org/journals/1944-8007/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "2169-9100": {
@@ -58068,16 +58169,16 @@
       "2026-11": {
         "count": 37,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/2169-9100/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
         "count": 26,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
-        "through": "2026-12-21",
-        "source_url": "https://api.crossref.org/journals/2169-9100/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-21%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
+        "through": "2026-12-22",
+        "source_url": "https://api.crossref.org/journals/2169-9100/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "1538-4357": {
@@ -58133,16 +58234,16 @@
       "2026-11": {
         "count": 397,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1538-4357/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
-        "count": 254,
+        "count": 289,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
-        "through": "2026-12-21",
-        "source_url": "https://api.crossref.org/journals/1538-4357/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-21%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
+        "through": "2026-12-22",
+        "source_url": "https://api.crossref.org/journals/1538-4357/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "2041-8213": {
@@ -58198,16 +58299,16 @@
       "2026-11": {
         "count": 73,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/2041-8213/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
-        "count": 56,
+        "count": 65,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
-        "through": "2026-12-21",
-        "source_url": "https://api.crossref.org/journals/2041-8213/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-21%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
+        "through": "2026-12-22",
+        "source_url": "https://api.crossref.org/journals/2041-8213/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "0012-821X": {
@@ -58263,33 +58364,39 @@
       "2026-11": {
         "count": 27,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/0012-821X/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
         "count": 92,
         "status": "ok",
-        "checked_at": "2026-12-21T07:18:16.410686+00:00",
-        "through": "2026-12-21",
-        "source_url": "https://api.crossref.org/journals/0012-821X/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-21%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-22T07:41:48.370108+00:00",
+        "through": "2026-12-22",
+        "source_url": "https://api.crossref.org/journals/0012-821X/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-22%2Ctype%3Ajournal-article&rows=0"
       }
     }
   },
-  "record_count": 4388,
+  "record_count": 4489,
   "merged_count": 51,
   "daily_brief": {
     "date": "2026-12-22",
-    "built_at": "2026-12-22T02:05:42.816917+00:00",
+    "built_at": "2026-12-22T07:59:21.009420+00:00",
     "review_basis": "Automated rule screening; reading review is recorded separately.",
-    "new_count": 3,
+    "new_count": 4,
     "recent_ids": [
+      "doi:10.3847/1538-4357/aec008",
+      "doi:10.3847/2041-8213/aeace2",
       "doi:10.3847/2041-8213/aecb71",
-      "doi:10.3847/2041-8213/aeca46",
-      "doi:10.3847/2041-8213/aeace2"
+      "doi:10.3847/2041-8213/aeca46"
     ],
     "older_ids": [],
     "updated_ids": [],
-    "source_issues": []
+    "source_issues": [
+      {
+        "name": "journal:1091-6490",
+        "status": "error"
+      }
+    ]
   }
 }

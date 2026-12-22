@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-21T07:13:27.667100+00:00",
+  "generated_at": "2026-12-22T07:30:13.614525+00:00",
   "ai_enabled": false,
   "sources": {
     "astro-ph.EP": {
-      "last_attempt": "2026-12-21T07:13:27.667100+00:00",
-      "last_success": "2026-12-21T07:13:27.667100+00:00",
+      "last_attempt": "2026-12-22T07:30:13.614525+00:00",
+      "last_success": "2026-12-22T07:30:13.614525+00:00",
       "status": "ok",
-      "fetched": 0
+      "fetched": 1
     },
     "physics.ao-ph": {
-      "last_attempt": "2026-12-21T07:13:27.667100+00:00",
-      "last_success": "2026-12-21T07:13:27.667100+00:00",
+      "last_attempt": "2026-12-22T07:30:13.614525+00:00",
+      "last_success": "2026-12-22T07:30:13.614525+00:00",
       "status": "ok",
-      "fetched": 0
+      "fetched": 1
     },
     "physics.geo-ph": {
-      "last_attempt": "2026-12-21T07:13:27.667100+00:00",
-      "last_success": "2026-12-21T07:13:27.667100+00:00",
+      "last_attempt": "2026-12-22T07:30:13.614525+00:00",
+      "last_success": "2026-12-22T07:30:13.614525+00:00",
       "status": "ok",
-      "fetched": 0
+      "fetched": 1
     },
     "physics.flu-dyn": {
-      "last_attempt": "2026-12-21T07:13:27.667100+00:00",
-      "last_success": "2026-12-21T07:13:27.667100+00:00",
+      "last_attempt": "2026-12-22T07:30:13.614525+00:00",
+      "last_success": "2026-12-22T07:30:13.614525+00:00",
       "status": "ok",
-      "fetched": 0
+      "fetched": 5
     }
   },
   "topics": [
@@ -813,6 +813,264 @@
   ],
   "repository": "https://github.com/PkuJunyangGroup/planet-fluid-radar",
   "papers": [
+    {
+      "id": "2612.34522",
+      "version_id": "2612.34522v1",
+      "title": "Rheological Equivalence of Extensional and Arbitrary Flows",
+      "abstract": "Measuring the rheological response of complex fluids to extensional or shear-free flow is in general less straightforward than measuring rheological response to other flows like shear. Recently, a rheological equivalence was discovered between stress response to steady simple shear and planar extensional flow, which allows for prediction of the response to the latter from the response to the former, but under unclear constitutive conditions. Here we establish these conditions and generalize these results to show equivalence results between shear-free flow and near-arbitrary flows, along with the existence of a stronger equivalence in the case of steady planar flows.",
+      "published": "2026-12-21T11:02:41Z",
+      "updated": "2026-12-21T11:02:41Z",
+      "authors": [
+        "Jason Palin",
+        "Charley Schaefer"
+      ],
+      "doi": "",
+      "categories": [
+        "cond-mat.soft",
+        "math-ph",
+        "physics.flu-dyn"
+      ],
+      "url": "https://arxiv.org/abs/2612.34522",
+      "pdf": "https://arxiv.org/pdf/2612.34522v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-22T07:30:13.614525+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "author_affiliation_status": "unavailable",
+      "institutions": [
+        "1 School of Physics and Astronomy, University of Leeds, UK, 2 Astbury Centre for Structural Molecular Biology, University of Leeds, UK ∗\\ast ncsb0936@leeds.ac.uk; ‡{\\ddagger} c.schaefer@leeds.ac.uk"
+      ],
+      "author_affiliations": [],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.34522v1",
+      "intro_en": "Measuring the rheological response of complex fluids to extensional or shear-free flow is in general less straightforward than measuring rheological response to other flows like shear. Recently, a rheological equivalence was discovered between stress response to steady simple shear and planar extensional flow, which allows for prediction of the response to the latter from the response to the former, but under unclear constitutive conditions.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-21",
+      "publication_date_source": "https://arxiv.org/abs/2612.34522v1",
+      "version_date": "2026-12-21T11:02:41+00:00"
+    },
+    {
+      "id": "2612.34432",
+      "version_id": "2612.34432v1",
+      "title": "Speed caps and damping against stop-and-go waves on a ring road: a min-plus algebra approach",
+      "abstract": "Speed regulation, by variable speed limits or by the cruise control of equipped vehicles, is a main tool proposed to damp stop-and-go waves. We study it in cumulative-flow models of a ring road. Starting from the kinematic-wave model (KW), we introduce a damped model (DKW), a cruise-control model (CC) and their combination (DCC). CC caps every car at the asymptotic mean speed of the uncontrolled traffic. Writing the four models as one monotone recursion, we derive their limit flows in closed form with min-plus algebra and nonexpansive maps. The speed cap keeps the limit flow of KW and shortens the period of its asymptotic regime, while damping costs an explicit amount of flow. Simulations show that the cap alone cannot equalise the density, that damping equalises it at a flow cost, and that the combination equalises fastest. Calibrated on the Arizona ring experiments, KW reproduces the mean flow and the level of the oscillations. Damping is rejected, and the growth of the waves is out of reach of all models. An interactive simulator of the four models is available at https://nadir-farhi.github.io/HighwayEnv-Ring-Cruise-Control/macroscopic.html.",
+      "published": "2026-12-21T09:59:32Z",
+      "updated": "2026-12-21T09:59:32Z",
+      "authors": [
+        "Nadir Farhi"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.flu-dyn",
+        "math.OC"
+      ],
+      "url": "https://arxiv.org/abs/2612.34432",
+      "pdf": "https://arxiv.org/pdf/2612.34432v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-22T07:30:13.614525+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "Cosys-Grettia, Univ Gustave Eiffel, F-77454 Marne-la-Vallée, France"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Nadir Farhi",
+          "institutions": [
+            "Cosys-Grettia, Univ Gustave Eiffel, F-77454 Marne-la-Vallée, France"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.34432v1",
+      "intro_en": "Speed regulation, by variable speed limits or by the cruise control of equipped vehicles, is a main tool proposed to damp stop-and-go waves. We study it in cumulative-flow models of a ring road.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-21",
+      "publication_date_source": "https://arxiv.org/abs/2612.34432v1",
+      "version_date": "2026-12-21T09:59:32+00:00"
+    },
+    {
+      "id": "2612.34406",
+      "version_id": "2612.34406v1",
+      "title": "DCSCI: A LiDAR-derived index of canopy structural complexity based on spherical directional representation",
+      "abstract": "Canopy structural complexity (CSC) describes 3D foliage and branch arrangement and influences forest biodiversity, habitat, and productivity. Existing LiDAR indices may underrepresent directionality and be sensitive to scale, orientation, plot boundaries, and terrain. We propose the Directional Canopy Structural Complexity Index (DCSCI), which characterizes canopy structure from angular distributions in a spherical-coordinate framework. Projected onto a unit sphere, canopy points are analyzed using effective-sector volume normalization, spherical kernel density estimation, and relative entropy against a domain-specific uniform reference to quantify directional evenness. Boundary-aware, terrain-adaptive domains accommodate different plot geometries and sloping terrain without height normalization. We evaluated DCSCI using 1,037 field LiDAR plots from 10 sites spanning temperate, subtropical, and tropical forests in China and the United States, plus simulated data and projection-equivalent scenes. DCSCI increased with canopy density and vertical stratification and was higher in shorter multilayer than taller single-layer stands, suggesting reduced confounding by canopy height. For scenes with identical XY, XZ, and YZ distributions, canopy entropy (CE) was identical but DCSCI differed, indicating additional information on 3D canopy arrangement. DCSCI was stable to azimuthal rotation (relative range <=0.040%) and correlated with canopy cover (R^2 = 0.50), while retaining variation near cover saturation. The DCSCI-CE relationship strengthened when canopy height was constrained, indicating different sensitivities to vertical extent. DCSCI provides a geometrically consistent measure of canopy directional spread and evenness, potentially linking plot-scale point clouds with footprint-scale laser observations.",
+      "published": "2026-12-21T09:46:10Z",
+      "updated": "2026-12-21T09:46:10Z",
+      "authors": [
+        "Yiya Qiao",
+        "Sheng Nie",
+        "Cheng Wang",
+        "Xiaohuan Xi"
+      ],
+      "doi": "",
+      "categories": [
+        "cs.CV",
+        "physics.geo-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.34406",
+      "pdf": "https://arxiv.org/pdf/2612.34406v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-22T07:30:13.614525+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [
+        "云与辐射 · Clouds & radiation"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [],
+      "author_affiliations": [],
+      "affiliation_status": "unavailable",
+      "affiliation_source": "https://arxiv.org/html/2612.34406v1",
+      "intro_en": "Canopy structural complexity (CSC) describes 3D foliage and branch arrangement and influences forest biodiversity, habitat, and productivity. Existing LiDAR indices may underrepresent directionality and be sensitive to scale, orientation, plot boundaries, and terrain.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-21",
+      "publication_date_source": "https://arxiv.org/abs/2612.34406v1",
+      "version_date": "2026-12-21T09:46:10+00:00"
+    },
+    {
+      "id": "2612.34337",
+      "version_id": "2612.34337v1",
+      "title": "Long-Period Giant Planet are Preferentially Orbit-Aligned with Wide Stellar Companions, but Brown Dwarfs are Not",
+      "abstract": "Giant planets and brown dwarfs appear to differ in their orbital eccentricities and host star metallicities, and are also separated by the ``brown dwarf desert'', pointing to distinct formation histories. I examine whether this difference extends to their orbital alignments with wide (projected separation $s = 100$-5000~AU) stellar companions. Using the \"gold\" sample of systems with astrometric orbits from Gaia DR4 that are also in wide stellar binaries, I find that 66/92 (72%) of planetary-mass companions orbit in the same sense as the outer orbit, a significant ($p < 2\\times10^{-5}$) departure from the isotropic expectation. Above a threshold mass of $\\sim 15\\,M_\\mathrm{Jup}$, brown dwarfs show no such preference, similar to stellar triples with comparable inner and outer separations. A hierarchical mixture model for the mutual inclination distributions, based on an independent fit to Gaia DR4 epoch astrometry, finds $\\gtrsim$30% of planet-hosting wide binary systems in an aligned component with characteristic width $σ_ψ=$10-30$^\\circ$. This dichotomy in orbital alignments between giant planet and brown dwarf systems supports the picture that brown dwarfs form more like stars than giant planets, through turbulent fragmentation, and provides a new signature for distinguishing these two populations.",
+      "published": "2026-12-21T09:02:11Z",
+      "updated": "2026-12-21T09:02:11Z",
+      "authors": [
+        "Samuel W. Yee"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.SR"
+      ],
+      "url": "https://arxiv.org/abs/2612.34337",
+      "pdf": "https://arxiv.org/pdf/2612.34337v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-22T07:30:13.614525+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "行星科学拓展阅读",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "Department of Physics & Astronomy, University of California Los Angeles, Los Angeles, CA 90095, USA"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Samuel W. Yee",
+          "institutions": [
+            "Department of Physics & Astronomy, University of California Los Angeles, Los Angeles, CA 90095, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7961-3907"
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.34337v1",
+      "intro_en": "Giant planets and brown dwarfs appear to differ in their orbital eccentricities and host star metallicities, and are also separated by the ``brown dwarf desert'', pointing to distinct formation histories. I examine whether this difference extends to their orbital alignments with wide (projected separation $s = 100$-5000~AU) stellar companions.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-21",
+      "publication_date_source": "https://arxiv.org/abs/2612.34337v1",
+      "version_date": "2026-12-21T09:02:11+00:00"
+    },
+    {
+      "id": "2612.34224",
+      "version_id": "2612.34224v1",
+      "title": "Effectively one-dimensional streamers in nitrogen and air",
+      "abstract": "We investigate effectively one-dimensional streamers by analyzing planar and spherically symmetric reductions of the three-dimensional fluid dynamics problem. For spherical streamers, a constant voltage results in an enhanced field ahead of the charge front, a crucial feature of positive streamers in air that allows them to propagate into regions where the electric field is below the intrinsic dielectric withstand. We consider streamers in nitrogen, where photoionization can be neglected, as well as in air, where diffusion is reduced. While positive streamers propagate in nitrogen due to diffusion, both photoionization as well as field enhancement is required for propagation in air. Our results illustrate that spherical streamers provide a one-dimensional model system that captures the relevant features of positive streamers in air while remaining a solution to the three-dimensional fluid dynamics problem.",
+      "published": "2026-12-21T07:52:08Z",
+      "updated": "2026-12-21T07:52:08Z",
+      "authors": [
+        "Patrick P. Potts",
+        "Eduardo Cuervo Reyes",
+        "Edgar A. Engel"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.plasm-ph",
+        "physics.flu-dyn"
+      ],
+      "url": "https://arxiv.org/abs/2612.34224",
+      "pdf": "https://arxiv.org/pdf/2612.34224v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-22T07:30:13.614525+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "ABB Corporate Research, Segelhofstrasse 1K, 5405 Baden-Dättwil, Switzerland"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Patrick P. Potts",
+          "institutions": [
+            "ABB Corporate Research, Segelhofstrasse 1K, 5405 Baden-Dättwil, Switzerland"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Eduardo Cuervo Reyes",
+          "institutions": [
+            "ABB Corporate Research, Segelhofstrasse 1K, 5405 Baden-Dättwil, Switzerland"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Edgar A. Engel",
+          "institutions": [
+            "ABB Corporate Research, Segelhofstrasse 1K, 5405 Baden-Dättwil, Switzerland"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.34224v1",
+      "intro_en": "We investigate effectively one-dimensional streamers by analyzing planar and spherically symmetric reductions of the three-dimensional fluid dynamics problem. For spherical streamers, a constant voltage results in an enhanced field ahead of the charge front, a crucial feature of positive streamers in air that allows them to propagate into regions where the electric field is below the intrinsic dielectric withstand.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-21",
+      "publication_date_source": "https://arxiv.org/abs/2612.34224v1",
+      "version_date": "2026-12-21T07:52:08+00:00"
+    },
     {
       "id": "2612.29439",
       "version_id": "2612.29439v1",
@@ -9628,6 +9886,51 @@
       "publication_date": "2026-12-07",
       "publication_date_source": "https://arxiv.org/abs/2612.10711v1",
       "version_date": "2026-12-07T09:47:56+00:00"
+    },
+    {
+      "id": "2612.08729",
+      "version_id": "2612.08729v2",
+      "title": "A Machine Learning Approach for GHI Bias Correction: Validation of Random Forest Performance Across Sub-Saharan Africa",
+      "abstract": "Sub-Saharan Africa (SSA) offers high potential for solar energy, but the scarcity of ground measurements of Global Horizontal Irradiance (GHI) results in an over-reliance on satellite-based GHI estimates. Such estimates have been shown to contain substantial bias, which significantly compromises PV project bankability. To address this challenge, we introduce a machine learning framework for GHI bias correction. The method uses a Random Forest model trained on ground measurements from 21 African sites. By integrating multi-scale satellite GHI estimates (NASA CERES, CAMS) alongside atmospheric and topographical variables (MERRA-2) as input features, the model directly predicts local GHI, effectively overriding the systematic biases of the raw satellite data. Validated on an independent network of 53 Ugandan stations, the bias-corrected GHI substantially outperforms uncorrected products. The model achieved an RMSE of $0.582\\ \\mathrm{kWh\\,m^{-2}\\,d^{-1}}$, compared with $0.713\\ \\mathrm{kWh\\,m^{-2}\\,d^{-1}}$ (NASA CERES), representing an 18.4\\% error reduction. These results confirm that machine learning correction strengthens the reliability of satellite-based solar resource assessments in data-scarce regions.",
+      "published": "2026-12-05T09:40:31Z",
+      "updated": "2026-12-21T11:16:50Z",
+      "authors": [
+        "Rogers Mukiibi",
+        "Jan Mikelson"
+      ],
+      "doi": "",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "physics.ao-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.08729",
+      "pdf": "https://arxiv.org/pdf/2612.08729v2",
+      "source": "arXiv",
+      "first_seen": "2026-12-22T07:30:13.614525+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "author_affiliation_status": "unavailable",
+      "institutions": [
+        "Marconi Research and Innovation Lab Department of Electrical and Electronics Makerere University, Kampala, Uganda rogers.mukiibi@students.mak.ac.ug, andrew.katumba@mak.ac.ug, jan.mikelson@mak.ac.ug, nyakairu.christian@students.mak.ac.ug"
+      ],
+      "author_affiliations": [],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.08729v2",
+      "intro_en": "Sub-Saharan Africa (SSA) offers high potential for solar energy, but the scarcity of ground measurements of Global Horizontal Irradiance (GHI) results in an over-reliance on satellite-based GHI estimates. Such estimates have been shown to contain substantial bias, which significantly compromises PV project bankability.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-05",
+      "publication_date_source": "https://arxiv.org/abs/2612.08729v2",
+      "version_date": "2026-12-21T11:16:50+00:00"
     },
     {
       "id": "2612.07947",
@@ -71637,6 +71940,77 @@
       "version_date": "2026-12-09T14:06:34+00:00"
     },
     {
+      "id": "2609.34028",
+      "version_id": "2609.34028v2",
+      "title": "A statistics-preserving closure for geophysical turbulence",
+      "abstract": "Quantifying the natural variability of atmospheric and oceanic circulation requires large ensembles of long simulations, in which resolving the turbulent eddies that shape the flow is often prohibitively expensive. Conventional turbulence closures approximate the instantaneous influence of unresolved motions on the large-scale flow, but even when accurate over short times, they can introduce substantial biases in its long-term statistics. Here we develop a top-down approach to turbulence closure in which the stationary probability distribution of the large-scale flow serves as a direct constraint on its dynamics. We learn this distribution from high-resolution simulations and construct stochastic dynamics that preserve it, allowing us to model the temporal evolution of the flow without altering its stationary statistics. We demonstrate this approach in quasi-geostrophic turbulence, where the reduced model captures both the statistical properties of the large-scale circulation and the persistence of zonal jets with substantially greater accuracy than existing closures tested at the same resolution. Once trained, the model generates ensembles of trajectories that closely reproduce the reference statistics while reducing computational cost by more than two orders of magnitude relative to high-resolution simulations. More broadly, our results demonstrate that the stationary distribution of a turbulent flow can serve as the foundation for constructing reduced models that capture both its long-term statistics and its variability across widely separated timescales.",
+      "published": "2026-09-27T23:49:18Z",
+      "updated": "2026-12-21T09:34:38Z",
+      "authors": [
+        "Ludovico T. Giorgini"
+      ],
+      "doi": "",
+      "categories": [
+        "nlin.CD",
+        "physics.flu-dyn"
+      ],
+      "url": "https://arxiv.org/abs/2609.34028",
+      "pdf": "https://arxiv.org/pdf/2609.34028v2",
+      "source": "arXiv",
+      "first_seen": "2026-12-22T07:30:13.614525+00:00",
+      "version_changed": false,
+      "topics": [
+        "ocean",
+        "gfd",
+        "methods"
+      ],
+      "matches": {
+        "ocean": [
+          "oceanic circulation"
+        ],
+        "gfd": [
+          "quasi geostrophic",
+          "geostrophic"
+        ],
+        "methods": [
+          "turbulence"
+        ]
+      },
+      "status": "excluded",
+      "reason": "当前研究范围外的候选，供管理员复核",
+      "tags": [
+        "环流与波动 · Circulation & waves",
+        "流体与不稳定性 · Fluid dynamics",
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 40,
+      "fit_matches": [],
+      "institutions": [
+        "Department of Mathematics, Massachusetts Institute of Technology, Cambridge, MA 02139",
+        "Email: ludogio@mit.edu"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Ludovico T. Giorgini",
+          "institutions": [
+            "Department of Mathematics, Massachusetts Institute of Technology, Cambridge, MA 02139",
+            "Email: ludogio@mit.edu"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2609.34028v2",
+      "intro_en": "Quantifying the natural variability of atmospheric and oceanic circulation requires large ensembles of long simulations, in which resolving the turbulent eddies that shape the flow is often prohibitively expensive. Conventional turbulence closures approximate the instantaneous influence of unresolved motions on the large-scale flow, but even when accurate over short times, they can introduce substantial biases in its long-term statistics.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-09-28",
+      "publication_date_source": "https://arxiv.org/abs/2609.34028v2",
+      "version_date": "2026-12-21T09:34:38+00:00"
+    },
+    {
       "id": "2609.33072",
       "version_id": "2609.33072v2",
       "title": "Baroclinic Annular Mode Modulates Global Atmospheric Rivers and Extreme Precipitation",
@@ -82706,6 +83080,177 @@
       "publication_date_source": "https://arxiv.org/abs/2609.05656v2",
       "affiliation_source": "https://arxiv.org/html/2609.05656v2",
       "version_date": "2026-11-17T15:44:06+00:00"
+    },
+    {
+      "id": "2609.05595",
+      "version_id": "2609.05595v2",
+      "title": "End state of the experimental black-hole bomb",
+      "abstract": "Rotating black holes can amplify incident waves through superradiant scattering. When these waves are reflected back, repeated amplification triggers an instability termed the black-hole bomb. This phenomenon is central to models of bosonic clouds around astrophysical black holes, yet its nonlinear evolution remains poorly understood. Here, we reproduce the black-hole bomb mechanism in a laboratory setting using a gravity simulator based on a draining vortex in superfluid helium, where surface waves on the superfluid interface experience an effective rotating spacetime and undergo repeated superradiant amplification within a cylindrical cavity. We observe initially exponential growth of the lowest-frequency resonant mode, followed by the arrest of the instability and the formation of a long-lived, non-equilibrium steady state. We also identify nonlinear frequency shifts, generation of harmonics, and coherent three- and four-wave mixing that redistribute energy among interacting modes. This novel end state of the experimental black-hole bomb highlights the role of nonlinear wave interactions in quenching the runaway growth expected from linear theory and governing the system's late-time dynamics. Our results thus establish a laboratory framework for investigating the nonlinear evolution of black-hole bombs, with implications for analogous phenomena involving ultralight bosonic fields around rotating black holes.",
+      "published": "2026-09-04T17:54:36Z",
+      "updated": "2026-12-21T08:42:44Z",
+      "authors": [
+        "Patrik Švančara",
+        "Leonardo Solidoro",
+        "Pietro Smaniotto",
+        "Sam Patrick",
+        "Silvia Schiattarella",
+        "Maciej T. Jarema",
+        "Sean M. D. Gregory",
+        "Vitor S. Barroso",
+        "Maurício Richartz",
+        "Anastasios Avgoustidis",
+        "Carlo F. Barenghi",
+        "Ruth Gregory",
+        "Silke Weinfurtner"
+      ],
+      "doi": "",
+      "categories": [
+        "gr-qc",
+        "physics.flu-dyn"
+      ],
+      "url": "https://arxiv.org/abs/2609.05595",
+      "pdf": "https://arxiv.org/pdf/2609.05595v2",
+      "source": "arXiv",
+      "first_seen": "2026-12-22T07:30:13.614525+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [
+        "云与辐射 · Clouds & radiation",
+        "环流与波动 · Circulation & waves",
+        "海冰与表层 · Ice & surface",
+        "流体与不稳定性 · Fluid dynamics"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "School of Mathematical Sciences, University of Nottingham, NG7 2RD Nottingham, UK",
+        "Nottingham Centre of Gravity, University of Nottingham, NG7 2RD Nottingham, UK",
+        "Univ. Grenoble Alpes, CNRS, Grenoble INP, Institut Néel, 38000 Grenoble, France",
+        "Department of Physics and Astronomy, University of Manchester, M13 9PL Manchester, UK",
+        "Photon Science Institute, University of Manchester, M13 9PY Manchester, UK",
+        "Department of Physics, King’s College London, University of London, Strand, WC2R 2LS London, UK",
+        "School of Physics and Astronomy, University of Nottingham, NG7 2RD Nottingham, UK",
+        "Centro de Matemática, Computação e Cognição, Universidade Federal do ABC (UFABC), 09210-170 Santo André, São Paulo, Brazil",
+        "School of Mathematics, Statistics and Physics, Newcastle University, NE1 7RU Newcastle upon Tyne, UK",
+        "Perimeter Institute, 31 Caroline Street North, N2L 2Y5 Waterloo, Ontario, Canada"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Patrik Švančara",
+          "institutions": [
+            "School of Mathematical Sciences, University of Nottingham, NG7 2RD Nottingham, UK",
+            "Nottingham Centre of Gravity, University of Nottingham, NG7 2RD Nottingham, UK",
+            "Univ. Grenoble Alpes, CNRS, Grenoble INP, Institut Néel, 38000 Grenoble, France"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Leonardo Solidoro",
+          "institutions": [
+            "School of Mathematical Sciences, University of Nottingham, NG7 2RD Nottingham, UK",
+            "Nottingham Centre of Gravity, University of Nottingham, NG7 2RD Nottingham, UK"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Pietro Smaniotto",
+          "institutions": [
+            "School of Mathematical Sciences, University of Nottingham, NG7 2RD Nottingham, UK",
+            "Nottingham Centre of Gravity, University of Nottingham, NG7 2RD Nottingham, UK"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Sam Patrick",
+          "institutions": [
+            "Department of Physics and Astronomy, University of Manchester, M13 9PL Manchester, UK",
+            "Photon Science Institute, University of Manchester, M13 9PY Manchester, UK",
+            "Department of Physics, King’s College London, University of London, Strand, WC2R 2LS London, UK"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Silvia Schiattarella",
+          "institutions": [
+            "School of Physics and Astronomy, University of Nottingham, NG7 2RD Nottingham, UK"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Maciej T. Jarema",
+          "institutions": [
+            "School of Mathematical Sciences, University of Nottingham, NG7 2RD Nottingham, UK",
+            "Nottingham Centre of Gravity, University of Nottingham, NG7 2RD Nottingham, UK"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Sean M. D. Gregory",
+          "institutions": [
+            "School of Mathematical Sciences, University of Nottingham, NG7 2RD Nottingham, UK"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Vitor S. Barroso",
+          "institutions": [
+            "School of Mathematical Sciences, University of Nottingham, NG7 2RD Nottingham, UK"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Maurício Richartz",
+          "institutions": [
+            "Centro de Matemática, Computação e Cognição, Universidade Federal do ABC (UFABC), 09210-170 Santo André, São Paulo, Brazil"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Anastasios Avgoustidis",
+          "institutions": [
+            "School of Physics and Astronomy, University of Nottingham, NG7 2RD Nottingham, UK"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Carlo F. Barenghi",
+          "institutions": [
+            "School of Mathematics, Statistics and Physics, Newcastle University, NE1 7RU Newcastle upon Tyne, UK"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Ruth Gregory",
+          "institutions": [
+            "Department of Physics, King’s College London, University of London, Strand, WC2R 2LS London, UK",
+            "Perimeter Institute, 31 Caroline Street North, N2L 2Y5 Waterloo, Ontario, Canada"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Silke Weinfurtner",
+          "institutions": [
+            "School of Mathematical Sciences, University of Nottingham, NG7 2RD Nottingham, UK",
+            "Nottingham Centre of Gravity, University of Nottingham, NG7 2RD Nottingham, UK",
+            "Department of Physics and Astronomy, University of Manchester, M13 9PL Manchester, UK",
+            "Photon Science Institute, University of Manchester, M13 9PY Manchester, UK"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2609.05595v2",
+      "intro_en": "Rotating black holes can amplify incident waves through superradiant scattering. When these waves are reflected back, repeated amplification triggers an instability termed the black-hole bomb.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-09-05",
+      "publication_date_source": "https://arxiv.org/abs/2609.05595v2",
+      "version_date": "2026-12-21T08:42:44+00:00"
     },
     {
       "id": "2609.05312",
