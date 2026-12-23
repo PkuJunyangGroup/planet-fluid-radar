@@ -91,6 +91,14 @@ def apply_publisher_supplements(records, supplements):
    p['abstract_source']=supplement.get('source_url','')
    p['abstract_source_type']=supplement.get('source_type','publisher_abstract')
    p['metadata_limited']=False
+  # Bibliography updates may replace a verified journal title and byline with
+  # stale preprint titles or abbreviated names. Correct only the DOI-scoped
+  # bibliography variant; preserve authentic arXiv titles/bylines.
+  if p.get('source')=='exoplanet.eu' and supplement.get('source_url'):
+   if supplement.get('publisher_title'):
+    p['title']=supplement['publisher_title']
+   if supplement.get('publisher_authors'):
+    p['authors']=list(supplement['publisher_authors'])
   # DOI-scoped, paper-evidenced affiliation repairs survive source refreshes.
   for repair in supplement.get('author_affiliation_repairs',[]):
    if not repair.get('source_url') or not repair.get('institutions'):

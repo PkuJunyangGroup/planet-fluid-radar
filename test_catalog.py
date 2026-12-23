@@ -21,6 +21,12 @@ class Catalog(unittest.TestCase):
  def test_partial_dates_and_missing_abstract(self):
   raw={'DOI':'10.1/a','title':['Test'],'published-online':{'date-parts':[[2026,9]]},'author':[{'given':'A','family':'Smith','affiliation':[{'name':'University A'}]}]}
   p=j.parse_record(raw,{'name':'Journal','id':'x','group':'general'},'today');self.assertEqual(p['publication_date'],'2026-09');self.assertTrue(p['metadata_limited']);self.assertEqual(p['author_affiliations'][0]['institutions'],['University A'])
+ def test_bibliography_publisher_title_and_byline_survive_refresh(self):
+  a=self.paper('arxiv',doi='10.1/a',title='Preprint title')
+  b=self.paper('bib',doi='10.1/a',title='Stale title');b['source']='exoplanet.eu';b['authors']=[]
+  c.apply_publisher_supplements([a,b],{'10.1/a':{'source_url':'https://doi.org/10.1/a','publisher_title':'Final title','publisher_authors':['Full Name']}})
+  self.assertEqual((b['title'],b['authors']),('Final title',['Full Name']))
+  self.assertEqual((a['title'],a['authors']),('Preprint title',['A Smith']))
  def test_graph_does_not_treat_address_as_institution(self):
   self.assertEqual(n.identities('Kobe, Japan',[]),[]);self.assertEqual(n.identities('someone@example.com',[]),[])
  def test_graph_aliases_preserve_campuses(self):
