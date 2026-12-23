@@ -1,68 +1,68 @@
 {
-  "generated_at": "2026-12-23T02:17:24.295264+00:00",
+  "generated_at": "2026-12-23T07:45:31.795028+00:00",
   "ai_enabled": false,
   "sources": {
     "astro-ph.EP": {
-      "last_attempt": "2026-12-22T07:30:13.614525+00:00",
-      "last_success": "2026-12-22T07:30:13.614525+00:00",
+      "last_attempt": "2026-12-23T07:12:01.972921+00:00",
+      "last_success": "2026-12-23T07:12:01.972921+00:00",
       "status": "ok",
-      "fetched": 1
+      "fetched": 18
     },
     "physics.ao-ph": {
-      "last_attempt": "2026-12-22T07:30:13.614525+00:00",
-      "last_success": "2026-12-22T07:30:13.614525+00:00",
+      "last_attempt": "2026-12-23T07:12:01.972921+00:00",
+      "last_success": "2026-12-23T07:12:01.972921+00:00",
       "status": "ok",
-      "fetched": 1
+      "fetched": 4
     },
     "physics.geo-ph": {
-      "last_attempt": "2026-12-22T07:30:13.614525+00:00",
-      "last_success": "2026-12-22T07:30:13.614525+00:00",
+      "last_attempt": "2026-12-23T07:12:01.972921+00:00",
+      "last_success": "2026-12-23T07:12:01.972921+00:00",
       "status": "ok",
-      "fetched": 1
+      "fetched": 3
     },
     "physics.flu-dyn": {
-      "last_attempt": "2026-12-22T07:30:13.614525+00:00",
-      "last_success": "2026-12-22T07:30:13.614525+00:00",
+      "last_attempt": "2026-12-23T07:12:01.972921+00:00",
+      "last_success": "2026-12-23T07:12:01.972921+00:00",
       "status": "ok",
-      "fetched": 5
+      "fetched": 15
     },
     "journal:1476-4687": {
       "name": "Nature",
       "status": "ok",
-      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
-      "last_success": "2026-12-22T07:30:59.411080+00:00",
-      "fetched": 35,
-      "retained": 2,
+      "last_attempt": "2026-12-23T07:12:36.672596+00:00",
+      "last_success": "2026-12-23T07:12:36.672596+00:00",
+      "fetched": 24,
+      "retained": 0,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
     },
     "journal:1095-9203": {
       "name": "Science",
-      "status": "ok",
-      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
+      "status": "error",
+      "last_attempt": "2026-12-23T07:12:36.672596+00:00",
       "last_success": "2026-12-22T07:30:59.411080+00:00",
       "fetched": 0,
       "retained": 0,
       "method": "Crossref publisher metadata",
-      "coverage_since": "2026-07-26"
+      "coverage_since": "2026-07-26",
+      "error": "TimeoutError"
     },
     "journal:1091-6490": {
       "name": "PNAS",
-      "status": "error",
-      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
-      "last_success": "2026-12-21T07:14:13.644067+00:00",
-      "fetched": 0,
-      "retained": 0,
+      "status": "ok",
+      "last_attempt": "2026-12-23T07:12:36.672596+00:00",
+      "last_success": "2026-12-23T07:12:36.672596+00:00",
+      "fetched": 45,
+      "retained": 3,
       "method": "Crossref publisher metadata",
-      "coverage_since": "2026-08-01",
-      "error": "TimeoutError"
+      "coverage_since": "2026-08-01"
     },
     "journal:1752-0908": {
       "name": "Nature Geoscience",
       "status": "ok",
-      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
-      "last_success": "2026-12-22T07:30:59.411080+00:00",
-      "fetched": 1,
+      "last_attempt": "2026-12-23T07:12:36.672596+00:00",
+      "last_success": "2026-12-23T07:12:36.672596+00:00",
+      "fetched": 0,
       "retained": 0,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-07-26"
@@ -70,9 +70,9 @@
     "journal:2397-3366": {
       "name": "Nature Astronomy",
       "status": "ok",
-      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
-      "last_success": "2026-12-22T07:30:59.411080+00:00",
-      "fetched": 1,
+      "last_attempt": "2026-12-23T07:12:36.672596+00:00",
+      "last_success": "2026-12-23T07:12:36.672596+00:00",
+      "fetched": 0,
       "retained": 0,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-07-26"
@@ -80,9 +80,9 @@
     "journal:1758-6798": {
       "name": "Nature Climate Change",
       "status": "ok",
-      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
-      "last_success": "2026-12-22T07:30:59.411080+00:00",
-      "fetched": 3,
+      "last_attempt": "2026-12-23T07:12:36.672596+00:00",
+      "last_success": "2026-12-23T07:12:36.672596+00:00",
+      "fetched": 1,
       "retained": 0,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-07-26"
@@ -90,19 +90,19 @@
     "journal:1520-0469": {
       "name": "Journal of the Atmospheric Sciences",
       "status": "ok",
-      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
-      "last_success": "2026-12-22T07:30:59.411080+00:00",
-      "fetched": 2,
-      "retained": 1,
+      "last_attempt": "2026-12-23T07:12:36.672596+00:00",
+      "last_success": "2026-12-23T07:12:36.672596+00:00",
+      "fetched": 1,
+      "retained": 0,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
     },
     "journal:1680-7324": {
       "name": "Atmospheric Chemistry and Physics",
       "status": "ok",
-      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
-      "last_success": "2026-12-22T07:30:59.411080+00:00",
-      "fetched": 29,
+      "last_attempt": "2026-12-23T07:12:36.672596+00:00",
+      "last_success": "2026-12-23T07:12:36.672596+00:00",
+      "fetched": 30,
       "retained": 9,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
@@ -110,9 +110,9 @@
     "journal:2169-8996": {
       "name": "Journal of Geophysical Research: Atmospheres",
       "status": "ok",
-      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
-      "last_success": "2026-12-22T07:30:59.411080+00:00",
-      "fetched": 3,
+      "last_attempt": "2026-12-23T07:12:36.672596+00:00",
+      "last_success": "2026-12-23T07:12:36.672596+00:00",
+      "fetched": 4,
       "retained": 2,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
@@ -160,18 +160,18 @@
     "journal:1520-0442": {
       "name": "Journal of Climate",
       "status": "ok",
-      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
-      "last_success": "2026-12-22T07:30:59.411080+00:00",
-      "fetched": 19,
-      "retained": 16,
+      "last_attempt": "2026-12-23T07:12:36.672596+00:00",
+      "last_success": "2026-12-23T07:12:36.672596+00:00",
+      "fetched": 21,
+      "retained": 18,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
     },
     "journal:1432-0894": {
       "name": "Climate Dynamics",
       "status": "ok",
-      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
-      "last_success": "2026-12-22T07:30:59.411080+00:00",
+      "last_attempt": "2026-12-23T07:12:36.672596+00:00",
+      "last_success": "2026-12-23T07:12:36.672596+00:00",
       "fetched": 0,
       "retained": 0,
       "method": "Crossref publisher metadata",
@@ -180,48 +180,49 @@
     "journal:1814-9332": {
       "name": "Climate of the Past",
       "status": "ok",
-      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
-      "last_success": "2026-12-22T07:30:59.411080+00:00",
-      "fetched": 10,
-      "retained": 8,
+      "last_attempt": "2026-12-23T07:12:36.672596+00:00",
+      "last_success": "2026-12-23T07:12:36.672596+00:00",
+      "fetched": 1,
+      "retained": 1,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
     },
     "journal:1477-870X": {
       "name": "Quarterly Journal of the Royal Meteorological Society",
-      "status": "ok",
-      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
+      "status": "error",
+      "last_attempt": "2026-12-23T07:12:36.672596+00:00",
       "last_success": "2026-12-22T07:30:59.411080+00:00",
       "fetched": 3,
       "retained": 1,
       "method": "Crossref publisher metadata",
-      "coverage_since": "2026-08-01"
+      "coverage_since": "2026-08-01",
+      "error": "TimeoutError"
     },
     "journal:1557-8070": {
       "name": "Astrobiology",
       "status": "ok",
-      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
-      "last_success": "2026-12-22T07:30:59.411080+00:00",
-      "fetched": 0,
-      "retained": 0,
+      "last_attempt": "2026-12-23T07:12:36.672596+00:00",
+      "last_success": "2026-12-23T07:12:36.672596+00:00",
+      "fetched": 12,
+      "retained": 4,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-07-26"
     },
     "journal:1944-8007": {
       "name": "Geophysical Research Letters",
       "status": "ok",
-      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
-      "last_success": "2026-12-22T07:30:59.411080+00:00",
-      "fetched": 285,
-      "retained": 111,
+      "last_attempt": "2026-12-23T07:12:36.672596+00:00",
+      "last_success": "2026-12-23T07:12:36.672596+00:00",
+      "fetched": 97,
+      "retained": 50,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
     },
     "journal:2169-9100": {
       "name": "Journal of Geophysical Research: Planets",
       "status": "ok",
-      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
-      "last_success": "2026-12-22T07:30:59.411080+00:00",
+      "last_attempt": "2026-12-23T07:12:36.672596+00:00",
+      "last_success": "2026-12-23T07:12:36.672596+00:00",
       "fetched": 0,
       "retained": 0,
       "method": "Crossref publisher metadata",
@@ -229,31 +230,32 @@
     },
     "journal:1538-4357": {
       "name": "The Astrophysical Journal",
-      "status": "ok",
-      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
+      "status": "error",
+      "last_attempt": "2026-12-23T07:12:36.672596+00:00",
       "last_success": "2026-12-22T07:30:59.411080+00:00",
       "fetched": 41,
       "retained": 5,
       "method": "Crossref publisher metadata",
-      "coverage_since": "2026-08-01"
+      "coverage_since": "2026-08-01",
+      "error": "TimeoutError"
     },
     "journal:2041-8213": {
       "name": "The Astrophysical Journal Letters",
       "status": "ok",
-      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
-      "last_success": "2026-12-22T07:30:59.411080+00:00",
-      "fetched": 10,
-      "retained": 4,
+      "last_attempt": "2026-12-23T07:12:36.672596+00:00",
+      "last_success": "2026-12-23T07:12:36.672596+00:00",
+      "fetched": 9,
+      "retained": 2,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
     },
     "journal:0012-821X": {
       "name": "Earth and Planetary Science Letters",
       "status": "ok",
-      "last_attempt": "2026-12-22T07:30:59.411080+00:00",
-      "last_success": "2026-12-22T07:30:59.411080+00:00",
-      "fetched": 11,
-      "retained": 3,
+      "last_attempt": "2026-12-23T07:12:36.672596+00:00",
+      "last_success": "2026-12-23T07:12:36.672596+00:00",
+      "fetched": 2,
+      "retained": 1,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
     },
@@ -261,8 +263,8 @@
       "name": "Exoplanet.eu bibliography",
       "url": "https://exoplanet.eu/bibliography/all/",
       "status": "ok",
-      "last_attempt": "2026-12-23T10:14:22.059381+08:00",
-      "last_success": "2026-12-23T10:14:22.059381+08:00",
+      "last_attempt": "2026-12-23T15:12:34.840996+08:00",
+      "last_success": "2026-12-23T15:12:34.840996+08:00",
       "coverage_since": "2026-09-25",
       "pages_checked": 1,
       "fetched": 0,
@@ -1056,6 +1058,792 @@
   ],
   "repository": "https://github.com/PkuJunyangGroup/planet-fluid-radar",
   "papers": [
+    {
+      "id": "2612.37695",
+      "version_id": "2612.37695v1",
+      "title": "Validating Gaia's Cold Jupiters around Hot Stars with Pulsation Timing",
+      "abstract": "The demographics of giant planets as a function of orbital separation and stellar mass provide clues about the physics of planet formation. Surveys have discovered hundreds of giant planets orbiting Sun-like stars at distances from 1-10 au, a range spanning the water-ice line of protoplanetary disks. However, little is known about such planets orbiting intermediate-mass main-sequence stars. Gaia's fourth data release includes 178 astrometric planet candidates around stars with effective temperatures of 7000-8500 K. Confirming them with the Doppler method is challenging because of the stars' rapid rotation. Fortunately, the coherent pulsations of delta Scuti stars can serve as clocks, betraying the stars' line-of-sight motion through variations in light-travel time. We searched TESS photometry of 52 of these stars for pulsation timing variations. We confirmed one planet, ASOI-06624 b, with a mass of $12.4^{+1.7}_{-1.3}\\,M_\\mathrm{J}$. Although two orbital periods are compatible with the data (4.3 and 9.2 years), the inferred planet mass is nearly identical in the two solutions. We also identified five likely stellar binaries masquerading as planets, accounting for 9.6% of our timing sample. In 19 additional systems, the data favor a dark substellar companion over a stellar twin.",
+      "published": "2026-12-22T18:43:46Z",
+      "updated": "2026-12-22T18:43:46Z",
+      "authors": [
+        "Caleb Lammers",
+        "Joshua N. Winn"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM",
+        "astro-ph.SR"
+      ],
+      "url": "https://arxiv.org/abs/2612.37695",
+      "pdf": "https://arxiv.org/pdf/2612.37695v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-23T07:12:01.972921+00:00",
+      "version_changed": false,
+      "topics": [
+        "evolution",
+        "cryosphere"
+      ],
+      "matches": {
+        "evolution": [
+          "planet formation"
+        ],
+        "cryosphere": [
+          "water ice"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：planet formation、water ice",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 42,
+      "fit_matches": [],
+      "institutions": [
+        "Department of Astrophysical Sciences, Princeton University, 4 Ivy Lane, Princeton, NJ 08540, USA"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Caleb Lammers",
+          "institutions": [
+            "Department of Astrophysical Sciences, Princeton University, 4 Ivy Lane, Princeton, NJ 08540, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0001-9985-0643"
+        },
+        {
+          "name": "Joshua N. Winn",
+          "institutions": [
+            "Department of Astrophysical Sciences, Princeton University, 4 Ivy Lane, Princeton, NJ 08540, USA"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.37695v1",
+      "publication_date": "2026-12-23",
+      "publication_date_source": "https://arxiv.org/abs/2612.37695v1",
+      "version_date": "2026-12-22T18:43:46+00:00",
+      "variants": [
+        {
+          "id": "2612.37695",
+          "source": "arXiv",
+          "journal": null,
+          "journal_id": null,
+          "title": "Validating Gaia's Cold Jupiters around Hot Stars with Pulsation Timing",
+          "url": "https://arxiv.org/abs/2612.37695",
+          "doi": "",
+          "version_id": "2612.37695v1",
+          "first_seen": "2026-12-23T07:12:01.972921+00:00",
+          "publication_date": "2026-12-23",
+          "version_date": "2026-12-22T18:43:46+00:00",
+          "metadata_source": null,
+          "affiliation_source": "https://arxiv.org/html/2612.37695v1"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "arXiv"
+      ],
+      "journals": [],
+      "source_groups": [],
+      "intake_kind": "recent"
+    },
+    {
+      "id": "2612.37650",
+      "version_id": "2612.37650v1",
+      "title": "Eccentricities of the Gaia DR4 Gold Sample: Evidence for Distinct Giant and Super-Giant Planet Populations",
+      "abstract": "From the more than two billion sources in Gaia DR4, Ségransan et al. (2026) identified a \"Gold\" sample of 1800 stars of ${\\sim}0.6-1.0 M_\\odot$ within 200 pc. These stars have a single detected low-mass companion with a low likelihood of being a spurious detection ($\\sim$1\\%). The sample was selected for companions with masses $M_2 = 0.8 - 120 M_J$ and orbital periods of 300-3000 days. We fit the epoch astrometry with Keplerian models and combined the eccentricity posteriors using a hierarchical Bayesian population model. Compared to radial velocity surveys, the Gaia sample has true masses and uniform selection, but poorer eccentricity characterization per companion. Three companion classes are apparent in $e$-$M_2$ space. Giant planets ($M_2 \\lesssim 6 M_J$, $e \\approx 0.1-0.3$) and super-giant planets ($M_2 \\approx 3-13 M_J$, $e \\approx 0.45-0.65$) overlap in mass but separate in eccentricity. Few companions populate the brown dwarf desert ($M_2 \\approx 10 - 40 M_J$). Above it, high-mass brown dwarfs and low-mass stars ($M_2 = 40-120 M_J$) form a continuous population with $e \\approx 0.1-0.8$. Metallicity patterns suggest that the low-mass edge of the brown dwarf desert is populated by the largest planets, not the smallest stars. We fit a suite of parametric models to objects with $M_2 < 23 M_J$, finding a modest preference for multi-component models over single-component models ($Δ$WAIC $\\approx 12$). Earlier radial velocity studies hinted at structure in the giant planet distribution; Gaia astrometry adds independent evidence and suggests a gap in eccentricity between populations. Distinct populations would imply a threshold process, such as a planet massive enough to clear the gas near its orbit, so that the disk excites its eccentricity and no longer damps it.",
+      "published": "2026-12-22T18:21:08Z",
+      "updated": "2026-12-22T18:21:08Z",
+      "authors": [
+        "Gregory J. Gilbert",
+        "Andrew W. Howard",
+        "Luke B. Handley",
+        "Steven Giacalone"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.SR"
+      ],
+      "url": "https://arxiv.org/abs/2612.37650",
+      "pdf": "https://arxiv.org/pdf/2612.37650v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-23T07:12:01.972921+00:00",
+      "version_changed": false,
+      "topics": [
+        "detection"
+      ],
+      "matches": {
+        "detection": [
+          "radial velocity"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：radial velocity",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 36,
+      "fit_matches": [],
+      "institutions": [
+        "Department of Astronomy, California Institute of Technology, Pasadena, CA 91125, USA",
+        "Caltech/IPAC-NASA Exoplanet Science Institute, 1200 E. California Blvd., MC 100-22, Pasadena, CA 91125, USA"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Gregory J. Gilbert",
+          "institutions": [
+            "Department of Astronomy, California Institute of Technology, Pasadena, CA 91125, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0003-0742-1660"
+        },
+        {
+          "name": "Andrew W. Howard",
+          "institutions": [
+            "Department of Astronomy, California Institute of Technology, Pasadena, CA 91125, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0001-8638-0320"
+        },
+        {
+          "name": "Luke B. Handley",
+          "institutions": [
+            "Department of Astronomy, California Institute of Technology, Pasadena, CA 91125, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9305-5101"
+        },
+        {
+          "name": "Steven Giacalone",
+          "institutions": [
+            "Caltech/IPAC-NASA Exoplanet Science Institute, 1200 E. California Blvd., MC 100-22, Pasadena, CA 91125, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8965-3969"
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.37650v1",
+      "publication_date": "2026-12-23",
+      "publication_date_source": "https://arxiv.org/abs/2612.37650v1",
+      "version_date": "2026-12-22T18:21:08+00:00",
+      "variants": [
+        {
+          "id": "2612.37650",
+          "source": "arXiv",
+          "journal": null,
+          "journal_id": null,
+          "title": "Eccentricities of the Gaia DR4 Gold Sample: Evidence for Distinct Giant and Super-Giant Planet Populations",
+          "url": "https://arxiv.org/abs/2612.37650",
+          "doi": "",
+          "version_id": "2612.37650v1",
+          "first_seen": "2026-12-23T07:12:01.972921+00:00",
+          "publication_date": "2026-12-23",
+          "version_date": "2026-12-22T18:21:08+00:00",
+          "metadata_source": null,
+          "affiliation_source": "https://arxiv.org/html/2612.37650v1"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "arXiv"
+      ],
+      "journals": [],
+      "source_groups": [],
+      "intake_kind": "recent"
+    },
+    {
+      "id": "2612.37523",
+      "version_id": "2612.37523v1",
+      "title": "Prospects for Exoplanet Atmospheric Characterization with the Proposed 13.7 m National Large Optical-Infrared Telescope (NLOT)",
+      "abstract": "The proposed 13.7 m National Large Optical--Infrared Telescope (NLOT) at Hanle, India, would be the largest optical-infrared telescope in the Eastern Hemisphere, filling a geographical gap in high-resolution cross-correlation spectroscopy (HRCCS) of exoplanet atmospheres. We present nlotsim, a fast, open-source optimistic detectability calculator, and use it to predict which confirmed exoplanets are accessible to a near-infrared échelle spectrograph ($R = 60{,}000$, 5% throughput) on NLOT. Of 6451 confirmed planets, 5308 are observable below airmass 2 from Hanle; 3600 have at least one observable transit and 1847 an observable dayside window per year. Assuming photon-limited noise and 1000 resolved $K$-band lines, 131 planets reach $\\mathrm{SNR} > 5$ in a single transit and 268 in a single 4h dayside observation, dominated by hot and ultra-hot Jovians. Observing every qualifying event within a year raises these upper limits to 519 and 502, including 117 sub-Neptunes in transmission. End-to-end $YJHK$-band transit simulations of three such planets, generated with Ratri and analysed with Upamana, recover injected signals for all three planets. A single partial transit of WASP-76b yields independent detections of H$_2$O and CO, two transits of WASP-77Ab a clear H$_2$O detection, and four transits of the warm Neptune HAT-P-11b detections of both CH$_4$ and NH$_3$. Combining nights sharpens detections, extending NLOT's reach into the sub-Jovian regime. Free-chemistry retrievals tightly constrain the abundances for all detected molecules in all three planets, but several discrepancies between retrieved and injected parameters highlight issues that can also crop up during analysis of real datasets. NLOT would thus provide the Eastern Hemisphere with a competitive HRCCS facility, complementing the upcoming extremely large telescopes.",
+      "published": "2026-12-22T17:21:50Z",
+      "updated": "2026-12-22T17:21:50Z",
+      "authors": [
+        "Spandan Dash",
+        "Dwaipayan Dubey",
+        "Liton Majumdar"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "url": "https://arxiv.org/abs/2612.37523",
+      "pdf": "https://arxiv.org/pdf/2612.37523v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-23T07:12:01.972921+00:00",
+      "version_changed": false,
+      "topics": [
+        "planetary"
+      ],
+      "matches": {
+        "planetary": [
+          "exoplanet atmosphere",
+          "sub neptune"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：exoplanet atmosphere、sub neptune",
+      "tags": [
+        "光谱与相曲线 · Spectra & phase curves",
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 50,
+      "fit_matches": [
+        "行星大气与辐射"
+      ],
+      "institutions": [
+        "Université Paris Cité, Institut de physique du globe de Paris, CNRS, F-75005 Paris, France",
+        "Universitäts-Sternwarte, Fakultät für Physik, Ludwig-Maximilians-Universität München, Scheinerstr. 1, D-81679 München, Germany",
+        "Exzellenzcluster ‘Origins’, Boltzmannstr. 2, D-85748 Garching, Germany",
+        "Exoplanets and Planetary Formation Group, School of Earth and Planetary Sciences, National Institute of Science Education and Research, Jatni 752050, Odisha, India",
+        "Homi Bhabha National Institute, Training School Complex, Anushaktinagar, Mumbai 400094, India"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Spandan Dash",
+          "institutions": [
+            "Université Paris Cité, Institut de physique du globe de Paris, CNRS, F-75005 Paris, France"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Dwaipayan Dubey",
+          "institutions": [
+            "Universitäts-Sternwarte, Fakultät für Physik, Ludwig-Maximilians-Universität München, Scheinerstr. 1, D-81679 München, Germany",
+            "Exzellenzcluster ‘Origins’, Boltzmannstr. 2, D-85748 Garching, Germany"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Liton Majumdar",
+          "institutions": [
+            "Exoplanets and Planetary Formation Group, School of Earth and Planetary Sciences, National Institute of Science Education and Research, Jatni 752050, Odisha, India",
+            "Homi Bhabha National Institute, Training School Complex, Anushaktinagar, Mumbai 400094, India"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.37523v1",
+      "publication_date": "2026-12-23",
+      "publication_date_source": "https://arxiv.org/abs/2612.37523v1",
+      "version_date": "2026-12-22T17:21:50+00:00",
+      "variants": [
+        {
+          "id": "2612.37523",
+          "source": "arXiv",
+          "journal": null,
+          "journal_id": null,
+          "title": "Prospects for Exoplanet Atmospheric Characterization with the Proposed 13.7 m National Large Optical-Infrared Telescope (NLOT)",
+          "url": "https://arxiv.org/abs/2612.37523",
+          "doi": "",
+          "version_id": "2612.37523v1",
+          "first_seen": "2026-12-23T07:12:01.972921+00:00",
+          "publication_date": "2026-12-23",
+          "version_date": "2026-12-22T17:21:50+00:00",
+          "metadata_source": null,
+          "affiliation_source": "https://arxiv.org/html/2612.37523v1"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "arXiv"
+      ],
+      "journals": [],
+      "source_groups": [],
+      "intake_kind": "recent"
+    },
+    {
+      "id": "2612.37208",
+      "version_id": "2612.37208v1",
+      "title": "Magnetic star-planet interaction in the young exoplanet system DS Tucanae Ab",
+      "abstract": "Atmospheric escape is thought to be an important ingredient in the evolution of exoplanets, particularly during the early life of close-in sub-Neptunes, the most abundant population of known worlds. However, determining all the physical processes driving atmospheric mass-loss is limited by the lack of observational constraints. Here we observe the 45 Myr-old, transiting Neptune-sized exoplanet DS Tucanae Ab with the Hubble Space Telescope and report significant absorption in the stellar Lyman-$α$ line about four hours before mid-transit and again immediately after transit egress, with Doppler velocities between +100 and +400 km s$^{-1}$ in the stellar rest frame. This is indicative of a large cloud of neutral hydrogen infalling into the host star at high velocities, likely originating from atmospheric escape from DS Tucanae Ab. We find that this signal cannot be explained by stellar wind and radiation pressure only, and we suggest that the extended planetary exosphere is being shaped by interactions with the magnetized wind of the host star, extracting a stellar surface magnetic field in the order of 64 Gauss. Our study demonstrates that the sub-Neptunes exhibit intense atmospheric escape in their early lives, and that magnetic star-planet interactions may explain redshifted escape signatures observed in other transiting exoplanets.",
+      "published": "2026-12-22T14:48:46Z",
+      "updated": "2026-12-22T14:48:46Z",
+      "authors": [
+        "Leonardo A. Dos Santos",
+        "Andrés Presa",
+        "James E. Owen",
+        "Girish M. Duvvuri",
+        "R. O. Parke Loyd",
+        "Aline A. Vidotto",
+        "Stefano Bellotti",
+        "Vincent Bourrier",
+        "George W. King",
+        "Vladimir Airapetian",
+        "David Ehrenreich",
+        "Kevin France",
+        "Monika Lendl",
+        "Joshua D. Lothringer",
+        "Louise D. Nielsen"
+      ],
+      "doi": "10.1038/s41550-026-03038-7",
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.SR"
+      ],
+      "url": "https://arxiv.org/abs/2612.37208",
+      "pdf": "https://arxiv.org/pdf/2612.37208v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-23T07:12:01.972921+00:00",
+      "version_changed": false,
+      "topics": [
+        "planetary"
+      ],
+      "matches": {
+        "planetary": [
+          "atmospheric escape",
+          "sub neptune",
+          "atmospheric mass loss"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：atmospheric escape、sub neptune、atmospheric mass loss",
+      "tags": [
+        "云与辐射 · Clouds & radiation",
+        "海冰与表层 · Ice & surface"
+      ],
+      "method": "keyword",
+      "fit_score": 42,
+      "fit_matches": [],
+      "institutions": [
+        "Space Telescope Science Institute, Baltimore, MD, USA",
+        "William H. Miller III Department of Physics and Astronomy, Johns Hopkins University, Baltimore, MD, USA",
+        "Leiden Observatory, Leiden University, Leiden, The Netherlands",
+        "Department of Physics, Imperial College London, London, United Kingdom",
+        "Department of Physics and Astronomy, Vanderbilt University, Nashville, TN, USA",
+        "Eureka Scientific, Oakland, CA, USA",
+        "Institut de Recherche en Astrophysique et Planétologie, Université de Toulouse, CNRS, IRAP/UMR 5277, Toulouse, France",
+        "Observatoire astronomique de l’Université de Genève, Versoix, Switzerland",
+        "Department of Astronomy, University of Michigan, Ann Arbor, MI, USA",
+        "University of Warwick, Warwick, UK",
+        "American University, Washington, DC, USA",
+        "NASA Goddard Space Flight Center, Greenbelt, MD, USA",
+        "Laboratory for Atmospheric and Space Physics, University of Colorado Boulder, Boulder, CO, USA",
+        "University Observatory Munich, Ludwig-Maximilians-Universität München, Munich, Germany"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Leonardo A. Dos Santos",
+          "institutions": [
+            "Space Telescope Science Institute, Baltimore, MD, USA",
+            "William H. Miller III Department of Physics and Astronomy, Johns Hopkins University, Baltimore, MD, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Andrés Presa",
+          "institutions": [
+            "Leiden Observatory, Leiden University, Leiden, The Netherlands"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "James E. Owen",
+          "institutions": [
+            "Department of Physics, Imperial College London, London, United Kingdom"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Girish M. Duvvuri",
+          "institutions": [
+            "Department of Physics and Astronomy, Vanderbilt University, Nashville, TN, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "R. O. Parke Loyd",
+          "institutions": [
+            "Eureka Scientific, Oakland, CA, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Aline A. Vidotto",
+          "institutions": [
+            "Leiden Observatory, Leiden University, Leiden, The Netherlands"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Stefano Bellotti",
+          "institutions": [
+            "Leiden Observatory, Leiden University, Leiden, The Netherlands",
+            "Institut de Recherche en Astrophysique et Planétologie, Université de Toulouse, CNRS, IRAP/UMR 5277, Toulouse, France"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Vincent Bourrier",
+          "institutions": [
+            "Observatoire astronomique de l’Université de Genève, Versoix, Switzerland"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "George W. King",
+          "institutions": [
+            "Department of Astronomy, University of Michigan, Ann Arbor, MI, USA",
+            "University of Warwick, Warwick, UK"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Vladimir Airapetian",
+          "institutions": [
+            "American University, Washington, DC, USA",
+            "NASA Goddard Space Flight Center, Greenbelt, MD, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "David Ehrenreich",
+          "institutions": [
+            "Observatoire astronomique de l’Université de Genève, Versoix, Switzerland"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Kevin France",
+          "institutions": [
+            "Laboratory for Atmospheric and Space Physics, University of Colorado Boulder, Boulder, CO, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Monika Lendl",
+          "institutions": [
+            "Observatoire astronomique de l’Université de Genève, Versoix, Switzerland"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Joshua D. Lothringer",
+          "institutions": [
+            "Space Telescope Science Institute, Baltimore, MD, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Louise D. Nielsen",
+          "institutions": [
+            "University Observatory Munich, Ludwig-Maximilians-Universität München, Munich, Germany"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.37208v1",
+      "publication_date": "2026-12-22",
+      "publication_date_source": "https://arxiv.org/abs/2612.37208v1",
+      "version_date": "2026-12-22T14:48:46+00:00",
+      "variants": [
+        {
+          "id": "2612.37208",
+          "source": "arXiv",
+          "journal": null,
+          "journal_id": null,
+          "title": "Magnetic star-planet interaction in the young exoplanet system DS Tucanae Ab",
+          "url": "https://arxiv.org/abs/2612.37208",
+          "doi": "10.1038/s41550-026-03038-7",
+          "version_id": "2612.37208v1",
+          "first_seen": "2026-12-23T07:12:01.972921+00:00",
+          "publication_date": "2026-12-22",
+          "version_date": "2026-12-22T14:48:46+00:00",
+          "metadata_source": null,
+          "affiliation_source": "https://arxiv.org/html/2612.37208v1"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "arXiv"
+      ],
+      "journals": [],
+      "source_groups": [],
+      "intake_kind": "recent"
+    },
+    {
+      "id": "2612.37078",
+      "version_id": "2612.37078v1",
+      "title": "Order-Dependent LSF Widths and Detector-Interval Sensitivity in iSHELL Near-Infrared Spectra",
+      "abstract": "The instrumental line spread function (LSF) is a central component of forward modeling for precision radial-velocity (RV) measurements. In this work, we examine the behavior of fitted LSF-width parameters in high-resolution near-infrared spectra obtained with the iSHELL spectrograph. We use 418 K-band spectra of the planetary host TOI~461, collected over 39 observing nights, and analyze them with the \\texttt{pychell} forward-modeling framework. Our investigation focuses on the fitted LSF-width parameter, $a_0$, and its dependence on spectral order and selected detector interval. The fitted $a_0$ values differ among the examined spectral orders, with values of approximately 0.011 in order 228 and values reaching the upper boundary of the allowed fitting interval ($a_0=0.014$) in order 216, while orders 225 and 223 show intermediate distributions. The fitted values also depend on the detector interval used within order 222. These results provide an empirical characterization of order-dependent LSF widths and detector-interval dependence of the fitted LSF-width parameter. The analysis does not implement a new spatially varying LSF prescription, nor does it establish that the observed RV scatter is an instrumental-precision measurement. TOI~461 is a known planetary system with intrinsic RV variability, and we therefore distinguish the behavior of the fitted LSF parameter from the total scatter in the extracted RVs. We place these results in the context of previous iSHELL LSF work and discuss the limitations of the present data set and modeling experiments.",
+      "published": "2026-12-22T13:51:22Z",
+      "updated": "2026-12-22T13:51:22Z",
+      "authors": [
+        "Mohammed El Mufti"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "url": "https://arxiv.org/abs/2612.37078",
+      "pdf": "https://arxiv.org/pdf/2612.37078v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-23T07:12:01.972921+00:00",
+      "version_changed": false,
+      "topics": [
+        "detection"
+      ],
+      "matches": {
+        "detection": [
+          "radial velocity"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：radial velocity",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 44,
+      "fit_matches": [
+        "行星轨道与演化"
+      ],
+      "institutions": [
+        "Department of Physics and Astronomy, George Mason University, 4400 University Drive, Fairfax, VA 22030, USA",
+        "University of Khartoum, Faculty of Science, Department of Physics, P.O. Box 321, Khartoum 11111, Sudan"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Mohammed El Mufti",
+          "institutions": [
+            "Department of Physics and Astronomy, George Mason University, 4400 University Drive, Fairfax, VA 22030, USA",
+            "University of Khartoum, Faculty of Science, Department of Physics, P.O. Box 321, Khartoum 11111, Sudan"
+          ],
+          "orcid": "https://orcid.org/0000-0001-8364-2903"
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.37078v1",
+      "publication_date": "2026-12-22",
+      "publication_date_source": "https://arxiv.org/abs/2612.37078v1",
+      "version_date": "2026-12-22T13:51:22+00:00",
+      "variants": [
+        {
+          "id": "2612.37078",
+          "source": "arXiv",
+          "journal": null,
+          "journal_id": null,
+          "title": "Order-Dependent LSF Widths and Detector-Interval Sensitivity in iSHELL Near-Infrared Spectra",
+          "url": "https://arxiv.org/abs/2612.37078",
+          "doi": "",
+          "version_id": "2612.37078v1",
+          "first_seen": "2026-12-23T07:12:01.972921+00:00",
+          "publication_date": "2026-12-22",
+          "version_date": "2026-12-22T13:51:22+00:00",
+          "metadata_source": null,
+          "affiliation_source": "https://arxiv.org/html/2612.37078v1"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "arXiv"
+      ],
+      "journals": [],
+      "source_groups": [],
+      "intake_kind": "recent"
+    },
+    {
+      "id": "2612.36800",
+      "version_id": "2612.36800v1",
+      "title": "How Precisely Must We Observe to Use Haze as an Atmospheric Diagnostic",
+      "abstract": "Photochemical hazes are expected to be widespread in terrestrial exoplanet atmospheres and can strongly influence their observability.However the wavelength dependent optical behavior of such particles remains poorly mapped across terrestrial relevant atmospheric regimes limiting the interpretation of observed spectra.Here we derive the optical constants of haze analogues formed in H2O and N2dominated secondary atmospheres and implement them into forward models to quantify their effects on transit spectra.Benchmarking them against independent laboratory datasets shows that within a given compositional regime haze spectra share similar features and produce comparable muting patterns with differences in overall extinction level and fine structure.Haze particles produced in different atmospheric compositional regimes have more distinct optical constants therefore affecting relevant spectra differently and potentially providing diagnostic features.This gas haze spectrum coupling therefore provides both an opportunity and a caution it can help discriminate atmospheric scenarios but it also introduces misinterpretation when physically relevant haze properties are not implemented.We then use JWST spectra of TRAPPIST 1e as an observational benchmark and conducted controlled synthetic experiments based on a reference spectrum with known atmospheric and haze properties.Although current observations of terrestrial exoplanets lack the precision to distinguish these scenarios our synthetic experiments show that compositionally distinct scenarios become distinguishable at observational uncertainties below approximately 24ppm when a wavelength independent offset is allowed and 31ppm when it is not.Thus with sufficiently precise observations and chemically consistent atmosphere-haze models, haze optical properties can provide diagnostic constraints on terrestrial exoplanet atmospheric composition.",
+      "published": "2026-12-22T11:12:11Z",
+      "updated": "2026-12-22T11:12:11Z",
+      "authors": [
+        "Haixin Li",
+        "Chao He",
+        "Sai Wang",
+        "Zhengbo Yang",
+        "Yingjian Wang",
+        "Xiao'ou Luo",
+        "Yu Liu",
+        "Sarah E. Moran",
+        "Cara Pesciotta",
+        "Sarah M. Hörst",
+        "Véronique Vuitton"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "url": "https://arxiv.org/abs/2612.36800",
+      "pdf": "https://arxiv.org/pdf/2612.36800v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-23T07:12:01.972921+00:00",
+      "version_changed": false,
+      "topics": [
+        "planetary",
+        "chemistry"
+      ],
+      "matches": {
+        "planetary": [
+          "exoplanet atmosphere"
+        ],
+        "chemistry": [
+          "photochemical"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：exoplanet atmosphere、photochemical",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 63,
+      "fit_matches": [
+        "行星大气与辐射",
+        "系外行星观测表征"
+      ],
+      "institutions": [],
+      "author_affiliations": [],
+      "affiliation_status": "unavailable",
+      "affiliation_source": "https://arxiv.org/html/2612.36800v1",
+      "publication_date": "2026-12-22",
+      "publication_date_source": "https://arxiv.org/abs/2612.36800v1",
+      "version_date": "2026-12-22T11:12:11+00:00",
+      "variants": [
+        {
+          "id": "2612.36800",
+          "source": "arXiv",
+          "journal": null,
+          "journal_id": null,
+          "title": "How Precisely Must We Observe to Use Haze as an Atmospheric Diagnostic",
+          "url": "https://arxiv.org/abs/2612.36800",
+          "doi": "",
+          "version_id": "2612.36800v1",
+          "first_seen": "2026-12-23T07:12:01.972921+00:00",
+          "publication_date": "2026-12-22",
+          "version_date": "2026-12-22T11:12:11+00:00",
+          "metadata_source": null,
+          "affiliation_source": "https://arxiv.org/html/2612.36800v1"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "arXiv"
+      ],
+      "journals": [],
+      "source_groups": [],
+      "intake_kind": "recent"
+    },
+    {
+      "id": "2612.36627",
+      "version_id": "2612.36627v1",
+      "title": "Orbital Alignment of Cold Jupiters from Hipparcos-Gaia DR4 Astrometry",
+      "abstract": "The mutual inclinations between giant planets encode the dynamical histories of planetary systems. We present a uniform analysis of 70 systems within 100 pc that host confirmed giant planets ($M_p>0.3\\,M_J$, $a>0.5$ au) by combining radial velocities, Hipparcos astrometry, and Gaia DR4 epoch astrometry. The host stars are mostly mature FGK stars, with a median age of 4 Gyr. Of the 70 systems, 46 contain a giant planet pair for which both orbital inclinations meet our criterion for being data-constrained rather than prior-dominated, allowing us to constrain their true mutual inclinations, $ψ$. We find that 38 of the 46 pairs ($83^{+5}_{-6}\\%$) are consistent with alignment within 10 degrees, while the remaining 8 ($17^{+6}_{-5}\\%$) have mutual inclinations greater than 10 degrees at the $2σ$ level. Using a hierarchical Bayesian analysis, we find that the underlying distribution of mutual inclinations is well described by a Gaussian distribution with $μ=4\\pm3$ deg and $σ=9^{+3}_{-2}$ deg. Interestingly, 12 of the 38 aligned pairs host at least one planet with $e>0.4$. The coexistence of large eccentricities and low mutual inclinations suggests that the eccentricities of giant planets in these multi-planet systems may have been excited by processes that largely preserve orbital alignment, such as planet-disk interactions, resonant migration, or planet-planet scattering. Our results also suggest that giant planets around mature FGK stars commonly form in a shared orbital plane and retain it over billions of years, similar to the Solar System.",
+      "published": "2026-12-22T09:29:13Z",
+      "updated": "2026-12-22T09:29:13Z",
+      "authors": [
+        "Jingwen Zhang",
+        "William Thompson",
+        "Marvin Morgan",
+        "Brendan P. Bowler",
+        "Dori Blakely",
+        "Maxwell A. Millar-Blanchaer"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.SR"
+      ],
+      "url": "https://arxiv.org/abs/2612.36627",
+      "pdf": "https://arxiv.org/pdf/2612.36627v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-23T07:12:01.972921+00:00",
+      "version_changed": false,
+      "topics": [
+        "orbital"
+      ],
+      "matches": {
+        "orbital": [
+          "planet-planet scattering"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：planet-planet scattering",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 48,
+      "fit_matches": [
+        "行星轨道与演化"
+      ],
+      "institutions": [
+        "Department of Physics, University of California, Santa Barbara, Santa Barbara, CA 93106, USA",
+        "NRC Herzberg Astronomy and Astrophysics, 5071 West Saanich Road, Victoria, BC, V9E 2E7, Canada",
+        "Max-Planck-Institut für Astronomie, Königstuhl 17, 69117 Heidelberg, Germany"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Jingwen Zhang(张婧雯)",
+          "institutions": [
+            "Department of Physics, University of California, Santa Barbara, Santa Barbara, CA 93106, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0002-2696-2406"
+        },
+        {
+          "name": "William Thompson",
+          "institutions": [
+            "NRC Herzberg Astronomy and Astrophysics, 5071 West Saanich Road, Victoria, BC, V9E 2E7, Canada"
+          ],
+          "orcid": "https://orcid.org/0000-0001-5684-4593"
+        },
+        {
+          "name": "Marvin Morgan",
+          "institutions": [
+            "Department of Physics, University of California, Santa Barbara, Santa Barbara, CA 93106, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0003-4022-6234"
+        },
+        {
+          "name": "Brendan P. Bowler",
+          "institutions": [
+            "Department of Physics, University of California, Santa Barbara, Santa Barbara, CA 93106, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0003-2649-2288"
+        },
+        {
+          "name": "Dori Blakely",
+          "institutions": [
+            "Max-Planck-Institut für Astronomie, Königstuhl 17, 69117 Heidelberg, Germany"
+          ],
+          "orcid": "https://orcid.org/0000-0001-9582-4261"
+        },
+        {
+          "name": "Maxwell A. Millar-Blanchaer",
+          "institutions": [
+            "Department of Physics, University of California, Santa Barbara, Santa Barbara, CA 93106, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0001-6205-9233"
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.36627v1",
+      "publication_date": "2026-12-22",
+      "publication_date_source": "https://arxiv.org/abs/2612.36627v1",
+      "version_date": "2026-12-22T09:29:13+00:00",
+      "variants": [
+        {
+          "id": "2612.36627",
+          "source": "arXiv",
+          "journal": null,
+          "journal_id": null,
+          "title": "Orbital Alignment of Cold Jupiters from Hipparcos-Gaia DR4 Astrometry",
+          "url": "https://arxiv.org/abs/2612.36627",
+          "doi": "",
+          "version_id": "2612.36627v1",
+          "first_seen": "2026-12-23T07:12:01.972921+00:00",
+          "publication_date": "2026-12-22",
+          "version_date": "2026-12-22T09:29:13+00:00",
+          "metadata_source": null,
+          "affiliation_source": "https://arxiv.org/html/2612.36627v1"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "arXiv"
+      ],
+      "journals": [],
+      "source_groups": [],
+      "intake_kind": "recent"
+    },
     {
       "id": "2612.29439",
       "version_id": "2612.29439v1",
@@ -55946,11 +56734,137 @@
       "intake_kind": "recent"
     },
     {
+      "id": "doi:10.3847/2041-8213/aecc42",
+      "doi": "10.3847/2041-8213/aecc42",
+      "version_id": "doi:10.3847/2041-8213/aecc42",
+      "title": "The Mass Distributions and Metallicity Dependence of Sub-Neptunes and Super-Earths",
+      "abstract": "Abstract The origin of the radius valley separating rocky super-Earths from lower-density sub-Neptunes remains a central question in planet formation. It is still unclear whether planets on either side of the radius valley exhibit distinct mass distributions and how their masses depend on stellar metallicity. We compile a sample of 65 planets with reliable masses from radial velocity (RV) measurements and the stellar parameters are extracted from the SWEET-Cat homogeneous sample. We find that sub-Neptunes have systematically higher characteristic planet-to-star mass ratios ( 12 . 1 − 0.8 + 0.8 M ⊕ M ⊙ ) than super-Earths ( 6 . 4 − 0.5 + 0.6 M ⊕ M ⊙ ), at a significance of ∼4.5 σ . Our analyses also reveal tentative evidence for a positive correlation between the stellar metallicity and the planet-to-star mass ratios of sub-Neptunes, with a confidence level of ∼3.1 σ . In a conservative robustness test that simultaneously excludes hot Neptunes and potentially problematic planets, the statistical significances of both the characteristic mass difference and the mass–metallicity correlation decrease to ∼3.0σ and ∼1.7σ respectively, indicating that larger samples are needed to better constrain these findings. The systematically higher characteristic masses of sub-Neptunes, together with the tentative mass–metallicity trend, suggest that they may represent stalled giant-planet cores whose runaway gas accretion was interrupted or the products of giant impacts.",
+      "authors": [
+        "Di-Chang Chen",
+        "Fei Dai",
+        "Bo Ma",
+        "Shang-Fei Liu",
+        "Cong Yu"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Di-Chang Chen",
+          "institutions": [
+            "Sun Yat-sen University"
+          ],
+          "orcid": "https://orcid.org/0000-0003-0707-3213"
+        },
+        {
+          "name": "Fei Dai",
+          "institutions": [
+            "University of Hawai’i"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8958-0683"
+        },
+        {
+          "name": "Bo Ma",
+          "institutions": [
+            "Sun Yat-sen University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-0378-2023",
+          "name_zh": "马波",
+          "name_source": "https://spa.sysu.edu.cn/zh-hans/teacher/172"
+        },
+        {
+          "name": "Shang-Fei Liu",
+          "institutions": [
+            "Sun Yat-sen University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9442-137X"
+        },
+        {
+          "name": "Cong Yu",
+          "institutions": [
+            "Sun Yat-sen University"
+          ],
+          "orcid": "https://orcid.org/0000-0003-0454-7890",
+          "name_zh": "余聪",
+          "name_source": "https://spa.sysu.edu.cn/en/teacher/2649"
+        }
+      ],
+      "institutions": [
+        "Sun Yat-sen University",
+        "University of Hawai’i"
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://api.crossref.org/works/10.3847%2F2041-8213%2Faecc42",
+      "source": "journal",
+      "journal": "The Astrophysical Journal Letters",
+      "journal_id": "2041-8213",
+      "source_group": "planet",
+      "categories": [],
+      "url": "https://doi.org/10.3847/2041-8213/aecc42",
+      "published": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "publication_date_source": "Crossref publisher metadata",
+      "date_kind": "journal",
+      "first_seen": "2026-12-23T07:12:36.672596+00:00",
+      "updated": "2026-12-23T07:01:38Z",
+      "metadata_source": "https://api.crossref.org/works/10.3847%2F2041-8213%2Faecc42",
+      "relations": {},
+      "metadata_limited": false,
+      "publication_dates": {
+        "published-online": "2026-12-23",
+        "published-print": "2027-01-01"
+      },
+      "topics": [
+        "detection",
+        "evolution"
+      ],
+      "matches": {
+        "detection": [
+          "radial velocity"
+        ],
+        "evolution": [
+          "planet formation"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：radial velocity、planet formation",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 40,
+      "fit_matches": [],
+      "variants": [
+        {
+          "id": "doi:10.3847/2041-8213/aecc42",
+          "source": "journal",
+          "journal": "The Astrophysical Journal Letters",
+          "journal_id": "2041-8213",
+          "title": "The Mass Distributions and Metallicity Dependence of Sub-Neptunes and Super-Earths",
+          "url": "https://doi.org/10.3847/2041-8213/aecc42",
+          "doi": "10.3847/2041-8213/aecc42",
+          "version_id": "doi:10.3847/2041-8213/aecc42",
+          "first_seen": "2026-12-23T07:12:36.672596+00:00",
+          "publication_date": "2026-12-23",
+          "version_date": null,
+          "metadata_source": "https://api.crossref.org/works/10.3847%2F2041-8213%2Faecc42",
+          "affiliation_source": "https://api.crossref.org/works/10.3847%2F2041-8213%2Faecc42"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "journal"
+      ],
+      "journals": [
+        "The Astrophysical Journal Letters"
+      ],
+      "source_groups": [
+        "planet"
+      ],
+      "intake_kind": "recent"
+    },
+    {
       "id": "doi:10.3847/2041-8213/aecd7e",
       "doi": "10.3847/2041-8213/aecd7e",
       "version_id": "doi:10.3847/2041-8213/aecd7e",
       "title": "No Helium Detected in LHS 1140 b from Four JWST NIRISS/SOSS Transits",
-      "abstract": "In the effort to determine which low-mass exoplanets have atmospheres, LHS 1140 b remains one of the most favorable targets. Its large size (5.6 M ⊕ and 1.7 R ⊕ ) and relatively long orbital period (24.7 days) imply an atmosphere may be likely, and notably, recent interior models favor either a hydrogen-dominated “mini-Neptune” or a “water world” over a true terrestrial planet. Another possibility is that it has a helium-rich atmosphere. This hypothesis is supported by recent ground-based observations that detected the metastable helium triplet during transit. These observations indicated there may be current helium escape from the planet’s upper atmosphere, yet the signal was not detected during a subsequent observation, suggesting time-variable escape. Here we present four observations of LHS 1140 b with JWST NIRISS/SOSS, which covers the metastable helium triplet, obtained between 2023 and 2026. These observations span the epoch of the ground-based measurements, and although none were contemporaneous with the ground-based transits, all four are sensitive to helium absorption at the previously reported level. However, we detect no helium absorption in any visit. We reject the best-fit ground-based model at >3 σ in each visit, and find no clear trend in mass-loss with time. Our results demonstrate the reported ground-based detection is an outlier among the current nondetections. At this point, however, planetary variability cannot be excluded if detectable helium absorption occurs in ≲50% of transits. The nature of LHS 1140 b thus remains a mystery until future transmission and emission analyses are complete.",
+      "abstract": "Abstract In the effort to determine which low-mass exoplanets have atmospheres, LHS 1140 b remains one of the most favorable targets. Its large size (5.6 M ⊕ and 1.7 R ⊕ ) and relatively long orbital period (24.7 days) imply an atmosphere may be likely, and notably, recent interior models favor either a hydrogen-dominated “mini-Neptune” or a “water world” over a true terrestrial planet. Another possibility is that it has a helium-rich atmosphere. This hypothesis is supported by recent ground-based observations that detected the metastable helium triplet during transit. These observations indicated there may be current helium escape from the planet’s upper atmosphere, yet the signal was not detected during a subsequent observation, suggesting time-variable escape. Here we present four observations of LHS 1140 b with JWST NIRISS/SOSS, which covers the metastable helium triplet, obtained between 2023 and 2026. These observations span the epoch of the ground-based measurements, and although none were contemporaneous with the ground-based transits, all four are sensitive to helium absorption at the previously reported level. However, we detect no helium absorption in any visit. We reject the best-fit ground-based model at >3 σ in each visit, and find no clear trend in mass-loss with time. Our results demonstrate the reported ground-based detection is an outlier among the current nondetections. At this point, however, planetary variability cannot be excluded if detectable helium absorption occurs in ≲50% of transits. The nature of LHS 1140 b thus remains a mystery until future transmission and emission analyses are complete.",
       "authors": [
         "Katherine A. Bennett",
         "Carlos Gascón",
@@ -56110,7 +57024,7 @@
       "url": "https://doi.org/10.3847/2041-8213/aecd7e",
       "published": "2026-12-22",
       "publication_date": "2026-12-22",
-      "publication_date_source": "https://doi.org/10.3847/2041-8213/aecd7e",
+      "publication_date_source": "Crossref publisher metadata",
       "date_kind": "journal",
       "first_seen": "2026-12-23T02:00:00+00:00",
       "updated": "2026-12-22T11:58:32Z",
@@ -56136,8 +57050,6 @@
         "published-online": "2026-12-22",
         "published-print": "2027-01-01"
       },
-      "abstract_source": "https://doi.org/10.3847/2041-8213/aecd7e",
-      "abstract_source_type": "publisher",
       "topics": [
         "planetary",
         "detection",
@@ -57162,6 +58074,13 @@
       "2612.29439",
       "2612.35361",
       "2612.35518",
+      "2612.36627",
+      "2612.36800",
+      "2612.37078",
+      "2612.37208",
+      "2612.37523",
+      "2612.37650",
+      "2612.37695",
       "doi:10.1029/2025je009191",
       "doi:10.1029/2025je009300",
       "doi:10.1029/2025je009316",
@@ -57272,6 +58191,7 @@
       "doi:10.3847/2041-8213/aeca02",
       "doi:10.3847/2041-8213/aeca46",
       "doi:10.3847/2041-8213/aecb71",
+      "doi:10.3847/2041-8213/aecc42",
       "doi:10.3847/2041-8213/aecd7e",
       "exoplanet-bib:32144",
       "exoplanet-bib:33442",
@@ -57565,7 +58485,15 @@
       "2612.35518": "recent",
       "doi:10.3847/2041-8213/aecd7e": "recent",
       "exoplanet-bib:32144": "recent",
-      "exoplanet-bib:33696": "recent"
+      "exoplanet-bib:33696": "recent",
+      "2612.37695": "recent",
+      "2612.37650": "recent",
+      "2612.37523": "recent",
+      "2612.37208": "recent",
+      "2612.37078": "recent",
+      "2612.36800": "recent",
+      "2612.36627": "recent",
+      "doi:10.3847/2041-8213/aecc42": "recent"
     },
     "policy": {
       "recent_days": 2,
@@ -57576,11 +58504,14 @@
     "last_run": "2026-12-23",
     "mode": "recent",
     "selected": [
-      "2612.35361",
-      "2612.35518",
-      "doi:10.3847/2041-8213/aecd7e",
-      "exoplanet-bib:32144",
-      "exoplanet-bib:33696"
+      "2612.37695",
+      "2612.37650",
+      "2612.37523",
+      "2612.37208",
+      "2612.37078",
+      "2612.36800",
+      "2612.36627",
+      "doi:10.3847/2041-8213/aecc42"
     ],
     "search_errors": []
   },
@@ -57823,7 +58754,7 @@
       "2026-08": {
         "count": 324,
         "status": "ok",
-        "checked_at": "2026-11-24T10:56:20.930155+00:00",
+        "checked_at": "2026-12-23T07:27:27.327467+00:00",
         "through": "2026-08-31",
         "source_url": "https://api.crossref.org/journals/1476-4687/works?filter=from-pub-date%3A2026-08-01%2Cuntil-pub-date%3A2026-08-31%2Ctype%3Ajournal-article&rows=0"
       },
@@ -57888,7 +58819,7 @@
       "2026-08": {
         "count": 154,
         "status": "ok",
-        "checked_at": "2026-11-24T10:56:20.930155+00:00",
+        "checked_at": "2026-12-23T07:27:27.327467+00:00",
         "through": "2026-08-31",
         "source_url": "https://api.crossref.org/journals/1095-9203/works?filter=from-pub-date%3A2026-08-01%2Cuntil-pub-date%3A2026-08-31%2Ctype%3Ajournal-article&rows=0"
       },
@@ -57953,7 +58884,7 @@
       "2026-08": {
         "count": 424,
         "status": "ok",
-        "checked_at": "2026-11-24T10:56:20.930155+00:00",
+        "checked_at": "2026-12-23T07:27:27.327467+00:00",
         "through": "2026-08-31",
         "source_url": "https://api.crossref.org/journals/1091-6490/works?filter=from-pub-date%3A2026-08-01%2Cuntil-pub-date%3A2026-08-31%2Ctype%3Ajournal-article&rows=0"
       },
@@ -58018,7 +58949,7 @@
       "2026-08": {
         "count": 23,
         "status": "ok",
-        "checked_at": "2026-11-24T10:56:20.930155+00:00",
+        "checked_at": "2026-12-23T07:27:27.327467+00:00",
         "through": "2026-08-31",
         "source_url": "https://api.crossref.org/journals/1752-0908/works?filter=from-pub-date%3A2026-08-01%2Cuntil-pub-date%3A2026-08-31%2Ctype%3Ajournal-article&rows=0"
       },
@@ -58083,7 +59014,7 @@
       "2026-08": {
         "count": 24,
         "status": "ok",
-        "checked_at": "2026-11-24T10:56:20.930155+00:00",
+        "checked_at": "2026-12-23T07:27:27.327467+00:00",
         "through": "2026-08-31",
         "source_url": "https://api.crossref.org/journals/2397-3366/works?filter=from-pub-date%3A2026-08-01%2Cuntil-pub-date%3A2026-08-31%2Ctype%3Ajournal-article&rows=0"
       },
@@ -58148,7 +59079,7 @@
       "2026-08": {
         "count": 17,
         "status": "ok",
-        "checked_at": "2026-11-24T10:56:20.930155+00:00",
+        "checked_at": "2026-12-23T07:27:27.327467+00:00",
         "through": "2026-08-31",
         "source_url": "https://api.crossref.org/journals/1758-6798/works?filter=from-pub-date%3A2026-08-01%2Cuntil-pub-date%3A2026-08-31%2Ctype%3Ajournal-article&rows=0"
       },
@@ -58213,7 +59144,7 @@
       "2026-08": {
         "count": 13,
         "status": "ok",
-        "checked_at": "2026-11-24T10:56:20.930155+00:00",
+        "checked_at": "2026-12-23T07:27:27.327467+00:00",
         "through": "2026-08-31",
         "source_url": "https://api.crossref.org/journals/1520-0469/works?filter=from-pub-date%3A2026-08-01%2Cuntil-pub-date%3A2026-08-31%2Ctype%3Ajournal-article&rows=0"
       },
@@ -58278,7 +59209,7 @@
       "2026-08": {
         "count": 79,
         "status": "ok",
-        "checked_at": "2026-11-24T10:56:20.930155+00:00",
+        "checked_at": "2026-12-23T07:27:27.327467+00:00",
         "through": "2026-08-31",
         "source_url": "https://api.crossref.org/journals/1680-7324/works?filter=from-pub-date%3A2026-08-01%2Cuntil-pub-date%3A2026-08-31%2Ctype%3Ajournal-article&rows=0"
       },
@@ -58343,7 +59274,7 @@
       "2026-08": {
         "count": 103,
         "status": "ok",
-        "checked_at": "2026-11-24T10:56:20.930155+00:00",
+        "checked_at": "2026-12-23T07:27:27.327467+00:00",
         "through": "2026-08-31",
         "source_url": "https://api.crossref.org/journals/2169-8996/works?filter=from-pub-date%3A2026-08-01%2Cuntil-pub-date%3A2026-08-31%2Ctype%3Ajournal-article&rows=0"
       },
@@ -58582,9 +59513,9 @@
         "source_url": "https://api.crossref.org/journals/1520-0442/works?filter=from-pub-date%3A2026-07-01%2Cuntil-pub-date%3A2026-07-31%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-08": {
-        "count": 48,
+        "count": 47,
         "status": "ok",
-        "checked_at": "2026-11-24T10:56:20.930155+00:00",
+        "checked_at": "2026-12-23T07:27:27.327467+00:00",
         "through": "2026-08-31",
         "source_url": "https://api.crossref.org/journals/1520-0442/works?filter=from-pub-date%3A2026-08-01%2Cuntil-pub-date%3A2026-08-31%2Ctype%3Ajournal-article&rows=0"
       },
@@ -58649,7 +59580,7 @@
       "2026-08": {
         "count": 52,
         "status": "ok",
-        "checked_at": "2026-11-24T10:56:20.930155+00:00",
+        "checked_at": "2026-12-23T07:27:27.327467+00:00",
         "through": "2026-08-31",
         "source_url": "https://api.crossref.org/journals/1432-0894/works?filter=from-pub-date%3A2026-08-01%2Cuntil-pub-date%3A2026-08-31%2Ctype%3Ajournal-article&rows=0"
       },
@@ -58714,7 +59645,7 @@
       "2026-08": {
         "count": 9,
         "status": "ok",
-        "checked_at": "2026-11-24T10:56:20.930155+00:00",
+        "checked_at": "2026-12-23T07:27:27.327467+00:00",
         "through": "2026-08-31",
         "source_url": "https://api.crossref.org/journals/1814-9332/works?filter=from-pub-date%3A2026-08-01%2Cuntil-pub-date%3A2026-08-31%2Ctype%3Ajournal-article&rows=0"
       },
@@ -58778,10 +59709,12 @@
       },
       "2026-08": {
         "count": 19,
-        "status": "ok",
+        "status": "error",
         "checked_at": "2026-11-24T10:56:20.930155+00:00",
         "through": "2026-08-31",
-        "source_url": "https://api.crossref.org/journals/1477-870X/works?filter=from-pub-date%3A2026-08-01%2Cuntil-pub-date%3A2026-08-31%2Ctype%3Ajournal-article&rows=0"
+        "source_url": "https://api.crossref.org/journals/1477-870X/works?filter=from-pub-date%3A2026-08-01%2Cuntil-pub-date%3A2026-08-31%2Ctype%3Ajournal-article&rows=0",
+        "last_attempt": "2026-12-23T07:27:27.327467+00:00",
+        "error": "TimeoutError"
       },
       "2026-09": {
         "count": 18,
@@ -58844,7 +59777,7 @@
       "2026-08": {
         "count": 12,
         "status": "ok",
-        "checked_at": "2026-11-24T10:56:20.930155+00:00",
+        "checked_at": "2026-12-23T07:27:27.327467+00:00",
         "through": "2026-08-31",
         "source_url": "https://api.crossref.org/journals/1557-8070/works?filter=from-pub-date%3A2026-08-01%2Cuntil-pub-date%3A2026-08-31%2Ctype%3Ajournal-article&rows=0"
       },
@@ -58908,10 +59841,12 @@
       },
       "2026-08": {
         "count": 169,
-        "status": "ok",
+        "status": "error",
         "checked_at": "2026-11-24T10:56:20.930155+00:00",
         "through": "2026-08-31",
-        "source_url": "https://api.crossref.org/journals/1944-8007/works?filter=from-pub-date%3A2026-08-01%2Cuntil-pub-date%3A2026-08-31%2Ctype%3Ajournal-article&rows=0"
+        "source_url": "https://api.crossref.org/journals/1944-8007/works?filter=from-pub-date%3A2026-08-01%2Cuntil-pub-date%3A2026-08-31%2Ctype%3Ajournal-article&rows=0",
+        "last_attempt": "2026-12-23T07:27:27.327467+00:00",
+        "error": "TimeoutError"
       },
       "2026-09": {
         "count": 176,
@@ -58974,7 +59909,7 @@
       "2026-08": {
         "count": 43,
         "status": "ok",
-        "checked_at": "2026-11-24T10:56:20.930155+00:00",
+        "checked_at": "2026-12-23T07:27:27.327467+00:00",
         "through": "2026-08-31",
         "source_url": "https://api.crossref.org/journals/2169-9100/works?filter=from-pub-date%3A2026-08-01%2Cuntil-pub-date%3A2026-08-31%2Ctype%3Ajournal-article&rows=0"
       },
@@ -59039,7 +59974,7 @@
       "2026-08": {
         "count": 332,
         "status": "ok",
-        "checked_at": "2026-11-24T10:56:20.930155+00:00",
+        "checked_at": "2026-12-23T07:27:27.327467+00:00",
         "through": "2026-08-31",
         "source_url": "https://api.crossref.org/journals/1538-4357/works?filter=from-pub-date%3A2026-08-01%2Cuntil-pub-date%3A2026-08-31%2Ctype%3Ajournal-article&rows=0"
       },
@@ -59104,7 +60039,7 @@
       "2026-08": {
         "count": 80,
         "status": "ok",
-        "checked_at": "2026-11-24T10:56:20.930155+00:00",
+        "checked_at": "2026-12-23T07:27:27.327467+00:00",
         "through": "2026-08-31",
         "source_url": "https://api.crossref.org/journals/2041-8213/works?filter=from-pub-date%3A2026-08-01%2Cuntil-pub-date%3A2026-08-31%2Ctype%3Ajournal-article&rows=0"
       },
@@ -59169,7 +60104,7 @@
       "2026-08": {
         "count": 28,
         "status": "ok",
-        "checked_at": "2026-11-24T10:56:20.930155+00:00",
+        "checked_at": "2026-12-23T07:27:27.327467+00:00",
         "through": "2026-08-31",
         "source_url": "https://api.crossref.org/journals/0012-821X/works?filter=from-pub-date%3A2026-08-01%2Cuntil-pub-date%3A2026-08-31%2Ctype%3Ajournal-article&rows=0"
       },
@@ -59203,16 +60138,24 @@
       }
     }
   },
-  "record_count": 4494,
+  "record_count": 4591,
   "merged_count": 52,
   "daily_brief": {
     "date": "2026-12-23",
-    "built_at": "2026-12-23T02:17:24.295423+00:00",
+    "built_at": "2026-12-23T07:45:31.795308+00:00",
     "review_basis": "Automated rule screening; reading review is recorded separately.",
-    "new_count": 4,
+    "new_count": 12,
     "recent_ids": [
+      "2612.37695",
+      "2612.37650",
+      "2612.37523",
+      "2612.37208",
+      "2612.37078",
+      "2612.36800",
+      "2612.36627",
       "2612.35361",
       "2612.35518",
+      "doi:10.3847/2041-8213/aecc42",
       "doi:10.3847/2041-8213/aecd7e",
       "exoplanet-bib:32144"
     ],
@@ -59220,7 +60163,15 @@
     "updated_ids": [],
     "source_issues": [
       {
-        "name": "journal:1091-6490",
+        "name": "journal:1095-9203",
+        "status": "error"
+      },
+      {
+        "name": "journal:1477-870X",
+        "status": "error"
+      },
+      {
+        "name": "journal:1538-4357",
         "status": "error"
       }
     ]
