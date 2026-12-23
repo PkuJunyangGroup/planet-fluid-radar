@@ -1,20 +1,314 @@
 {
-  "generated_at": "2026-12-22T15:30:55.560505+08:00",
+  "generated_at": "2026-12-23T10:10:14.750789+08:00",
   "sources": {
     "exoplanet.eu": {
       "name": "Exoplanet.eu bibliography",
       "url": "https://exoplanet.eu/bibliography/all/",
       "status": "ok",
-      "last_attempt": "2026-12-22T15:30:55.560505+08:00",
-      "last_success": "2026-12-22T15:30:55.560505+08:00",
+      "last_attempt": "2026-12-23T10:10:14.750789+08:00",
+      "last_success": "2026-12-23T10:10:14.750789+08:00",
       "coverage_since": "2026-09-25",
-      "pages_checked": 2,
-      "fetched": 4,
-      "retained": 0,
+      "pages_checked": 3,
+      "fetched": 30,
+      "retained": 4,
       "method": "daily incremental bibliography page scan; candidate-only"
     }
   },
   "papers": [
+    {
+      "id": "exoplanet-bib:32144",
+      "version_id": "exoplanet-bib:32144",
+      "exoplanet_id": "32144",
+      "title": "GJ 523b is a Massive, 170 Myr-old Mega-Earth, Likely on a Polar Orbit",
+      "abstract": "We use WIYN/NEID radial velocity measurements to confirm the planetary nature and measure the mass of the TESS transiting exoplanet candidate around the mid-K dwarf GJ 523 ( V = 9.23; K = 6.525). We find that GJ 523 b is on a 17.75 day orbit and has a radius of 2.56 ± 0.14 R ⊕ , a mass of 23.5 ± 3.3 M ⊕ , and a zero-albedo equilibrium temperature of 540 K. GJ 523 b’s high bulk density of 7.7 ± 1.8 g cm −3 and position on a mass–radius diagram implies a surprisingly low atmospheric mass fraction despite its relatively large mass. Additionally, we determine that the system has an age of 219 ± 81 Myr through a gyrochronological analysis of GJ 523 and its comoving companions. We also use the spectral-energy-distribution-derived stellar radius, the photometric rotation period, and the spectroscopic v sin i ⋆ to derive a stellar inclination of 19.0° ± 5.5°, implying that GJ 523 b has a minimum orbital obliquity of 70.0° ± 5.5°. GJ 523 b’s high mass, apparent lack of a gas envelope, young age, and high orbital obliquity present a challenge to typical planet formation pathways, and at the moment there are not enough data on the system to definitively determine how GJ 523 b formed. Finally, we present a new observational classification for ultradense, sub-Neptune-sized exoplanets similar to GJ 523 b: the mega-Earths, planets with 2.1 ≤ R p ≤ 4 R ⊕ and ρ p ≥ 5.5 g cm −3 .",
+      "authors": [],
+      "source": "exoplanet.eu",
+      "source_group": "exoplanet bibliography",
+      "journal": "",
+      "url": "http://dx.doi.org/10.3847/1538-3881/aec6a3 ",
+      "doi": "10.3847/1538-3881/aec6a3",
+      "publication_date": "2027",
+      "published": "2027",
+      "publication_date_source": "Exoplanet.eu bibliography",
+      "date_kind": "bibliography",
+      "first_seen": "2026-12-23T02:00:00+00:00",
+      "updated": "2026-12-22",
+      "metadata_source": "https://exoplanet.eu/bibliography/all/#publication_32144",
+      "affiliation_status": "unavailable",
+      "metadata_limited": false,
+      "categories": [],
+      "exoplanet_update_date": "2026-12-22",
+      "relations": {
+        "preprint": [
+          {
+            "id": "https://arxiv.org/abs/2603.24682"
+          }
+        ]
+      },
+      "arxiv_id": "2603.24682",
+      "topics": [
+        "planetary",
+        "evolution",
+        "orbital",
+        "detection"
+      ],
+      "matches": {},
+      "status": "candidate",
+      "reason": "Very high bulk density and minimum obliquity constrain planet evolution. Revised age 219 ± 81 Myr from formal version, not 170 Myr in bibliography title.",
+      "tags": [],
+      "method": "manual",
+      "fit_score": 0,
+      "fit_matches": [],
+      "author_affiliations": [
+        {
+          "name": "Maxwell A. Kroft",
+          "institutions": [
+            "University of Wisconsin–Madison"
+          ],
+          "orcid": "https://orcid.org/0009-0002-2757-4138"
+        },
+        {
+          "name": "Thomas G. Beatty",
+          "institutions": [
+            "University of Wisconsin–Madison"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9539-4203"
+        },
+        {
+          "name": "Joseph M. Salzer",
+          "institutions": [
+            "University of Wisconsin–Madison"
+          ],
+          "orcid": "https://orcid.org/0009-0009-4165-9606"
+        },
+        {
+          "name": "Claire Zwicker",
+          "institutions": [
+            "University of Wisconsin–Madison"
+          ],
+          "orcid": "https://orcid.org/0000-0003-3695-2655"
+        },
+        {
+          "name": "Anastasia Triantafillides",
+          "institutions": [
+            "University of Wisconsin–Madison"
+          ],
+          "orcid": "https://orcid.org/0000-0002-3034-8505"
+        },
+        {
+          "name": "Juliette Becker",
+          "institutions": [
+            "University of Wisconsin–Madison"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7733-4522"
+        },
+        {
+          "name": "Melinda Soares-Furtado",
+          "institutions": [
+            "University of Wisconsin–Madison",
+            "University of Wisconsin-Madison"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7493-7419"
+        },
+        {
+          "name": "Jessi Cisewski-Kehe",
+          "institutions": [
+            "University of Wisconsin–Madison"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9656-2272"
+        },
+        {
+          "name": "Jack J. Lissauer",
+          "institutions": [
+            "NASA Ames Research Center"
+          ],
+          "orcid": "https://orcid.org/0000-0001-6513-1659"
+        },
+        {
+          "name": "Tara Fetherolf",
+          "institutions": [
+            "University of California"
+          ],
+          "orcid": "https://orcid.org/0000-0002-3551-279X"
+        },
+        {
+          "name": "Tayt S. Armitage",
+          "institutions": [
+            "University of Wisconsin–Madison"
+          ],
+          "orcid": "https://orcid.org/0000-0003-3190-8890"
+        },
+        {
+          "name": "Joseph R. Livesey",
+          "institutions": [
+            "University of Wisconsin–Madison"
+          ],
+          "orcid": "https://orcid.org/0000-0003-3888-3753"
+        },
+        {
+          "name": "Ritvik Sai Narayan",
+          "institutions": [
+            "University of Wisconsin–Madison"
+          ],
+          "orcid": "https://orcid.org/0009-0007-0488-5685"
+        },
+        {
+          "name": "Susanna Widicus Weaver",
+          "institutions": [
+            "University of Wisconsin–Madison"
+          ],
+          "orcid": "https://orcid.org/0000-0001-6015-3429"
+        },
+        {
+          "name": "Ke Zhang",
+          "institutions": [
+            "University of Wisconsin–Madison"
+          ],
+          "orcid": "https://orcid.org/0000-0002-0661-7517"
+        },
+        {
+          "name": "Allyson Bieryla",
+          "institutions": [
+            "Center for Astrophysics ∣ Harvard & Smithsonian"
+          ],
+          "orcid": "https://orcid.org/0000-0001-6637-5401"
+        },
+        {
+          "name": "David R. Ciardi",
+          "institutions": [
+            "NASA Exoplanet Science Institute-Caltech/IPAC"
+          ],
+          "orcid": "https://orcid.org/0000-0002-5741-3047"
+        },
+        {
+          "name": "Catherine A. Clark",
+          "institutions": [
+            "NASA Exoplanet Science Institute-Caltech/IPAC"
+          ],
+          "orcid": "https://orcid.org/0000-0002-2361-5812"
+        },
+        {
+          "name": "Miranda Felsmann",
+          "institutions": [
+            "NASA Exoplanet Science Institute-Caltech/IPAC",
+            "Smith College"
+          ],
+          "orcid": "https://orcid.org/0009-0002-3987-5798"
+        },
+        {
+          "name": "Rachel B. Fernandes",
+          "institutions": [
+            "The Pennsylvania State University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-3853-7327"
+        },
+        {
+          "name": "Steve B. Howell",
+          "institutions": [
+            "NASA Ames Research Center"
+          ],
+          "orcid": "https://orcid.org/0000-0002-2532-2853"
+        },
+        {
+          "name": "Michael B. Lund",
+          "institutions": [
+            "NASA Exoplanet Science Institute-Caltech/IPAC"
+          ],
+          "orcid": "https://orcid.org/0000-0003-2527-1598"
+        }
+      ],
+      "institutions": [
+        "University of Wisconsin–Madison",
+        "University of Wisconsin-Madison",
+        "NASA Ames Research Center",
+        "University of California",
+        "Center for Astrophysics ∣ Harvard & Smithsonian",
+        "NASA Exoplanet Science Institute-Caltech/IPAC",
+        "Smith College",
+        "The Pennsylvania State University"
+      ],
+      "affiliation_source": "https://api.crossref.org/works/10.3847%2F1538-3881%2Faec6a3",
+      "publication_dates": {
+        "published-online": "2026-12-22",
+        "published-print": "2027-01-01"
+      },
+      "abstract_source": "https://doi.org/10.3847/1538-3881/aec6a3",
+      "abstract_source_type": "publisher_abstract"
+    },
+    {
+      "id": "exoplanet-bib:33696",
+      "version_id": "exoplanet-bib:33696",
+      "exoplanet_id": "33696",
+      "title": "Proposed optimal targets for a Lazuli ExtraSolar Coronagraph reflected starlight exoplanet campaign",
+      "abstract": "Direct detection and characterization of exoplanet atmospheres via reflected starlight enables probes of the composition of mature exoplanet systems (since flux is decoupled from age) at closer separations than via thermal emission (due to observations in visible wavelengths), and even probes of biosignatures. New and upcoming ground- and space-based platforms are enabling these observations for the first time. Recently, the 3 m Lazuli Space Telescope, from the Eric and Wendy Schmidt Observatory System, was announced, which will be equipped with the ExtraSolar Coronagraph (ESC) designed for reflected light gas giant exoplanet observations in visible wavelengths. In this paper, we present 27 known giant exoplanets that could make up an optimal first target list for these observations. This target list spans ages and temperatures of planets not probed before by direct imaging, but some of which will also be accessible to the Nancy Grace Roman Coronagraph Instrument and the ELT-METIS thermal imager, providing comprehensive atmosphere characterization and synergies. We discuss the science enabled by ESC observations of this target list and enhancements provided by future astrometric and radial velocity measurements.",
+      "authors": [
+        "PEARCE L.",
+        "DOUGLAS E."
+      ],
+      "source": "exoplanet.eu",
+      "source_group": "exoplanet bibliography",
+      "journal": "Astron. J.",
+      "url": "http://dx.doi.org/10.3847/1538-3881/aec95e ",
+      "doi": "10.3847/1538-3881/aec95e",
+      "publication_date": "2027",
+      "published": "2027",
+      "publication_date_source": "Exoplanet.eu bibliography",
+      "date_kind": "bibliography",
+      "first_seen": "2026-12-23T02:00:00+00:00",
+      "updated": "2026-12-22",
+      "metadata_source": "https://exoplanet.eu/bibliography/all/#publication_33696",
+      "affiliation_status": "unavailable",
+      "metadata_limited": false,
+      "categories": [],
+      "exoplanet_update_date": "2026-12-22",
+      "relations": {
+        "preprint": [
+          {
+            "id": "https://arxiv.org/abs/2610.31286"
+          }
+        ]
+      },
+      "arxiv_id": "2610.31286",
+      "topics": [
+        "planetary",
+        "detection",
+        "models"
+      ],
+      "matches": {},
+      "status": "candidate",
+      "reason": "Concrete observing target selection of 27 already known giant planets for reflected light, not a realized observation.",
+      "tags": [],
+      "method": "manual",
+      "fit_score": 0,
+      "fit_matches": [],
+      "author_affiliations": [
+        {
+          "name": "Logan A. Pearce",
+          "institutions": [
+            "University of Michigan"
+          ],
+          "orcid": "https://orcid.org/0000-0003-3904-7378"
+        },
+        {
+          "name": "Ewan S. Douglas",
+          "institutions": [
+            "University of Arizona"
+          ],
+          "orcid": "https://orcid.org/0000-0002-0813-4308"
+        }
+      ],
+      "institutions": [
+        "University of Michigan",
+        "University of Arizona"
+      ],
+      "affiliation_source": "https://api.crossref.org/works/10.3847%2F1538-3881%2Faec95e",
+      "publication_dates": {
+        "published-online": "2026-12-22",
+        "published-print": "2027-01-01"
+      },
+      "abstract_source": "https://doi.org/10.3847/1538-3881/aec95e",
+      "abstract_source_type": "publisher_abstract"
+    },
     {
       "id": "exoplanet-bib:33109",
       "version_id": "exoplanet-bib:33109",
@@ -278,32 +572,24 @@
       "version_id": "exoplanet-bib:33442",
       "exoplanet_id": "33442",
       "title": "On the Existence of a Third Planet and an Apsidal Resonance Chain in the Kepler-396 System through TESS Data",
-      "abstract": "The possible existence of a third planet in the Kepler-396 system has been previously proposed. Given that the planetary mass is poorly constrained and the orbit could be either interior or exterior to planet Kepler-396 c, that proposal is not well known in the community. In order to address this and further investigate the Kepler-396 system’s configuration, new TESS data are employed to form a long baseline of transit timing. Using the pixel-level decorrelation technique, the midtransit times are determined. Through the long-baseline transit-timing-variation technique, we perform a comprehensive exploration of the parameter space of the third planet. Two best-fit solutions, derived from different priors on orbital inclinations, have led to reduced chi-square values of 2.24 and 2.34, respectively, compared to 12.97 for the two-planet model. This result strongly suggests the existence of the third planet, i.e., Kepler-396 d. Based on these two best-fit solutions, the masses of Kepler-396 b, c, and d are updated to be around 9, 4, 4 M⊕, and the corresponding orbital periods are 43, 89, 144 days, respectively. With these updated masses, Kepler-396 b is on the border between rocky and volatile-rich, Kepler-396 c is confirmed to be a volatile-rich superpuff planet, and both planets lie in the Neptune savanna. Dynamical simulations with three planets are performed, showing that they are stable for a timescale of 10⁶ yr. The examination of resonant angles leads to the conclusion that planets Kepler-396 b, c, d form a three-body apsidal resonance chain.",
-      "authors": [
-        "Li-Chin Yeh",
-        "Ing-Guey Jiang",
-        "Prangsutip Cherdwongsung",
-        "D. Bisht",
-        "Shraddha Biswas",
-        "Kaviya Parthasarathy",
-        "Hsin-Min Liu"
-      ],
+      "abstract": "",
+      "authors": [],
       "source": "exoplanet.eu",
       "source_group": "exoplanet bibliography",
-      "journal": "The Astronomical Journal",
-      "url": "https://doi.org/10.3847/1538-3881/aebf78",
+      "journal": "",
+      "url": "http://dx.doi.org/10.3847/1538-3881/aebf78 ",
       "doi": "10.3847/1538-3881/aebf78",
-      "publication_date": "2026-12-11",
-      "published": "2026-12-11",
-      "publication_date_source": "https://iopscience.iop.org/article/10.3847/1538-3881/aebf78",
+      "publication_date": "2027",
+      "published": "2027",
+      "publication_date_source": "Exoplanet.eu bibliography",
       "date_kind": "bibliography",
       "first_seen": "2026-12-12T02:07:16.744673+00:00",
-      "updated": "2026-12-11",
+      "updated": "2026-12-22",
       "metadata_source": "https://exoplanet.eu/bibliography/all/#publication_33442",
-      "affiliation_status": "verified",
-      "metadata_limited": false,
+      "affiliation_status": "unavailable",
+      "metadata_limited": true,
       "categories": [],
-      "exoplanet_update_date": "2026-12-11",
+      "exoplanet_update_date": "2026-12-22",
       "relations": {
         "preprint": [
           {
@@ -312,12 +598,15 @@
         ]
       },
       "arxiv_id": "2611.17667",
-      "topics": [],
+      "topics": [
+        "orbital",
+        "detection"
+      ],
       "matches": {},
-      "status": "unmatched",
-      "reason": "拓展阅读",
+      "status": "candidate",
+      "reason": "Original publisher abstract reviewed: long-baseline TTV and dynamical stability/resonant-angle analysis test a third planet and apsidal resonance in Kepler-396; existing allowed bibliography source with explicit preprint link.",
       "tags": [],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 0,
       "fit_matches": [],
       "abstract_source": "https://iopscience.iop.org/article/10.3847/1538-3881/aebf78",
@@ -1881,19 +2170,19 @@
       "source": "exoplanet.eu",
       "source_group": "exoplanet bibliography",
       "journal": "Astron. & Astrophys.",
-      "url": "https://doi.org/10.48550/arXiv.2611.07060",
-      "doi": null,
+      "url": "https://doi.org/10.1051/0004-6361/202558544 ",
+      "doi": "10.1051/0004-6361/202558544",
       "publication_date": "2026",
       "published": "2026",
       "publication_date_source": "Exoplanet.eu bibliography",
       "date_kind": "bibliography",
       "first_seen": "2026-11-07T15:05:57.164260+08:00",
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "metadata_source": "https://exoplanet.eu/bibliography/all/#publication_33389",
       "affiliation_status": "unavailable",
       "metadata_limited": true,
       "categories": [],
-      "exoplanet_update_date": "2026-11-06",
+      "exoplanet_update_date": "2026-12-22",
       "relations": {
         "preprint": [
           {
@@ -4296,346 +4585,6 @@
         "行星轨道与演化",
         "系外行星观测表征"
       ]
-    },
-    {
-      "id": "exoplanet-bib:32144",
-      "version_id": "exoplanet-bib:32144",
-      "exoplanet_id": "32144",
-      "title": "GJ 523 b is a Massive, 220 Myr–old Mega-Earth, Likely on a Polar Orbit",
-      "abstract": "We use WIYN/NEID radial velocity measurements to confirm the planetary nature and measure the mass of the TESS transiting exoplanet candidate around the mid-K dwarf GJ 523 ( V = 9.23; K = 6.525). We find that GJ 523 b is on a 17.75 day orbit and has a radius of 2.56 ± 0.14 R ⊕ , a mass of 23.5 ± 3.3 M ⊕ , and a zero-albedo equilibrium temperature of 540 K. GJ 523 b’s high bulk density of 7.7 ± 1.8 g cm −3 and position on a mass–radius diagram implies a surprisingly low atmospheric mass fraction despite its relatively large mass. Additionally, we determine that the system has an age of 219 ± 81 Myr through a gyrochronological analysis of GJ 523 and its comoving companions. We also use the spectral-energy-distribution-derived stellar radius, the photometric rotation period, and the spectroscopic v sin i ⋆ to derive a stellar inclination of 19.0° ± 5.5°, implying that GJ 523 b has a minimum orbital obliquity of 70.0° ± 5.5°. GJ 523 b’s high mass, apparent lack of a gas envelope, young age, and high orbital obliquity present a challenge to typical planet formation pathways, and at the moment there are not enough data on the system to definitively determine how GJ 523 b formed. Finally, we present a new observational classification for ultradense, sub-Neptune-sized exoplanets similar to GJ 523 b: the mega-Earths, planets with 2.1 ≤ R p ≤ 4 R ⊕ and ρ p ≥ 5.5 g cm −3 .",
-      "authors": [
-        "Maxwell A. Kroft",
-        "Thomas G. Beatty",
-        "Joseph M. Salzer",
-        "Claire Zwicker",
-        "Anastasia Triantafillides",
-        "Juliette Becker",
-        "Melinda Soares-Furtado",
-        "Jessi Cisewski-Kehe",
-        "Jack J. Lissauer",
-        "Tara Fetherolf",
-        "Tayt S. Armitage",
-        "Joseph R. Livesey",
-        "Ritvik Sai Narayan",
-        "Susanna Widicus Weaver",
-        "Ke Zhang",
-        "Allyson Bieryla",
-        "David R. Ciardi",
-        "Catherine A. Clark",
-        "Miranda Felsmann",
-        "Rachel B. Fernandes",
-        "Steve B. Howell",
-        "Michael B. Lund"
-      ],
-      "source": "exoplanet.eu",
-      "source_group": "exoplanet bibliography",
-      "journal": "The Astronomical Journal",
-      "url": "https://doi.org/10.3847/1538-3881/aec6a3",
-      "doi": "10.3847/1538-3881/aec6a3",
-      "publication_date": "2026-12-22",
-      "published": "2026-12-22",
-      "publication_date_source": "https://api.crossref.org/works/10.3847%2F1538-3881%2Faec6a3",
-      "date_kind": "bibliography",
-      "first_seen": "2026-12-23T02:00:00+00:00",
-      "updated": "2026-12-22",
-      "metadata_source": "https://exoplanet.eu/bibliography/all/#publication_32144",
-      "affiliation_status": "verified",
-      "metadata_limited": false,
-      "categories": [],
-      "exoplanet_update_date": "2026-12-22",
-      "relations": {
-        "preprint": [
-          {
-            "id": "https://arxiv.org/abs/2603.24682"
-          }
-        ]
-      },
-      "arxiv_id": "2603.24682",
-      "topics": [
-        "planetary",
-        "evolution",
-        "orbital",
-        "detection"
-      ],
-      "matches": {
-        "planetary": [
-          "sub neptune"
-        ],
-        "detection": [
-          "radial velocity"
-        ],
-        "evolution": [
-          "planet formation"
-        ]
-      },
-      "status": "candidate",
-      "reason": "Very high bulk density and minimum obliquity constrain planet evolution. Revised age 219 ± 81 Myr from formal version, not 170 Myr in bibliography title.",
-      "tags": [
-        "云与辐射 · Clouds & radiation"
-      ],
-      "method": "manual",
-      "fit_score": 51,
-      "fit_matches": [],
-      "author_affiliations": [
-        {
-          "name": "Maxwell A. Kroft",
-          "institutions": [
-            "University of Wisconsin–Madison"
-          ],
-          "orcid": "https://orcid.org/0009-0002-2757-4138"
-        },
-        {
-          "name": "Thomas G. Beatty",
-          "institutions": [
-            "University of Wisconsin–Madison"
-          ],
-          "orcid": "https://orcid.org/0000-0002-9539-4203"
-        },
-        {
-          "name": "Joseph M. Salzer",
-          "institutions": [
-            "University of Wisconsin–Madison"
-          ],
-          "orcid": "https://orcid.org/0009-0009-4165-9606"
-        },
-        {
-          "name": "Claire Zwicker",
-          "institutions": [
-            "University of Wisconsin–Madison"
-          ],
-          "orcid": "https://orcid.org/0000-0003-3695-2655"
-        },
-        {
-          "name": "Anastasia Triantafillides",
-          "institutions": [
-            "University of Wisconsin–Madison"
-          ],
-          "orcid": "https://orcid.org/0000-0002-3034-8505"
-        },
-        {
-          "name": "Juliette Becker",
-          "institutions": [
-            "University of Wisconsin–Madison"
-          ],
-          "orcid": "https://orcid.org/0000-0002-7733-4522"
-        },
-        {
-          "name": "Melinda Soares-Furtado",
-          "institutions": [
-            "University of Wisconsin–Madison",
-            "University of Wisconsin-Madison"
-          ],
-          "orcid": "https://orcid.org/0000-0001-7493-7419"
-        },
-        {
-          "name": "Jessi Cisewski-Kehe",
-          "institutions": [
-            "University of Wisconsin–Madison"
-          ],
-          "orcid": "https://orcid.org/0000-0002-9656-2272"
-        },
-        {
-          "name": "Jack J. Lissauer",
-          "institutions": [
-            "NASA Ames Research Center"
-          ],
-          "orcid": "https://orcid.org/0000-0001-6513-1659"
-        },
-        {
-          "name": "Tara Fetherolf",
-          "institutions": [
-            "University of California"
-          ],
-          "orcid": "https://orcid.org/0000-0002-3551-279X"
-        },
-        {
-          "name": "Tayt S. Armitage",
-          "institutions": [
-            "University of Wisconsin–Madison"
-          ],
-          "orcid": "https://orcid.org/0000-0003-3190-8890"
-        },
-        {
-          "name": "Joseph R. Livesey",
-          "institutions": [
-            "University of Wisconsin–Madison"
-          ],
-          "orcid": "https://orcid.org/0000-0003-3888-3753"
-        },
-        {
-          "name": "Ritvik Sai Narayan",
-          "institutions": [
-            "University of Wisconsin–Madison"
-          ],
-          "orcid": "https://orcid.org/0009-0007-0488-5685"
-        },
-        {
-          "name": "Susanna Widicus Weaver",
-          "institutions": [
-            "University of Wisconsin–Madison"
-          ],
-          "orcid": "https://orcid.org/0000-0001-6015-3429"
-        },
-        {
-          "name": "Ke Zhang",
-          "institutions": [
-            "University of Wisconsin–Madison"
-          ],
-          "orcid": "https://orcid.org/0000-0002-0661-7517"
-        },
-        {
-          "name": "Allyson Bieryla",
-          "institutions": [
-            "Center for Astrophysics ∣ Harvard & Smithsonian"
-          ],
-          "orcid": "https://orcid.org/0000-0001-6637-5401"
-        },
-        {
-          "name": "David R. Ciardi",
-          "institutions": [
-            "NASA Exoplanet Science Institute-Caltech/IPAC"
-          ],
-          "orcid": "https://orcid.org/0000-0002-5741-3047"
-        },
-        {
-          "name": "Catherine A. Clark",
-          "institutions": [
-            "NASA Exoplanet Science Institute-Caltech/IPAC"
-          ],
-          "orcid": "https://orcid.org/0000-0002-2361-5812"
-        },
-        {
-          "name": "Miranda Felsmann",
-          "institutions": [
-            "NASA Exoplanet Science Institute-Caltech/IPAC",
-            "Smith College"
-          ],
-          "orcid": "https://orcid.org/0009-0002-3987-5798"
-        },
-        {
-          "name": "Rachel B. Fernandes",
-          "institutions": [
-            "The Pennsylvania State University"
-          ],
-          "orcid": "https://orcid.org/0000-0002-3853-7327"
-        },
-        {
-          "name": "Steve B. Howell",
-          "institutions": [
-            "NASA Ames Research Center"
-          ],
-          "orcid": "https://orcid.org/0000-0002-2532-2853"
-        },
-        {
-          "name": "Michael B. Lund",
-          "institutions": [
-            "NASA Exoplanet Science Institute-Caltech/IPAC"
-          ],
-          "orcid": "https://orcid.org/0000-0003-2527-1598"
-        }
-      ],
-      "institutions": [
-        "University of Wisconsin–Madison",
-        "University of Wisconsin-Madison",
-        "NASA Ames Research Center",
-        "University of California",
-        "Center for Astrophysics ∣ Harvard & Smithsonian",
-        "NASA Exoplanet Science Institute-Caltech/IPAC",
-        "Smith College",
-        "The Pennsylvania State University"
-      ],
-      "affiliation_source": "https://api.crossref.org/works/10.3847%2F1538-3881%2Faec6a3",
-      "publication_dates": {
-        "published-online": "2026-12-22",
-        "published-print": "2027-01-01"
-      },
-      "abstract_source": "https://doi.org/10.3847/1538-3881/aec6a3",
-      "abstract_source_type": "publisher_abstract"
-    },
-    {
-      "id": "exoplanet-bib:33696",
-      "version_id": "exoplanet-bib:33696",
-      "exoplanet_id": "33696",
-      "title": "Proposed Optimal Targets for a Lazuli ExtraSolar Coronagraph Reflected Starlight Exoplanet Campaign",
-      "abstract": "Direct detection and characterization of exoplanet atmospheres via reflected starlight enables probes of the composition of mature exoplanet systems (since flux is decoupled from age) at closer separations than via thermal emission (due to observations in visible wavelengths), and even probes of biosignatures. New and upcoming ground- and space-based platforms are enabling these observations for the first time. Recently, the 3 m Lazuli Space Telescope, from the Eric and Wendy Schmidt Observatory System, was announced, which will be equipped with the ExtraSolar Coronagraph (ESC) designed for reflected light gas giant exoplanet observations in visible wavelengths. In this paper, we present 27 known giant exoplanets that could make up an optimal first target list for these observations. This target list spans ages and temperatures of planets not probed before by direct imaging, but some of which will also be accessible to the Nancy Grace Roman Coronagraph Instrument and the ELT-METIS thermal imager, providing comprehensive atmosphere characterization and synergies. We discuss the science enabled by ESC observations of this target list and enhancements provided by future astrometric and radial velocity measurements.",
-      "authors": [
-        "Logan A. Pearce",
-        "Ewan S. Douglas"
-      ],
-      "source": "exoplanet.eu",
-      "source_group": "exoplanet bibliography",
-      "journal": "The Astronomical Journal",
-      "url": "https://doi.org/10.3847/1538-3881/aec95e",
-      "doi": "10.3847/1538-3881/aec95e",
-      "publication_date": "2026-12-22",
-      "published": "2026-12-22",
-      "publication_date_source": "https://api.crossref.org/works/10.3847%2F1538-3881%2Faec95e",
-      "date_kind": "bibliography",
-      "first_seen": "2026-12-23T02:00:00+00:00",
-      "updated": "2026-12-22",
-      "metadata_source": "https://exoplanet.eu/bibliography/all/#publication_33696",
-      "affiliation_status": "verified",
-      "metadata_limited": false,
-      "categories": [],
-      "exoplanet_update_date": "2026-12-22",
-      "relations": {
-        "preprint": [
-          {
-            "id": "https://arxiv.org/abs/2610.31286"
-          }
-        ]
-      },
-      "arxiv_id": "2610.31286",
-      "topics": [
-        "planetary",
-        "detection",
-        "models"
-      ],
-      "matches": {
-        "planetary": [
-          "exoplanet atmosphere"
-        ],
-        "detection": [
-          "radial velocity",
-          "biosignature",
-          "direct imaging"
-        ]
-      },
-      "status": "candidate",
-      "reason": "Concrete observing target selection of 27 already known giant planets for reflected light, not a realized observation.",
-      "tags": [],
-      "method": "manual",
-      "fit_score": 56,
-      "fit_matches": [
-        "行星大气与辐射"
-      ],
-      "author_affiliations": [
-        {
-          "name": "Logan A. Pearce",
-          "institutions": [
-            "University of Michigan"
-          ],
-          "orcid": "https://orcid.org/0000-0003-3904-7378"
-        },
-        {
-          "name": "Ewan S. Douglas",
-          "institutions": [
-            "University of Arizona"
-          ],
-          "orcid": "https://orcid.org/0000-0002-0813-4308"
-        }
-      ],
-      "institutions": [
-        "University of Michigan",
-        "University of Arizona"
-      ],
-      "affiliation_source": "https://api.crossref.org/works/10.3847%2F1538-3881%2Faec95e",
-      "publication_dates": {
-        "published-online": "2026-12-22",
-        "published-print": "2027-01-01"
-      },
-      "abstract_source": "https://doi.org/10.3847/1538-3881/aec95e",
-      "abstract_source_type": "publisher_abstract"
     }
   ]
 }
