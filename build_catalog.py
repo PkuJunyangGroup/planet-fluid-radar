@@ -174,6 +174,11 @@ def merge_arxiv_recoveries(records, recoveries, config):
   merged=copy.deepcopy(p if recovery_newer else official)
   merged['first_seen']=min(official['first_seen'],p['first_seen'])
   if official.get('version_id')==p['version_id']:
+   # A verified version-specific author PDF can restore a malformed API
+   # abstract (e.g. stripped punctuation/words); do not affect newer versions.
+   if p.get('abstract_source_type')=='author_pdf' and p.get('abstract_source')=='https://arxiv.org/pdf/'+p['version_id']+'#page=1' and p.get('abstract'):
+    for field in ('abstract','abstract_source','abstract_source_type'):
+     merged[field]=p[field]
    for field in ('abstract','abstract_source','institutions','author_affiliations','affiliation_status','affiliation_source'):
     if not official.get(field) or (field.startswith('affiliation_') and not official.get('author_affiliations')):
      if field in p:merged[field]=copy.deepcopy(p[field])

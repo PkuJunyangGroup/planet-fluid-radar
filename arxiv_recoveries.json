@@ -761,5 +761,628 @@
     "method": "manual",
     "fit_score": 0,
     "fit_matches": []
+  },
+  {
+    "id": "2612.36800",
+    "version_id": "2612.36800v1",
+    "title": "How Precisely Must We Observe to Use Haze as an Atmospheric Diagnostic",
+    "abstract": "Photochemical hazes are expected to be widespread in terrestrial exoplanet atmospheres and can strongly influence their observability. However, the wavelength-dependent optical behavior of such particles remains poorly mapped across terrestrial-relevant atmospheric regimes, limiting the interpretation of observed spectra. Here we derive the optical constants of haze analogues formed in H2O- and N2-dominated secondary atmospheres and implement them into forward models to quantify their effects on transit spectra. Benchmarking them against independent laboratory datasets shows that within a given compositional regime, haze spectra share similar features and produce comparable muting patterns, with differences in overall extinction level and fine structure. Haze particles produced in different atmospheric compositional regimes have more distinct optical constants, therefore affecting relevant spectra differently and potentially providing diagnostic features. This gas-haze-spectrum coupling therefore provides both an opportunity and a caution: it can help discriminate atmospheric scenarios, but it also introduces misinterpretation when physically relevant haze properties are not implemented. We then use JWST spectra of TRAPPIST-1e as an observational benchmark and conducted controlled synthetic experiments based on a reference spectrum with known atmospheric and haze properties. Although current observations of terrestrial exoplanets lack the precision to distinguish these scenarios, our synthetic experiments show that compositionally distinct atmosphere–haze scenarios become distinguishable at observational uncertainties below approximately 24 ppm when a wavelength-independent offset is allowed, and 31 ppm when it is not. Thus, with sufficiently precise observations and chemically consistent atmosphere-haze models, haze optical properties can provide diagnostic constraints on terrestrial exoplanet atmospheric composition.",
+    "published": "2026-12-22T11:12:11Z",
+    "updated": "2026-12-22T11:12:11Z",
+    "authors": [
+      "Haixin Li",
+      "Chao He",
+      "Sai Wang",
+      "Zhengbo Yang",
+      "Yingjian Wang",
+      "Xiao'ou Luo",
+      "Yu Liu",
+      "Sarah E. Moran",
+      "Cara Pesciotta",
+      "Sarah M. Hörst",
+      "Véronique Vuitton"
+    ],
+    "doi": "",
+    "categories": [
+      "astro-ph.EP"
+    ],
+    "url": "https://arxiv.org/abs/2612.36800",
+    "pdf": "https://arxiv.org/pdf/2612.36800v1",
+    "source": "arXiv",
+    "first_seen": "2026-12-23T07:12:01.972921+00:00",
+    "version_changed": false,
+    "topics": [
+      "planetary",
+      "chemistry",
+      "models",
+      "detection"
+    ],
+    "matches": {
+      "planetary": [
+        "exoplanet atmosphere"
+      ],
+      "chemistry": [
+        "photochemical"
+      ]
+    },
+    "status": "candidate",
+    "reason": "Laboratory haze optical constants and synthetic JWST spectra distinguish composition under precision assumptions. Author PDF corrects malformed abstract and provides affiliations.",
+    "tags": [],
+    "method": "manual",
+    "fit_score": 63,
+    "fit_matches": [
+      "行星大气与辐射",
+      "系外行星观测表征"
+    ],
+    "institutions": [
+      "University of Science and Technology of China",
+      "NASA Goddard Space Flight Center",
+      "Space Telescope Science Institute",
+      "Johns Hopkins University",
+      "Université Grenoble Alpes",
+      "CNRS, IPAG"
+    ],
+    "author_affiliations": [
+      {
+        "name": "Haixin Li",
+        "institutions": [
+          "University of Science and Technology of China"
+        ]
+      },
+      {
+        "name": "Chao He",
+        "institutions": [
+          "University of Science and Technology of China"
+        ]
+      },
+      {
+        "name": "Sai Wang",
+        "institutions": [
+          "University of Science and Technology of China"
+        ]
+      },
+      {
+        "name": "Zhengbo Yang",
+        "institutions": [
+          "University of Science and Technology of China"
+        ]
+      },
+      {
+        "name": "Yingjian Wang",
+        "institutions": [
+          "University of Science and Technology of China"
+        ]
+      },
+      {
+        "name": "Xiao'ou Luo",
+        "institutions": [
+          "University of Science and Technology of China"
+        ]
+      },
+      {
+        "name": "Yu Liu",
+        "institutions": [
+          "University of Science and Technology of China"
+        ]
+      },
+      {
+        "name": "Sarah E. Moran",
+        "institutions": [
+          "NASA Goddard Space Flight Center",
+          "Space Telescope Science Institute"
+        ]
+      },
+      {
+        "name": "Cara Pesciotta",
+        "institutions": [
+          "Johns Hopkins University"
+        ]
+      },
+      {
+        "name": "Sarah M. Hörst",
+        "institutions": [
+          "Johns Hopkins University",
+          "Space Telescope Science Institute"
+        ]
+      },
+      {
+        "name": "Véronique Vuitton",
+        "institutions": [
+          "Université Grenoble Alpes",
+          "CNRS, IPAG"
+        ]
+      }
+    ],
+    "affiliation_status": "verified",
+    "affiliation_source": "https://arxiv.org/pdf/2612.36800v1#page=1",
+    "intro_en": "Photochemical hazes are expected to be widespread in terrestrial exoplanet atmospheres and can strongly influence their observability.However the wavelength dependent optical behavior of such particles remains poorly mapped across terrestrial relevant atmospheric regimes limiting the interpretation of observed spectra.Here we derive the optical constants of haze analogues formed in H2O and N2dominated secondary atmospheres and implement them into forward models to quantify their effects on transit spectra.Benchmarking them against independent laboratory datasets shows that within a given compositional regime haze spectra share similar feature…",
+    "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+    "intro_kind": "abstract_excerpt",
+    "intro_basis": "英文摘要节选",
+    "publication_date": "2026-12-22",
+    "publication_date_source": "https://arxiv.org/abs/2612.36800v1",
+    "version_date": "2026-12-22T11:12:11+00:00",
+    "abstract_source": "https://arxiv.org/pdf/2612.36800v1#page=1",
+    "abstract_source_type": "author_pdf"
+  },
+  {
+    "id": "2612.35665",
+    "version_id": "2612.35665v1",
+    "title": "Unifying the Compositions and Dynamics of Directly Imaged Planets and Brown Dwarfs: Evidence for Two Underlying Populations",
+    "abstract": "The chemical compositions of directly imaged planets and brown dwarfs record their accretion history during formation, while their orbital properties trace formation conditions and subsequent dynamical evolution. Here, we combine atmospheric carbon abundances, orbital eccentricities, minimum stellar obliquities, mass ratios ($q$), and semimajor axes ($a$) for 25 directly imaged companions spanning masses of 3-90 $M_{\\rm{Jup}}$ and a=9-240 au. Using a hierarchical Bayesian mixture model, we test whether these five properties trace distinct underlying populations without preselecting on any particular variable. We find that the Bayesian evidence favors two populations over both one and three population models by factors of $\\approx980$ and $\\approx3$, respectively. The inferred mass ratio distributions of the two populations intersect near $q\\sim1\\%$. The lower mass-ratio companions (giant planets) have enhanced atmospheric carbon abundances relative to their host stars ($\\Delta[\\mathrm{C/H}]=0.52\\pm0.07$ dex) and preferentially low eccentricities and minimum stellar obliquities, similar to Jupiter. In contrast, the higher mass-ratio population (brown dwarf companions) has nearly stellar carbon abundances ($\\Delta[\\mathrm{C/H}]=0.08\\pm0.10$ dex) and a broader eccentricity distribution, resembling stellar binaries. We interpret these differences as evidence for two underlying populations, one planet-like and one star-like, consistent with formation through core accretion and gravitational fragmentation, respectively. As more exoplanets with Jupiter- and Saturn-like masses and separations are characterized, this framework can be extended to search for substructure within the planet-like population, potentially incorporating properties such as age, planet multiplicity, and stellar multiplicity.",
+    "published": "2026-12-21T19:03:24Z",
+    "updated": "2026-12-21T19:03:24Z",
+    "authors": [
+      "Jerry W. Xuan",
+      "Brendan P. Bowler"
+    ],
+    "doi": "",
+    "categories": [
+      "astro-ph.EP",
+      "astro-ph.IM",
+      "astro-ph.SR"
+    ],
+    "url": "https://arxiv.org/abs/2612.35665",
+    "pdf": "https://arxiv.org/pdf/2612.35665v1",
+    "source": "arXiv",
+    "first_seen": "2026-12-24T02:00:00+00:00",
+    "version_changed": false,
+    "publication_date": "2026-12-22",
+    "publication_date_source": "https://arxiv.org/abs/2612.35665v1",
+    "version_date": "2026-12-21T19:03:24Z",
+    "author_affiliations": [
+      {
+        "name": "Jerry W. Xuan",
+        "institutions": [
+          "University of California, Santa Barbara"
+        ]
+      },
+      {
+        "name": "Brendan P. Bowler",
+        "institutions": [
+          "University of California, Santa Barbara"
+        ]
+      }
+    ],
+    "institutions": [
+      "University of California, Santa Barbara"
+    ],
+    "affiliation_source": "https://arxiv.org/pdf/2612.35665v1#page=1",
+    "affiliation_status": "verified",
+    "topics": [
+      "planetary",
+      "chemistry",
+      "orbital",
+      "evolution"
+    ],
+    "matches": {},
+    "status": "candidate",
+    "reason": "Planetary atmospheric carbon abundances and companion dynamics jointly constrain planet-like vs star-like populations. Missed in December 23 announced bulletin.",
+    "tags": [],
+    "method": "manual",
+    "fit_score": 0,
+    "fit_matches": []
+  },
+  {
+    "id": "2612.35672",
+    "version_id": "2612.35672v1",
+    "title": "The Electromagnetic Life and Death of Ultra-Short-Period Planets",
+    "abstract": "Ultra-short-period planets (USPs) experience some of the most extreme interactions with their host star. Although magnetic star-planet interactions are expected to be the dominant process shaping the evolution and survival of Earth and sub-Earth mass USPs, the long-term behavior of planets magnetically coupled to their host star remains poorly understood. We investigate the combined orbital and thermal evolution of USPs subject to magnetic drag and Joule dissipation by coupling an interior thermal evolution model of rocky planets to orbital decay calculations. Building upon modern equations of state to compute the interior planetary cooling, we resolve the temperature and electrical conductivity profiles of Joule heated planets over Gyrs. We find that strong magnetic coupling occurs for planets orbiting stars with mass $\\gtrsim$0.55$M_\\odot$ and initial surface magnetic field strengths $\\gtrsim$100 G. In these systems, Joule heating drives planets towards a long-term equilibrium with temperatures of $\\sim$1200 K and electrical conductivities of $\\sim$10$^{-3}$ S/m. Although the net heating delivered is insufficient to destroy Earth-mass USPs outright, the associated thermal stress applied on the solid nightside surface can generate large-scale fractures, potentially enabling detectable volatile release and ejection of silicate material from the surface, with potential implications on catastrophically disintegrating planets, dipper stars, and exozodiacal dust.",
+    "published": "2026-12-21T19:05:16Z",
+    "updated": "2026-12-21T19:05:16Z",
+    "authors": [
+      "Vincent Savignac",
+      "Eve J. Lee"
+    ],
+    "doi": "",
+    "categories": [
+      "astro-ph.EP"
+    ],
+    "url": "https://arxiv.org/abs/2612.35672",
+    "pdf": "https://arxiv.org/pdf/2612.35672v1",
+    "source": "arXiv",
+    "first_seen": "2026-12-24T02:00:00+00:00",
+    "version_changed": false,
+    "publication_date": "2026-12-22",
+    "publication_date_source": "https://arxiv.org/abs/2612.35672v1",
+    "version_date": "2026-12-21T19:05:16Z",
+    "author_affiliations": [
+      {
+        "name": "Vincent Savignac",
+        "institutions": [
+          "University of California, San Diego"
+        ]
+      },
+      {
+        "name": "Eve J. Lee",
+        "institutions": [
+          "University of California, San Diego"
+        ]
+      }
+    ],
+    "institutions": [
+      "University of California, San Diego"
+    ],
+    "affiliation_source": "https://arxiv.org/pdf/2612.35672v1#page=1",
+    "affiliation_status": "verified",
+    "topics": [
+      "planetary",
+      "physics",
+      "evolution",
+      "models"
+    ],
+    "matches": {
+      "evolution": [
+        "volatile"
+      ]
+    },
+    "status": "candidate",
+    "reason": "Coupled thermal-orbital evolution of rocky ultra-short-period planets with Joule heating. Missed in December 23 announced bulletin.",
+    "tags": [
+      "岩浆与挥发分 · Magma & volatiles",
+      "海冰与表层 · Ice & surface"
+    ],
+    "method": "manual",
+    "fit_score": 31,
+    "fit_matches": []
+  },
+  {
+    "id": "2612.35886",
+    "version_id": "2612.35886v1",
+    "title": "Molecular escape from sub-Neptune atmospheres constrained by JWST and He I 10830 A",
+    "abstract": "Sub-Neptunes orbiting M dwarfs are increasingly found to host metal-enriched, water-bearing atmospheres, in which molecules can survive to the low pressures where an escaping wind is launched. We present hydrodynamic escape simulations for three M-dwarf sub-Neptunes, GJ 1214b, GJ 3470b, and GJ 3090b, which include an updated ion-molecule water chemistry network and infrared radiative cooling from H2O, OH, OH+, and H3O+. Lower boundary conditions are set from self-consistent photochemical models of the lower and middle atmosphere at metallicities of 2000x solar (GJ 1214b) and 200x solar (GJ 3470b and GJ 3090b), consistent with JWST and ground-based constraints. We find that increasing metallicity can drive escape in opposite directions, depending on the thermospheric energy balance. For GJ 3470b and GJ 3090b, higher metallicity increases the net radiative heating and slightly increases the mass-loss rate and the He I 10830 A signal. For GJ 1214b, molecular cooling and mean molecular weight weaken escape, and diffusive separation of helium, which does not occur on the other two planets, drives the predicted He I depth to near zero. The water chemistry model brings predicted He I depths into agreement with observations for all three planets: GJ 1214b is consistent with a suppressed transit depth, GJ 3090b with the JWST detection, and GJ 3470b in line with some observations. Realistic lower boundary conditions drive significant differences in mass-loss rates and upper atmosphere structure compared to H/He-only models, demonstrating that coupling escape to lower atmosphere photochemical models is essential for interpreting He I observations of metal-enriched sub-Neptunes.",
+    "published": "2026-12-21T21:39:02Z",
+    "updated": "2026-12-21T21:39:02Z",
+    "authors": [
+      "Anna Ruth Taylor",
+      "Tommi T. Koskinen",
+      "Chenliang Huang",
+      "Panayotis Lavvas"
+    ],
+    "doi": "",
+    "categories": [
+      "astro-ph.EP",
+      "astro-ph.SR"
+    ],
+    "url": "https://arxiv.org/abs/2612.35886",
+    "pdf": "https://arxiv.org/pdf/2612.35886v1",
+    "source": "arXiv",
+    "first_seen": "2026-12-24T02:00:00+00:00",
+    "version_changed": false,
+    "publication_date": "2026-12-22",
+    "publication_date_source": "https://arxiv.org/abs/2612.35886v1",
+    "version_date": "2026-12-21T21:39:02Z",
+    "author_affiliations": [
+      {
+        "name": "Anna Ruth Taylor",
+        "institutions": [
+          "University of Arizona"
+        ]
+      },
+      {
+        "name": "Tommi T. Koskinen",
+        "institutions": [
+          "University of Arizona"
+        ]
+      },
+      {
+        "name": "Chenliang Huang",
+        "institutions": [
+          "Shanghai Astronomical Observatory, Chinese Academy of Sciences"
+        ]
+      },
+      {
+        "name": "Panayotis Lavvas",
+        "institutions": [
+          "Université de Reims Champagne-Ardenne",
+          "Institut d’Astrophysique de Paris"
+        ]
+      }
+    ],
+    "institutions": [
+      "University of Arizona",
+      "Shanghai Astronomical Observatory, Chinese Academy of Sciences",
+      "Université de Reims Champagne-Ardenne",
+      "Institut d’Astrophysique de Paris"
+    ],
+    "affiliation_source": "https://arxiv.org/pdf/2612.35886v1#page=1",
+    "affiliation_status": "verified",
+    "topics": [
+      "planetary",
+      "chemistry",
+      "models",
+      "evolution"
+    ],
+    "matches": {
+      "planetary": [
+        "sub neptune"
+      ],
+      "chemistry": [
+        "photochemical"
+      ],
+      "models": [
+        "photochemical model",
+        "chemistry model"
+      ],
+      "physics": [
+        "radiative cooling"
+      ],
+      "climate": [
+        "energy balance"
+      ]
+    },
+    "status": "candidate",
+    "reason": "Coupled photochemistry and hydrodynamic escape of three sub-Neptunes explains different helium signals; missed in December 23 bulletin.",
+    "tags": [
+      "云与辐射 · Clouds & radiation",
+      "反演与数值方法 · Inverse & numerical methods"
+    ],
+    "method": "manual",
+    "fit_score": 67,
+    "fit_matches": [
+      "系外行星观测表征"
+    ]
+  },
+  {
+    "id": "2612.35736",
+    "version_id": "2612.35736v1",
+    "title": "Discovery and Space-Based Gaia DR4 Statistical Validation of TIC 271693722 b: An Ultra-Short-Period Earth-Sized Planet Orbiting a Young Active M3V Dwarf",
+    "abstract": "We report the discovery and space-based Gaia DR4 statistical validation of TIC 271693722 b, an uncataloged ultra-short-period (USP) Earth-sized planet orbiting a nearby young active M3V dwarf (T = 13.463 mag, Ks = 11.018 mag, d = 75.36 +/- 0.07 pc) in the TESS Southern CVZ. Across 42 TESS sectors (7.45 yr; 30 SPOC 120 s sectors, 491,451 points), we detect a U-shaped transit (Delta chi2 = +9.29, 3.05 sigma over V-shape) at P = 0.39224822 +/- 0.00000025 d (9.414 h) and T0 = 2458325.4748 +/- 0.0005 BJD_TDB, with box depth 801.6 +/- 68.6 ppm (11.69 sigma; trapezoidal 850.2 ppm) and duration 24.1 +/- 1.8 min, recovered in all four TESS Cycles (chi2_red = 1.04, p = 0.401) and decoupled from rotation (28.2 beat cycles). Empirical M_Ks relations give M* = 0.341 +/- 0.020 Msun, R* = 0.356 +/- 0.011 Rsun, Rp = 1.13 +/- 0.06 R_earth (1.18 +/- 0.07 R_earth limb-darkened), a = 0.00733 +/- 0.00015 AU, S = 259 (+56/-48) S_earth, and Teq = 1116 +/- 56 K. Seven-sector detrended SPOC 120 s TPF difference imaging (391 transits) detects the dip on-target in 7/7 sectors (4.97 sigma pixel, 6.41 sigma core); 2D PSF fitting locates the source 1.07\" (0.34 sigma) from TIC 271693722 and excludes all four nearby stars (12.6\"-18.8\") at 3.6-5.6 sigma (NFPP = 0). SkyMapper DR4 z imaging, 1,534 flare-free transits (odd/even p = 0.135), and Gaia DR4 UVW kinematics (1.39 sigma from AB Doradus) support a young isolated host. Gaia DR4 SEAPipe (0 companions), 88-transit EPOCH_ASTROMETRY (0.195 mas median AL error), and 2D tomographic LSF profiling of 779 AF CCDs across 88 EPOCH_IMAGE transits (100% PA coverage, FWHM = 113.5 mas, max 2D S/N = 1.76 sigma) yield worst-90% PA 5-sigma contrast limits of Delta T = 4.23-5.14 mag (0.06\"-0.46\"). Ten-run 120 s TRICERATOPS gives FPP = 0.00902 +/- 0.00057 and NFPP = 0 (10.5 sigma below 0.015; TP = 98.22%, P_EB/BEB = 0.0049%), formally validating TIC 271693722 b.",
+    "published": "2026-12-21T19:45:02Z",
+    "updated": "2026-12-21T19:45:02Z",
+    "authors": [
+      "Federico Velardo"
+    ],
+    "doi": "",
+    "categories": [
+      "astro-ph.EP"
+    ],
+    "url": "https://arxiv.org/abs/2612.35736",
+    "pdf": "https://arxiv.org/pdf/2612.35736v1",
+    "source": "arXiv",
+    "first_seen": "2026-12-24T02:00:00+00:00",
+    "version_changed": false,
+    "publication_date": "2026-12-22",
+    "publication_date_source": "https://arxiv.org/abs/2612.35736v1",
+    "version_date": "2026-12-21T19:45:02Z",
+    "author_affiliations": [
+      {
+        "name": "Federico Velardo",
+        "institutions": [
+          "Gruppo Astrofili Galileo Galilei",
+          "Unione Astrofili Italiani"
+        ]
+      }
+    ],
+    "institutions": [
+      "Gruppo Astrofili Galileo Galilei",
+      "Unione Astrofili Italiani"
+    ],
+    "affiliation_source": "https://arxiv.org/pdf/2612.35736v1#page=1",
+    "affiliation_status": "verified",
+    "topics": [
+      "planetary",
+      "detection",
+      "orbital"
+    ],
+    "matches": {},
+    "status": "candidate",
+    "reason": "Statistical validation of individual Earth-size ultra-short-period candidate, not RV confirmation. Missed in December 23 bulletin.",
+    "tags": [],
+    "method": "manual",
+    "fit_score": 0,
+    "fit_matches": []
+  },
+  {
+    "id": "2612.27776",
+    "version_id": "2612.27776v2",
+    "title": "Superrotation on slow rotators: a Bose-Einstein condensate of cyclozonostrophic turbulence",
+    "abstract": "The atmospheres of Venus and Titan rotate tens of times faster than the planets. In general circulation models of both, the zonal spectra have the same form: 90--95% of the kinetic energy resides in the solid-body mode, a Bose--Einstein-like condensate, above a zonal $n^{-5}$ range whose amplitude, measured with the rotation of the flow rather than of the planet, is of order 1--10. The spectra are insensitive to a hundredfold change of diffusion. On Venus, baroclinic transient eddies at 50--70$^\\circ$ in the cloud layer act as a stabilized negative viscosity on the mid- and high-latitude jets.",
+    "published": "2026-12-16T15:55:25Z",
+    "updated": "2026-12-21T19:37:52Z",
+    "authors": [
+      "Boris Galperin",
+      "Hiroki Kashimura",
+      "Norihiko Sugimoto",
+      "Yuan Lian",
+      "Claire E. Newman"
+    ],
+    "doi": "",
+    "categories": [
+      "astro-ph.EP",
+      "physics.ao-ph"
+    ],
+    "url": "https://arxiv.org/abs/2612.27776",
+    "pdf": "https://arxiv.org/pdf/2612.27776v2",
+    "source": "arXiv",
+    "first_seen": "2026-12-24T02:00:00+00:00",
+    "version_changed": true,
+    "publication_date": "2026-12-16",
+    "publication_date_source": "https://arxiv.org/abs/2612.27776v2",
+    "version_date": "2026-12-21T19:37:52Z",
+    "author_affiliations": [
+      {
+        "name": "Boris Galperin",
+        "institutions": [
+          "University of South Florida"
+        ]
+      },
+      {
+        "name": "Hiroki Kashimura",
+        "institutions": [
+          "Kobe University"
+        ]
+      },
+      {
+        "name": "Norihiko Sugimoto",
+        "institutions": [
+          "Keio University"
+        ]
+      },
+      {
+        "name": "Yuan Lian",
+        "institutions": [
+          "Aeolis Research"
+        ]
+      },
+      {
+        "name": "Claire E. Newman",
+        "institutions": [
+          "Aeolis Research"
+        ]
+      }
+    ],
+    "institutions": [
+      "University of South Florida",
+      "Kobe University",
+      "Keio University",
+      "Aeolis Research"
+    ],
+    "affiliation_source": "https://arxiv.org/pdf/2612.27776v2#page=1",
+    "affiliation_status": "verified",
+    "topics": [
+      "planetary",
+      "dynamics",
+      "climate",
+      "models"
+    ],
+    "matches": {
+      "models": [
+        "general circulation model"
+      ],
+      "dynamics": [
+        "general circulation",
+        "baroclinic",
+        "superrotation"
+      ],
+      "gfd": [
+        "baroclinic"
+      ],
+      "methods": [
+        "turbulence"
+      ]
+    },
+    "status": "candidate",
+    "reason": "Venus and Titan GCM superrotation spectra and eddy viscosity, v2 missed in December 23 bulletin.",
+    "tags": [
+      "云与辐射 · Clouds & radiation",
+      "环流与波动 · Circulation & waves",
+      "流体与不稳定性 · Fluid dynamics"
+    ],
+    "method": "manual",
+    "fit_score": 51,
+    "fit_matches": [
+      "行星气候与模式"
+    ]
+  },
+  {
+    "id": "2606.18338",
+    "version_id": "2606.18338v4",
+    "title": "ThousandWorlds: A benchmark for emulating the climates of potentially habitable exoplanets",
+    "abstract": "The search for life beyond Earth will depend on detecting faint signatures in the atmospheres of potentially habitable exoplanets. Interpreting those signatures requires understanding the host planet's climate: the same molecule may signal life on one planet and abiotic chemistry on another. Global climate models (GCMs) provide this understanding, but individual runs can require up to millions of core-hours and substantial domain expert time. Machine-learning emulators could remove this bottleneck, but progress has been limited by the absence of a curated, multi-model exoclimate dataset. We introduce ThousandWorlds, an ML-ready benchmark for exoclimate emulation and for the broader regime of low-data, multi-simulator, parameter-to-field regression. The dataset contains approximately 1,700 simulations from five GCMs, mapping eight planet parameters to 3D atmospheric fields including temperature, humidity, winds, clouds, and radiation. Three nested subsets define progressively harder challenges: single-simulator regression, multi-simulator regression with complete observations, and multi-simulator regression with structured missingness. We propose two evaluation protocols: one for ranking methods, and one that measures performance relative to the disagreement between GCMs themselves. We evaluate ten baselines spanning simple methods, trees, deep learning, and Gaussian processes. GP-based methods perform best, suggesting that ThousandWorlds exposes a regime where off-the-shelf deep learning does not yet succeed. Data: this https URL. Code: this https URL.",
+    "published": "2026-06-16T18:00:00Z",
+    "updated": "2026-12-21T23:49:38Z",
+    "authors": [
+      "Edward T. Stevenson",
+      "Mei Ting Mak",
+      "Eric Wolf",
+      "Denis E. Sergeev",
+      "Tobi Hammond",
+      "N. J. Mayne",
+      "Miles Cranmer"
+    ],
+    "doi": "",
+    "categories": [
+      "cs.LG",
+      "astro-ph.EP",
+      "astro-ph.IM"
+    ],
+    "url": "https://arxiv.org/abs/2606.18338",
+    "pdf": "https://arxiv.org/pdf/2606.18338v4",
+    "source": "arXiv",
+    "first_seen": "2026-12-24T02:00:00+00:00",
+    "version_changed": true,
+    "publication_date": "2026-06-17",
+    "publication_date_source": "https://arxiv.org/abs/2606.18338v4",
+    "version_date": "2026-12-21T23:49:38Z",
+    "author_affiliations": [
+      {
+        "name": "Edward T. Stevenson",
+        "institutions": [
+          "University of Cambridge"
+        ]
+      },
+      {
+        "name": "Mei Ting Mak",
+        "institutions": [
+          "University of Oxford"
+        ]
+      },
+      {
+        "name": "Eric Wolf",
+        "institutions": [
+          "University of Colorado Boulder"
+        ]
+      },
+      {
+        "name": "Denis E. Sergeev",
+        "institutions": [
+          "University of Bristol"
+        ]
+      },
+      {
+        "name": "Tobi Hammond",
+        "institutions": [
+          "Purdue University"
+        ]
+      },
+      {
+        "name": "N. J. Mayne",
+        "institutions": [
+          "University of Exeter"
+        ]
+      },
+      {
+        "name": "Miles Cranmer",
+        "institutions": [
+          "University of Cambridge"
+        ]
+      }
+    ],
+    "institutions": [
+      "University of Cambridge",
+      "University of Oxford",
+      "University of Colorado Boulder",
+      "University of Bristol",
+      "Purdue University",
+      "University of Exeter"
+    ],
+    "affiliation_source": "https://arxiv.org/pdf/2606.18338v4#page=1",
+    "affiliation_status": "verified",
+    "topics": [
+      "planetary",
+      "climate",
+      "models",
+      "methods"
+    ],
+    "matches": {
+      "models": [
+        "climate model",
+        "gcm",
+        "global climate model"
+      ]
+    },
+    "status": "candidate",
+    "reason": "Multi-GCM exoplanet climate emulator benchmark, v4 missed in December 23 bulletin.",
+    "tags": [
+      "云与辐射 · Clouds & radiation",
+      "宜居性 · Habitability",
+      "反演与数值方法 · Inverse & numerical methods"
+    ],
+    "method": "manual",
+    "fit_score": 43,
+    "fit_matches": [
+      "行星气候与模式"
+    ]
   }
 ]

@@ -33,3 +33,11 @@ class ArxivRecoveryTests(unittest.TestCase):
   self.assertEqual(p['first_seen'],self.known['first_seen'])
   self.assertEqual(p['version_id'],newer['version_id'])
   self.assertEqual(p['abstract'],'new version')
+
+ def test_version_scoped_author_pdf_abstract_repair(self):
+  pdf=dict(self.known,abstract='author PDF complete abstract',abstract_source='https://arxiv.org/pdf/2612.15650v1#page=1',abstract_source_type='author_pdf')
+  p,=merge_arxiv_recoveries([self.known],[pdf],self.cfg)
+  self.assertEqual(p['abstract'],pdf['abstract'])
+  newer=dict(self.known,version_id='2612.15650v2',abstract='new version')
+  p,=merge_arxiv_recoveries([newer],[pdf],self.cfg)
+  self.assertEqual(p['abstract'],'new version')
