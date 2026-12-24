@@ -1,6 +1,70 @@
 {
-  "generated_at": "2026-12-24T02:11:59.207597+00:00",
+  "generated_at": "2026-12-24T08:02:14.571435+00:00",
   "nodes": [
+    {
+      "id": "9d6de1abb22031d1",
+      "label": "University College Cork",
+      "name_zh": "科克大学",
+      "papers": [
+        "2612.39610"
+      ],
+      "authors": [
+        {
+          "id": "bd36bd3d7cf8439b",
+          "name": "B. Bitsch",
+          "name_zh": null,
+          "name_source": null,
+          "orcid": null,
+          "papers": [
+            "2612.39610"
+          ],
+          "unit_papers": {}
+        }
+      ],
+      "units": [],
+      "raw": [
+        "Department of Physics, University College Cork, Cork, T12 R229, Ireland"
+      ],
+      "verification": {
+        "ror": "https://ror.org/03265fv13",
+        "website": "https://www.ucc.ie",
+        "source": "https://api.ror.org/v2/organizations/03265fv13",
+        "checked_at": "2026-09-24"
+      }
+    },
+    {
+      "id": "96fbf2c8229a4de9",
+      "label": "University of Southern Queensland",
+      "name_zh": "南昆士兰大学",
+      "papers": [
+        "2609.28847",
+        "2612.39610"
+      ],
+      "authors": [
+        {
+          "id": "2314220070bd3bc8",
+          "name": "R. Wittenmyer",
+          "name_zh": null,
+          "name_source": null,
+          "orcid": null,
+          "papers": [
+            "2612.39610"
+          ],
+          "unit_papers": {}
+        }
+      ],
+      "units": [],
+      "raw": [
+        "Centre for Astrophysics, University of Southern Queensland, West St, Darling Heights, Toowoomba, QLD 4350, Australia",
+        "University of Southern Queensland, Centre for Astrophysics, West Street, Toowoomba, QLD 4350, Australia"
+      ],
+      "verification": {
+        "ror": "https://ror.org/04sjbnx57",
+        "website": "https://www.unisq.edu.au",
+        "source": "https://api.ror.org/v2/organizations/04sjbnx57",
+        "checked_at": "2026-09-24"
+      }
+    },
     {
       "id": "366058c27e343874",
       "label": "Massachusetts Institute of Technology",
@@ -21057,25 +21121,6 @@
       }
     },
     {
-      "id": "96fbf2c8229a4de9",
-      "label": "University of Southern Queensland",
-      "name_zh": "南昆士兰大学",
-      "papers": [
-        "2609.28847"
-      ],
-      "authors": [],
-      "units": [],
-      "raw": [
-        "Centre for Astrophysics, University of Southern Queensland, West St, Darling Heights, Toowoomba, QLD 4350, Australia"
-      ],
-      "verification": {
-        "ror": "https://ror.org/04sjbnx57",
-        "website": "https://www.unisq.edu.au",
-        "source": "https://api.ror.org/v2/organizations/04sjbnx57",
-        "checked_at": "2026-09-24"
-      }
-    },
-    {
       "id": "6be66a5d1c865f00",
       "label": "Iowa State University",
       "name_zh": "爱荷华州立大学",
@@ -24037,6 +24082,14 @@
     }
   ],
   "edges": [
+    {
+      "source": "96fbf2c8229a4de9",
+      "target": "9d6de1abb22031d1",
+      "papers": [
+        "2612.39610"
+      ],
+      "weight": 1
+    },
     {
       "source": "366058c27e343874",
       "target": "8331122e8aae1aee",
@@ -34250,30 +34303,6 @@
       "weight": 1
     },
     {
-      "source": "017ead064adca5f2",
-      "target": "d5e3b6658d01daa4",
-      "papers": [
-        "doi:10.3847/1538-4357/aec947"
-      ],
-      "weight": 1
-    },
-    {
-      "source": "017ead064adca5f2",
-      "target": "fd239c131b492825",
-      "papers": [
-        "doi:10.3847/1538-4357/aec947"
-      ],
-      "weight": 1
-    },
-    {
-      "source": "d5e3b6658d01daa4",
-      "target": "fd239c131b492825",
-      "papers": [
-        "doi:10.3847/1538-4357/aec947"
-      ],
-      "weight": 1
-    },
-    {
       "source": "166a92967f7b4df7",
       "target": "43da693b4fa6eed4",
       "papers": [
@@ -34418,6 +34447,30 @@
       "weight": 1
     },
     {
+      "source": "017ead064adca5f2",
+      "target": "d5e3b6658d01daa4",
+      "papers": [
+        "doi:10.3847/1538-4357/aec947"
+      ],
+      "weight": 1
+    },
+    {
+      "source": "017ead064adca5f2",
+      "target": "fd239c131b492825",
+      "papers": [
+        "doi:10.3847/1538-4357/aec947"
+      ],
+      "weight": 1
+    },
+    {
+      "source": "d5e3b6658d01daa4",
+      "target": "fd239c131b492825",
+      "papers": [
+        "doi:10.3847/1538-4357/aec947"
+      ],
+      "weight": 1
+    },
+    {
       "source": "3e2e527953176c93",
       "target": "78740f94739b5583",
       "papers": [
@@ -34547,6 +34600,34 @@
     }
   ],
   "papers": {
+    "2612.39610": {
+      "id": "2612.39610",
+      "title": "Giant planet demographics from a radial-velocity sample of 1167 FGK dwarfs: occurrence rates, planet and stellar dependencies",
+      "url": "https://arxiv.org/abs/2612.39610",
+      "topics": [
+        "detection",
+        "evolution"
+      ],
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "publication_date": "2026-12-24",
+      "journals": [],
+      "institutions": [
+        "96fbf2c8229a4de9",
+        "9d6de1abb22031d1"
+      ]
+    },
+    "2612.39263": {
+      "id": "2612.39263",
+      "title": "TESSting the relation between inner transiting planets and outer astrometric giants using Gaia DR4",
+      "url": "https://arxiv.org/abs/2612.39263",
+      "topics": [
+        "evolution"
+      ],
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "publication_date": "2026-12-23",
+      "journals": [],
+      "institutions": []
+    },
     "2612.37733": {
       "id": "2612.37733",
       "title": "$\\textit{Roman Space Telescope}$ Characterization of Distant Activity in Comet C/2024 R4 (PANSTARRS) at 5.3 au",
@@ -40811,26 +40892,6 @@
         "f0a42ba5624748d4"
       ]
     },
-    "doi:10.3847/1538-4357/aec947": {
-      "id": "doi:10.3847/1538-4357/aec947",
-      "title": "Three Outstanding Physical Questions for K2-18 b and Other Temperate Sub-Neptunes",
-      "url": "https://doi.org/10.3847/1538-4357/aec947",
-      "topics": [
-        "planetary",
-        "chemistry",
-        "models"
-      ],
-      "first_seen": "2026-12-24T02:00:00+00:00",
-      "publication_date": "2026-12-23",
-      "journals": [
-        "The Astrophysical Journal"
-      ],
-      "institutions": [
-        "017ead064adca5f2",
-        "d5e3b6658d01daa4",
-        "fd239c131b492825"
-      ]
-    },
     "doi:10.3847/1538-4357/aebf92": {
       "id": "doi:10.3847/1538-4357/aebf92",
       "title": "Dwarfs of Fire and Ice: UV-irradiation-driven Thermal Inversion, Disequilibrium Chemistry, and a Cloud-free Atmosphere in a Strongly Irradiated Brown Dwarf Probed by JWST/NIRSpec Phase-resolved Spectroscopy",
@@ -40855,6 +40916,26 @@
         "cc4f1ce3a3cf505b",
         "f0a42ba5624748d4",
         "fccd5d0ac9cc52f9"
+      ]
+    },
+    "doi:10.3847/1538-4357/aec947": {
+      "id": "doi:10.3847/1538-4357/aec947",
+      "title": "Three Outstanding Physical Questions for K2-18 b and Other Temperate Sub-Neptunes",
+      "url": "https://doi.org/10.3847/1538-4357/aec947",
+      "topics": [
+        "planetary",
+        "chemistry",
+        "models"
+      ],
+      "first_seen": "2026-12-24T02:00:00+00:00",
+      "publication_date": "2026-12-23",
+      "journals": [
+        "The Astrophysical Journal"
+      ],
+      "institutions": [
+        "017ead064adca5f2",
+        "d5e3b6658d01daa4",
+        "fd239c131b492825"
       ]
     },
     "doi:10.3847/2041-8213/aecd86": {
@@ -40951,9 +41032,118 @@
       "institutions": []
     }
   },
-  "omitted_papers": 86,
+  "omitted_papers": 87,
   "level": "parent",
   "researchers": [
+    {
+      "id": "b55844753a76fa9f",
+      "name": "L. Naponiello",
+      "name_zh": null,
+      "name_source": "",
+      "orcid": null,
+      "identity_basis": "paper_signature",
+      "papers": [
+        "2612.39610"
+      ],
+      "institutions": [],
+      "aliases": [
+        "L. Naponiello"
+      ]
+    },
+    {
+      "id": "9915840517667ace",
+      "name": "A. S. Bonomo",
+      "name_zh": null,
+      "name_source": "",
+      "orcid": null,
+      "identity_basis": "paper_signature",
+      "papers": [
+        "2612.39610"
+      ],
+      "institutions": [],
+      "aliases": [
+        "A. S. Bonomo"
+      ]
+    },
+    {
+      "id": "bd36bd3d7cf8439b",
+      "name": "B. Bitsch",
+      "name_zh": null,
+      "name_source": "",
+      "orcid": null,
+      "identity_basis": "name_and_institution",
+      "papers": [
+        "2612.39610"
+      ],
+      "institutions": [
+        "9d6de1abb22031d1"
+      ],
+      "aliases": [
+        "B. Bitsch"
+      ]
+    },
+    {
+      "id": "8b346671e4ae9d1f",
+      "name": "A. Sozzetti",
+      "name_zh": null,
+      "name_source": "",
+      "orcid": null,
+      "identity_basis": "paper_signature",
+      "papers": [
+        "2612.39610"
+      ],
+      "institutions": [],
+      "aliases": [
+        "A. Sozzetti"
+      ]
+    },
+    {
+      "id": "2314220070bd3bc8",
+      "name": "R. Wittenmyer",
+      "name_zh": null,
+      "name_source": "",
+      "orcid": null,
+      "identity_basis": "name_and_institution",
+      "papers": [
+        "2612.39610"
+      ],
+      "institutions": [
+        "96fbf2c8229a4de9"
+      ],
+      "aliases": [
+        "R. Wittenmyer"
+      ]
+    },
+    {
+      "id": "695d0a7ffd3af3f1",
+      "name": "M. Pinamonti",
+      "name_zh": null,
+      "name_source": "",
+      "orcid": null,
+      "identity_basis": "paper_signature",
+      "papers": [
+        "2612.39610"
+      ],
+      "institutions": [],
+      "aliases": [
+        "M. Pinamonti"
+      ]
+    },
+    {
+      "id": "55026f3f1faaed9a",
+      "name": "Gijs D. Mulders",
+      "name_zh": null,
+      "name_source": "",
+      "orcid": null,
+      "identity_basis": "paper_signature",
+      "papers": [
+        "2612.39263"
+      ],
+      "institutions": [],
+      "aliases": [
+        "Gijs D. Mulders"
+      ]
+    },
     {
       "id": "771a233a53edf074",
       "name": "Bryce T. Bolin",
@@ -83094,130 +83284,6 @@
       ]
     },
     {
-      "id": "8bb4bb3cb1832bd7",
-      "name": "Piero Ferrari",
-      "name_zh": null,
-      "name_source": "",
-      "orcid": "https://orcid.org/0000-0001-6096-7772",
-      "identity_basis": "orcid",
-      "papers": [
-        "doi:10.3847/1538-4357/aec947"
-      ],
-      "institutions": [],
-      "aliases": [
-        "Piero Ferrari"
-      ]
-    },
-    {
-      "id": "326c0809236c50ad",
-      "name": "Mats Kuipers",
-      "name_zh": null,
-      "name_source": "",
-      "orcid": "https://orcid.org/0009-0003-1024-8931",
-      "identity_basis": "orcid",
-      "papers": [
-        "doi:10.3847/1538-4357/aec947"
-      ],
-      "institutions": [],
-      "aliases": [
-        "Mats Kuipers"
-      ]
-    },
-    {
-      "id": "201f236c5b4925f0",
-      "name": "Arnav Agrawal",
-      "name_zh": null,
-      "name_source": "",
-      "orcid": "https://orcid.org/0000-0003-2944-0600",
-      "identity_basis": "orcid",
-      "papers": [
-        "doi:10.3847/1538-4357/aec947"
-      ],
-      "institutions": [],
-      "aliases": [
-        "Arnav Agrawal"
-      ]
-    },
-    {
-      "id": "cf51f3df664b1d31",
-      "name": "Sean Jordan",
-      "name_zh": null,
-      "name_source": "",
-      "orcid": "https://orcid.org/0000-0002-2828-0396",
-      "identity_basis": "orcid",
-      "papers": [
-        "doi:10.3847/1538-4357/aec947"
-      ],
-      "institutions": [],
-      "aliases": [
-        "Sean Jordan"
-      ]
-    },
-    {
-      "id": "b26fed0c992624f3",
-      "name": "Bart Oostenrijk",
-      "name_zh": null,
-      "name_source": "",
-      "orcid": "https://orcid.org/0000-0001-6842-9004",
-      "identity_basis": "orcid",
-      "papers": [
-        "doi:10.3847/1538-4357/aec947"
-      ],
-      "institutions": [
-        "fd239c131b492825"
-      ],
-      "aliases": [
-        "Bart Oostenrijk"
-      ]
-    },
-    {
-      "id": "68dd1a09a3ad5a9e",
-      "name": "Laura Pille",
-      "name_zh": null,
-      "name_source": "",
-      "orcid": "https://orcid.org/0009-0004-5664-7628",
-      "identity_basis": "orcid",
-      "papers": [
-        "doi:10.3847/1538-4357/aec947"
-      ],
-      "institutions": [
-        "fd239c131b492825"
-      ],
-      "aliases": [
-        "Laura Pille"
-      ]
-    },
-    {
-      "id": "35abf7c1c8f68f84",
-      "name": "Sophia R. Vaughan",
-      "name_zh": null,
-      "name_source": "",
-      "orcid": "https://orcid.org/0000-0002-8199-9818",
-      "identity_basis": "orcid",
-      "papers": [
-        "doi:10.3847/1538-4357/aec947"
-      ],
-      "institutions": [],
-      "aliases": [
-        "Sophia R. Vaughan"
-      ]
-    },
-    {
-      "id": "ddf0c3c4a9dfec6a",
-      "name": "Laurens B. F. M. Waters",
-      "name_zh": null,
-      "name_source": "",
-      "orcid": "https://orcid.org/0000-0002-5462-9387",
-      "identity_basis": "orcid",
-      "papers": [
-        "doi:10.3847/1538-4357/aec947"
-      ],
-      "institutions": [],
-      "aliases": [
-        "Laurens B. F. M. Waters"
-      ]
-    },
-    {
       "id": "848647ffa00145c9",
       "name": "Lael Shin",
       "name_zh": null,
@@ -83366,6 +83432,130 @@
       ],
       "aliases": [
         "Mark S. Marley"
+      ]
+    },
+    {
+      "id": "8bb4bb3cb1832bd7",
+      "name": "Piero Ferrari",
+      "name_zh": null,
+      "name_source": "",
+      "orcid": "https://orcid.org/0000-0001-6096-7772",
+      "identity_basis": "orcid",
+      "papers": [
+        "doi:10.3847/1538-4357/aec947"
+      ],
+      "institutions": [],
+      "aliases": [
+        "Piero Ferrari"
+      ]
+    },
+    {
+      "id": "326c0809236c50ad",
+      "name": "Mats Kuipers",
+      "name_zh": null,
+      "name_source": "",
+      "orcid": "https://orcid.org/0009-0003-1024-8931",
+      "identity_basis": "orcid",
+      "papers": [
+        "doi:10.3847/1538-4357/aec947"
+      ],
+      "institutions": [],
+      "aliases": [
+        "Mats Kuipers"
+      ]
+    },
+    {
+      "id": "201f236c5b4925f0",
+      "name": "Arnav Agrawal",
+      "name_zh": null,
+      "name_source": "",
+      "orcid": "https://orcid.org/0000-0003-2944-0600",
+      "identity_basis": "orcid",
+      "papers": [
+        "doi:10.3847/1538-4357/aec947"
+      ],
+      "institutions": [],
+      "aliases": [
+        "Arnav Agrawal"
+      ]
+    },
+    {
+      "id": "cf51f3df664b1d31",
+      "name": "Sean Jordan",
+      "name_zh": null,
+      "name_source": "",
+      "orcid": "https://orcid.org/0000-0002-2828-0396",
+      "identity_basis": "orcid",
+      "papers": [
+        "doi:10.3847/1538-4357/aec947"
+      ],
+      "institutions": [],
+      "aliases": [
+        "Sean Jordan"
+      ]
+    },
+    {
+      "id": "b26fed0c992624f3",
+      "name": "Bart Oostenrijk",
+      "name_zh": null,
+      "name_source": "",
+      "orcid": "https://orcid.org/0000-0001-6842-9004",
+      "identity_basis": "orcid",
+      "papers": [
+        "doi:10.3847/1538-4357/aec947"
+      ],
+      "institutions": [
+        "fd239c131b492825"
+      ],
+      "aliases": [
+        "Bart Oostenrijk"
+      ]
+    },
+    {
+      "id": "68dd1a09a3ad5a9e",
+      "name": "Laura Pille",
+      "name_zh": null,
+      "name_source": "",
+      "orcid": "https://orcid.org/0009-0004-5664-7628",
+      "identity_basis": "orcid",
+      "papers": [
+        "doi:10.3847/1538-4357/aec947"
+      ],
+      "institutions": [
+        "fd239c131b492825"
+      ],
+      "aliases": [
+        "Laura Pille"
+      ]
+    },
+    {
+      "id": "35abf7c1c8f68f84",
+      "name": "Sophia R. Vaughan",
+      "name_zh": null,
+      "name_source": "",
+      "orcid": "https://orcid.org/0000-0002-8199-9818",
+      "identity_basis": "orcid",
+      "papers": [
+        "doi:10.3847/1538-4357/aec947"
+      ],
+      "institutions": [],
+      "aliases": [
+        "Sophia R. Vaughan"
+      ]
+    },
+    {
+      "id": "ddf0c3c4a9dfec6a",
+      "name": "Laurens B. F. M. Waters",
+      "name_zh": null,
+      "name_source": "",
+      "orcid": "https://orcid.org/0000-0002-5462-9387",
+      "identity_basis": "orcid",
+      "papers": [
+        "doi:10.3847/1538-4357/aec947"
+      ],
+      "institutions": [],
+      "aliases": [
+        "Laurens B. F. M. Waters"
       ]
     },
     {

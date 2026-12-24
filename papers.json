@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-23T07:12:01.972921+00:00",
+  "generated_at": "2026-12-24T07:23:21.719764+00:00",
   "ai_enabled": false,
   "sources": {
     "astro-ph.EP": {
-      "last_attempt": "2026-12-23T07:12:01.972921+00:00",
-      "last_success": "2026-12-23T07:12:01.972921+00:00",
+      "last_attempt": "2026-12-24T07:23:21.719764+00:00",
+      "last_success": "2026-12-24T07:23:21.719764+00:00",
       "status": "ok",
-      "fetched": 18
+      "fetched": 7
     },
     "physics.ao-ph": {
-      "last_attempt": "2026-12-23T07:12:01.972921+00:00",
-      "last_success": "2026-12-23T07:12:01.972921+00:00",
+      "last_attempt": "2026-12-24T07:23:21.719764+00:00",
+      "last_success": "2026-12-24T07:23:21.719764+00:00",
       "status": "ok",
-      "fetched": 4
+      "fetched": 5
     },
     "physics.geo-ph": {
-      "last_attempt": "2026-12-23T07:12:01.972921+00:00",
-      "last_success": "2026-12-23T07:12:01.972921+00:00",
+      "last_attempt": "2026-12-24T07:23:21.719764+00:00",
+      "last_success": "2026-12-24T07:23:21.719764+00:00",
       "status": "ok",
-      "fetched": 3
+      "fetched": 2
     },
     "physics.flu-dyn": {
-      "last_attempt": "2026-12-23T07:12:01.972921+00:00",
-      "last_success": "2026-12-23T07:12:01.972921+00:00",
+      "last_attempt": "2026-12-24T07:23:21.719764+00:00",
+      "last_success": "2026-12-24T07:23:21.719764+00:00",
       "status": "ok",
       "fetched": 15
     }
@@ -814,6 +814,1101 @@
   "repository": "https://github.com/PkuJunyangGroup/planet-fluid-radar",
   "papers": [
     {
+      "id": "2612.39678",
+      "version_id": "2612.39678v1",
+      "title": "Turbulent magnetic decay at low Reynolds numbers across cosmic recombination",
+      "abstract": "Primordial magnetic fields (PMFs) evolve through alternating periods of turbulent and viscous magnetohydrodynamics (MHD). Near the time of recombination, the plasma is in a highly viscous state due to the large drag imposed by free-streaming photons. The typical scaling laws derived for the inverse cascade and nonlinear evolution of kinetic and magnetic energy spectra no longer hold. In this work, we demonstrate that the conservation of ideal MHD invariants gives rise to new scaling laws and an inverse cascade even in the absence of fully developed turbulent fluid motions. In 2D nonturbulent MHD, the inverse cascade is accompanied by frequent mergers of magnetic islands. In this regime, the reconnection rate keeps pace with the delivery of magnetic flux from the merging islands, and the magnetic decay time follows the low Reynolds number analog of an eddy turnover time. Island merger events produce bursts in the fluid motion and a $k^{-2}$ kinetic energy spectrum.",
+      "published": "2026-12-23T18:26:58Z",
+      "updated": "2026-12-23T18:26:58Z",
+      "authors": [
+        "Jonathan Schiff",
+        "Axel Brandenburg"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.flu-dyn",
+        "astro-ph.CO"
+      ],
+      "url": "https://arxiv.org/abs/2612.39678",
+      "pdf": "https://arxiv.org/pdf/2612.39678v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [
+        "gfd",
+        "methods"
+      ],
+      "matches": {
+        "gfd": [
+          "inverse cascade"
+        ],
+        "methods": [
+          "scaling law"
+        ]
+      },
+      "status": "excluded",
+      "reason": "当前研究范围外的候选，供管理员复核",
+      "tags": [
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 35,
+      "fit_matches": [
+        "理论机制与尺度关系"
+      ],
+      "institutions": [
+        "Department of Physics, University of California, Santa Barbara, CA 93106, USA",
+        "Nordita, KTH Royal Institute of Technology, Stockholm University, and Uppsala University, Hannes Alfvéns väg 12, 10691 Stockholm, Sweden",
+        "The Oskar Klein Centre, Department of Astronomy, Stockholm University, 10691 Stockholm, Sweden",
+        "McWilliams Center for Cosmology & Department of Physics, Carnegie Mellon University, Pittsburgh, PA 15213, USA",
+        "School of Natural Sciences and Medicine, Ilia State University, 3-5 Cholokashvili Avenue, 0194 Tbilisi, Georgia"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Jonathan Schiff",
+          "institutions": [
+            "Department of Physics, University of California, Santa Barbara, CA 93106, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7802-0798"
+        },
+        {
+          "name": "Axel Brandenburg",
+          "institutions": [
+            "Nordita, KTH Royal Institute of Technology, Stockholm University, and Uppsala University, Hannes Alfvéns väg 12, 10691 Stockholm, Sweden",
+            "The Oskar Klein Centre, Department of Astronomy, Stockholm University, 10691 Stockholm, Sweden",
+            "McWilliams Center for Cosmology & Department of Physics, Carnegie Mellon University, Pittsburgh, PA 15213, USA",
+            "School of Natural Sciences and Medicine, Ilia State University, 3-5 Cholokashvili Avenue, 0194 Tbilisi, Georgia"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7304-021X"
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.39678v1",
+      "intro_en": "Primordial magnetic fields (PMFs) evolve through alternating periods of turbulent and viscous magnetohydrodynamics (MHD). Near the time of recombination, the plasma is in a highly viscous state due to the large drag imposed by free-streaming photons.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-24",
+      "publication_date_source": "https://arxiv.org/abs/2612.39678v1",
+      "version_date": "2026-12-23T18:26:58+00:00"
+    },
+    {
+      "id": "2612.39610",
+      "version_id": "2612.39610v1",
+      "title": "Giant planet demographics from a radial-velocity sample of 1167 FGK dwarfs: occurrence rates, planet and stellar dependencies",
+      "abstract": "The statistical properties of giant planets ($0.3 \\leq M_p \\leq 20\\,M_\\mathrm{Jup}$) across all orbital separations hold the key to unraveling the dominant mechanisms of planet formation and subsequent dynamical evolution. We aim to establish a complete, robust demographic census of giant planets orbiting a sample of 1167 FGK dwarf stars. Using the comprehensive stellar sample and 2D completeness maps from a previous work, we computed rigorous, inverse-detection-efficiency corrected occurrence rates. We uniquely modelled the underlying demographic distributions using smooth broken power laws and exponentials to mathematically constrain population turnovers along with planet and stellar dependencies. Based on 189 confirmed giant planets within 10 au, we determine integrated occurrence rates of $1.29^{+0.28}_{-0.39}\\%$ (Hot), $3.17^{+0.46}_{-0.57}\\%$ (Warm), and $10.28^{+0.85}_{-0.93}\\%$ (Cold Jupiters). The mass and semimajor axis distributions reveal distinct morphological turnovers: a broad mass peak at $\\sim 1-2.5\\,M_\\mathrm{Jup}$ followed by a steep drop-off ($\\propto m^{-1.9}$) for larger masses, and a spatial pile-up at $a \\sim 2.5\\,\\mathrm{au}$. A 2D mapping of the parameter space reveals that stellar metallicity acts as the primary bottleneck for giant planet occurrence, while stellar mass plays a modulating role. Conversely, the final planet mass correlates weakly with stellar mass and does not show strong dependence on metallicity. The mass and spatial turnovers pinpoint the efficiency limits of runaway gas accretion and the optimal physical scale for migration pile-up. [abstract abridged]",
+      "published": "2026-12-23T17:51:39Z",
+      "updated": "2026-12-23T17:51:39Z",
+      "authors": [
+        "L. Naponiello",
+        "A. S. Bonomo",
+        "B. Bitsch",
+        "A. Sozzetti",
+        "R. Wittenmyer",
+        "M. Pinamonti"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "url": "https://arxiv.org/abs/2612.39610",
+      "pdf": "https://arxiv.org/pdf/2612.39610v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [
+        "detection",
+        "evolution"
+      ],
+      "matches": {
+        "detection": [
+          "radial velocity"
+        ],
+        "evolution": [
+          "planet formation"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：radial velocity、planet formation",
+      "tags": [
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 40,
+      "fit_matches": [],
+      "institutions": [
+        "INAF – Osservatorio Astrofisico di Torino, via Osservatorio 20, 10025 Pino Torinese, Italy",
+        "Department of Physics, University College Cork, Cork, T12 R229, Ireland",
+        "University of Southern Queensland, Centre for Astrophysics, West Street, Toowoomba, QLD 4350, Australia"
+      ],
+      "author_affiliations": [
+        {
+          "name": "L. Naponiello",
+          "institutions": [
+            "INAF – Osservatorio Astrofisico di Torino, via Osservatorio 20, 10025 Pino Torinese, Italy"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "A. S. Bonomo",
+          "institutions": [
+            "INAF – Osservatorio Astrofisico di Torino, via Osservatorio 20, 10025 Pino Torinese, Italy"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "B. Bitsch",
+          "institutions": [
+            "Department of Physics, University College Cork, Cork, T12 R229, Ireland"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "A. Sozzetti",
+          "institutions": [
+            "INAF – Osservatorio Astrofisico di Torino, via Osservatorio 20, 10025 Pino Torinese, Italy"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "R. Wittenmyer",
+          "institutions": [
+            "University of Southern Queensland, Centre for Astrophysics, West Street, Toowoomba, QLD 4350, Australia"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "M. Pinamonti",
+          "institutions": [
+            "INAF – Osservatorio Astrofisico di Torino, via Osservatorio 20, 10025 Pino Torinese, Italy"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.39610v1",
+      "intro_en": "The statistical properties of giant planets ($0.3 \\leq M_p \\leq 20\\,M_\\mathrm{Jup}$) across all orbital separations hold the key to unraveling the dominant mechanisms of planet formation and subsequent dynamical evolution. We aim to establish a complete, robust demographic census of giant planets orbiting a sample of 1167 FGK dwarf stars.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-24",
+      "publication_date_source": "https://arxiv.org/abs/2612.39610v1",
+      "version_date": "2026-12-23T17:51:39+00:00"
+    },
+    {
+      "id": "2612.39547",
+      "version_id": "2612.39547v1",
+      "title": "OcMAE: Ocean Masked Autoencoders for Biogeochemistry Prediction",
+      "abstract": "Learning from sparse labeled data remains a central challenge in machine learning. While large-scale pretraining has driven major advances in domains such as computer vision and natural language processing, its potential for scientific data remains largely unexplored. We introduce Ocean Masked Autoencoders (OcMAE), a self-supervised framework that learns representations from large-scale satellite observations spanning 2003-2023 to improve downstream prediction tasks in ocean biogeochemistry. OcMAE incorporates two key components. First, it discretizes continuous satellite observations into bins, facilitating representation learning while naturally accommodating missing values. Second, it leverages large-scale satellite observations for self-supervised pretraining, enabling the model to learn informative representations of underlying biogeochemical processes. We establish a connection between masked reconstruction and the tracer transport equation, providing a physical interpretation of the learned representations and their relevance to ocean biogeochemical processes. We evaluate OcMAE on nine downstream tasks spanning different levels of data availability and complexity. OcMAE outperforms strong baselines, including random forests (RF), extreme gradient boosting (XGB), and tabular prior-data fitted networks (TabPFN), on three tasks. However, RF and XGB remain competitive and achieve better performance on certain downstream tasks, such as net primary production (NPP). These results demonstrate that large-scale self-supervised pretraining on satellite observations can improve predictive performance on selected ocean biogeochemistry tasks. We hope this work provides a useful baseline and stimulates further research into improving global ocean biogeochemical predictions through transferable representations learned from abundant unlabeled scientific data.",
+      "published": "2026-12-23T17:19:08Z",
+      "updated": "2026-12-23T17:19:08Z",
+      "authors": [
+        "Zuchuan Li",
+        "Kaishan Song",
+        "Changyou Chen",
+        "Yibin Huang",
+        "Weiyi Tang",
+        "Weilei Wang"
+      ],
+      "doi": "",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "physics.ao-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.39547",
+      "pdf": "https://arxiv.org/pdf/2612.39547v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "Duke Kunshan University",
+        "Jiangsu, China",
+        "Northeast Institute of Geography and Agroecology",
+        "Jilin, China",
+        "State University of New York at Buffalo",
+        "New York, USA",
+        "Xiamen University",
+        "Fujian, China",
+        "University of South Florida",
+        "Florida, USA"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Zuchuan Li",
+          "institutions": [
+            "Duke Kunshan University",
+            "Jiangsu, China"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Kaishan Song",
+          "institutions": [
+            "Northeast Institute of Geography and Agroecology",
+            "Jilin, China"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Changyou Chen",
+          "institutions": [
+            "State University of New York at Buffalo",
+            "New York, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Yibin Huang",
+          "institutions": [
+            "Xiamen University",
+            "Fujian, China"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Weiyi Tang",
+          "institutions": [
+            "University of South Florida",
+            "Florida, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Weilei Wang",
+          "institutions": [
+            "Xiamen University",
+            "Fujian, China"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.39547v1",
+      "intro_en": "Learning from sparse labeled data remains a central challenge in machine learning. While large-scale pretraining has driven major advances in domains such as computer vision and natural language processing, its potential for scientific data remains largely unexplored.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-24",
+      "publication_date_source": "https://arxiv.org/abs/2612.39547v1",
+      "version_date": "2026-12-23T17:19:08+00:00"
+    },
+    {
+      "id": "2612.39490",
+      "version_id": "2612.39490v1",
+      "title": "Testing Circulation-Based Emergent Constraints on Projections of Northern Hemisphere Tropical Cyclone Activity",
+      "abstract": "Links between tropical cyclone (TC) activity and the large-scale circulation, involving tropical expansion, the intertropical convergence zone (ITCZ), and vertical wind shear, are widely used to explain projected TC changes. We test whether these links act as emergent constraints, where present-day differences among models explain their differences in projected Northern Hemisphere TC activity. Across 16 examined model families, we screen 100 relationships between present-day circulation metrics and projected changes in TC frequency, timing, and location for 2020-2049 and 2070-2099. Of 16 relationships nominally significant in the near term, only one survives control of the false discovery rate. In that relationship (r~0.8), families with stronger historical vertical wind shear between 10N and 20N project smaller decreases in TC frequency. Combined with atmospheric reanalyses and model-based internal variability estimates, this relationship narrows the projected frequency change to -6% (-11% to -2%, 16th-84th percentile range) in the near term and -15% (-27% to -4%) in the late century. Its near-term significance depends on how models are grouped, and the constrained value depends on the TC detection scheme. Rather than representing local suppression of genesis by shear, the predictor reflects each model's coupled mean state, featuring a relatively warm Indo-Pacific, cool North Atlantic, and southward-displaced ITCZ. This pattern differs from the tropical Pacific SST pattern implicated in the discrepancy between observed and simulated historical SST trends. Emergent constraints on TC projections may therefore arise from differences in model mean states rather than from the mechanisms of the mean TC response.",
+      "published": "2026-12-23T16:50:28Z",
+      "updated": "2026-12-23T16:50:28Z",
+      "authors": [
+        "Megha Rao",
+        "Gan Zhang",
+        "Kevin A. Reed",
+        "Isla R. Simpson",
+        "Brian Medeiros",
+        "Kevin I. Hodges",
+        "Dan Fue"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.ao-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.39490",
+      "pdf": "https://arxiv.org/pdf/2612.39490v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [
+        "climate"
+      ],
+      "matches": {
+        "climate": [
+          "intertropical convergence zone"
+        ]
+      },
+      "status": "excluded",
+      "reason": "当前研究范围外的候选，供管理员复核",
+      "tags": [
+        "环流与波动 · Circulation & waves"
+      ],
+      "method": "keyword",
+      "fit_score": 32,
+      "fit_matches": [],
+      "institutions": [],
+      "author_affiliations": [],
+      "affiliation_status": "unavailable",
+      "affiliation_source": "https://arxiv.org/html/2612.39490v1",
+      "intro_en": "Links between tropical cyclone (TC) activity and the large-scale circulation, involving tropical expansion, the intertropical convergence zone (ITCZ), and vertical wind shear, are widely used to explain projected TC changes. We test whether these links act as emergent constraints, where present-day differences among models explain their differences in projected Northern Hemisphere TC activity.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-24",
+      "publication_date_source": "https://arxiv.org/abs/2612.39490v1",
+      "version_date": "2026-12-23T16:50:28+00:00"
+    },
+    {
+      "id": "2612.39456",
+      "version_id": "2612.39456v1",
+      "title": "False-positive microlensing free-floating planets",
+      "abstract": "Short-timescale stellar variability, particularly stellar flares, can mimic microlensing events. This could lead to false-positive detection of free-floating planets in large-scale photometric surveys. We aim to systematically investigate the extent to which the stellar flares can be misclassified as short-timescale microlensing events to quantify the expected frequency of such false positives. We performed a systematic search for stellar flares within the OGLE catalog of rotational variable stars. For each identified flare event, we fitted a point-lens microlensing model incorporating finite-source effects, alongside two distinct empirical stellar flare models. By comparing the goodness-of-fit across these models, we isolated events that are mathematically better described by microlensing and calculated the occurrence rate of such false-positives. Seven out of 176 flares were convincingly better fitted by the microlensing model than the stellar flare model implying that similar phenomenon occurs $0.0144^{+0.0090}_{-0.0065} $ per year per spotted star. We also estimated masses of these putative planets and found a range comparable to Earth's and Jupiter's. While the vast majority of stellar flares can be distinguished from microlensing events using standard light-curve modeling, a non-negligible fraction remains a source of contamination. The proper recognition of these rare impostors is crucial for accurate derivation of mass function of free-floating planets in current and future high-cadence surveys.",
+      "published": "2026-12-23T16:27:36Z",
+      "updated": "2026-12-23T16:27:36Z",
+      "authors": [
+        "M. O. Celiński",
+        "R. Poleski"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM",
+        "astro-ph.SR"
+      ],
+      "url": "https://arxiv.org/abs/2612.39456",
+      "pdf": "https://arxiv.org/pdf/2612.39456v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "行星科学拓展阅读",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "author_affiliation_status": "unavailable",
+      "institutions": [
+        "Astronomical Observatory, University of Warsaw, Al. Ujazdowskie 4, 00-478 Warsaw, Poland"
+      ],
+      "author_affiliations": [],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.39456v1",
+      "intro_en": "Short-timescale stellar variability, particularly stellar flares, can mimic microlensing events. This could lead to false-positive detection of free-floating planets in large-scale photometric surveys.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-24",
+      "publication_date_source": "https://arxiv.org/abs/2612.39456v1",
+      "version_date": "2026-12-23T16:27:36+00:00"
+    },
+    {
+      "id": "2612.39438",
+      "version_id": "2612.39438v1",
+      "title": "Complete causal Green's tensor for an elastic half-space under a moving surface point load: Cagniard--de Hoop formulation and benchmark",
+      "abstract": "Moving-load elastodynamic solutions in an elastic half-space are fundamental to soil dynamics, transportation-induced ground vibration, and near-surface seismology. Canonical 3-D Cagniard-de Hoop moving-load solutions treat only a vertical surface force, whereas realistic loads also apply longitudinal and lateral horizontal tractions that excite SH waves. We derive the complete 3x3 causal unit-step surface-force Green tensor G_jm(x,t;c) - the displacement generated by a unit force switched on at t=0 and translated at constant speed c on a homogeneous isotropic elastic half-space. The Cagniard-de Hoop method reduces all three source columns to five time-domain wave families (P, S1, S2, S-P, and SH), with generalized all-speed moving-source pole residues and the continuous x3 to 0+ surface limit. The stationary (c to 0) limit agrees with the Johnson tensor to 8.57e-10 and with the Kausel-Lamb surface step response (6.1e-4 pre-Rayleigh and 4.3e-6 late tail on G33). At finite speeds and buried receivers, all nine slots close against numerical full-plane inversion (median relative error 2.67e-5 across 45 cases) and against a semi-analytic solver (SAM) across subsonic (M_S=0.25), transonic (M_S=1.2), and supersonic (M_S=2.2) speeds (r at least 0.9990, relative L2 misfit 0.12 to 4.72 percent under 0.04-s Gaussian low-pass filtering). At the exact free surface, the Cauchy-principal-value formulation is verified by a scalar SH signed-curl oracle, with horizontal curl errors at most 0.0030 percent at the two tested nonzero speeds (c/C_S=0.7,1.3). Soft-soil tests (C_S=100 m/s, nu=0.25 to 0.45) quantify critical-speed amplification, opposite nu-trends in vertical motion, and borehole depth decay. Together, the formulation, verified solver, and archived benchmarks provide a complete homogeneous-half-space reference for calibrating layered and damped moving-load models.",
+      "published": "2026-12-23T16:16:31Z",
+      "updated": "2026-12-23T16:16:31Z",
+      "authors": [
+        "Shaoqian Hu",
+        "Xiaohuan Jiang"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.geo-ph",
+        "physics.class-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.39438",
+      "pdf": "https://arxiv.org/pdf/2612.39438v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [
+        "海冰与表层 · Ice & surface",
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "Hubei Subsurface Multi-scale Key Imaging Laboratory, School of Geophysics and Geomatics, China University of Geosciences, Wuhan, 430074, China",
+        "School of Civil Engineering and Architecture, Wuhan Polytechnic University, Wuhan, 430023, China"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Shaoqian Hu",
+          "institutions": [
+            "Hubei Subsurface Multi-scale Key Imaging Laboratory, School of Geophysics and Geomatics, China University of Geosciences, Wuhan, 430074, China"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Xiaohuan Jiang",
+          "institutions": [
+            "School of Civil Engineering and Architecture, Wuhan Polytechnic University, Wuhan, 430023, China"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.39438v1",
+      "intro_en": "Moving-load elastodynamic solutions in an elastic half-space are fundamental to soil dynamics, transportation-induced ground vibration, and near-surface seismology. Canonical 3-D Cagniard-de Hoop moving-load solutions treat only a vertical surface force, whereas realistic loads also apply longitudinal and lateral horizontal tractions that excite SH waves.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-24",
+      "publication_date_source": "https://arxiv.org/abs/2612.39438v1",
+      "version_date": "2026-12-23T16:16:31+00:00"
+    },
+    {
+      "id": "2612.39421",
+      "version_id": "2612.39421v1",
+      "title": "Predictive Design of Chirality through Fluid Flow Induced Fiber Twisting",
+      "abstract": "Chiral materials with strong chiroptical and electronic responses are of considerable interest for applications in sensing, spintronics, photonics, quantum technologies, and asymmetric catalysis. Meniscus-guided deposition, a scalable coating process, produces chiral fiber assemblies across biological, polymer, and nanocrystal systems and has yielded exceptionally strong chiroptical responses in nanocrystal films, but no unifying theory explains how the chirality emerges, which limits rational design. Here, we develop a predictive model for controlling chirality formation during the meniscus- guided deposition of fibrous magic-size clusters. We establish a quantitative relationship linking the geometric chirality of the deposited film to fiber orientation, fluid vorticity, and deposition rate. The model is first validated against a previously established deposition process and is then used to design a modified blade-coating geometry that produces uniform homochiral domains as large as 70 mm2, a record for bottom-up approaches, with g-factors up to 0.15. Because the underlying physical principles are general, we expect the framework to extend to a broad class of energetically degenerate chromophore systems composed of fiber-like building blocks or assemblies, providing a pathway toward the predictive and scalable manufacturing of highly chiral materials.",
+      "published": "2026-12-23T16:09:25Z",
+      "updated": "2026-12-23T16:09:25Z",
+      "authors": [
+        "River B. Carson",
+        "W. Cade Reinberger",
+        "Hantao Li",
+        "James Fang",
+        "Reilly P. Lynch",
+        "Thomas J. Ugras",
+        "Kam C. Ng",
+        "Steven J. Weinstein",
+        "Richard D. Robinson"
+      ],
+      "doi": "",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "cond-mat.mes-hall",
+        "cond-mat.soft",
+        "physics.app-ph",
+        "physics.flu-dyn"
+      ],
+      "url": "https://arxiv.org/abs/2612.39421",
+      "pdf": "https://arxiv.org/pdf/2612.39421v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [],
+      "author_affiliations": [],
+      "affiliation_status": "unavailable",
+      "affiliation_source": "https://arxiv.org/html/2612.39421v1",
+      "intro_en": "Chiral materials with strong chiroptical and electronic responses are of considerable interest for applications in sensing, spintronics, photonics, quantum technologies, and asymmetric catalysis. Meniscus-guided deposition, a scalable coating process, produces chiral fiber assemblies across biological, polymer, and nanocrystal systems and has yielded exceptionally strong chiroptical responses in nanocrystal films, but no unifying theory explains how the chirality emerges, which limits rational design.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-24",
+      "publication_date_source": "https://arxiv.org/abs/2612.39421v1",
+      "version_date": "2026-12-23T16:09:25+00:00"
+    },
+    {
+      "id": "2612.39386",
+      "version_id": "2612.39386v1",
+      "title": "PARA: Patch-based Adaptive multi-Resolution, time-Advancing and scale-equivariant neural hyperbolic PDE solver",
+      "abstract": "We present PARA, a simple and yet effective unified framework for advancing multi-resolution states of hyperbolic PDEs. By representing the spatial solution as a tree of independent local patches at varying resolutions (TreeGrid), PARA shifts structural complexity out of the neural network. The future state of each patch is predicted concurrently using a lightweight network from its localized neighborhood (stencil). Restricting the network to the stencil of a patch gives it an inductive bias towards locality while errors fall and flatten once the stencil captures the physical domain of dependence, in contrast to whole-frame models which capture the entire domain yet yield higher errors. Crucially, we introduce scale normalization, which uses the scaling symmetry of the Euler equations to make the solver scale-equivariant by construction, so a single network learns the solution map in dimensionless units. By expanding the TreeGrid into a hierarchy of dense grids, one per resolution level (MultiGrid), PARA cuts every patch with its halo into a stencil of one shape, so all levels advance in a single batched tensor operation. On the $γ= 1.4$ subset of the Well's challenging compressible Euler benchmark, our symmetry-driven, patch-based approach achieves exceptional accuracy and generalization across spatial resolutions, outperforming whole-frame single-resolution SOTA neural solvers in one-step accuracy and in autoregressive rollouts under identical capacity restrictions. Without retraining, PARA also generalizes to an unseen flow, the Kelvin-Helmholtz instability.",
+      "published": "2026-12-23T15:49:53Z",
+      "updated": "2026-12-23T15:49:53Z",
+      "authors": [
+        "Christopher Sven Olsson",
+        "Chi-Keung Tang"
+      ],
+      "doi": "",
+      "categories": [
+        "cs.LG",
+        "math.NA",
+        "physics.flu-dyn"
+      ],
+      "url": "https://arxiv.org/abs/2612.39386",
+      "pdf": "https://arxiv.org/pdf/2612.39386v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [
+        "流体与不稳定性 · Fluid dynamics"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "author_affiliation_status": "unavailable",
+      "institutions": [
+        "Department of Mechanical and Aerospace Engineering",
+        "Department of Computer Science and EngineeringThe Hong Kong University of Science and Technology"
+      ],
+      "author_affiliations": [],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.39386v1",
+      "intro_en": "We present PARA, a simple and yet effective unified framework for advancing multi-resolution states of hyperbolic PDEs. By representing the spatial solution as a tree of independent local patches at varying resolutions (TreeGrid), PARA shifts structural complexity out of the neural network.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-23",
+      "publication_date_source": "https://arxiv.org/abs/2612.39386v1",
+      "version_date": "2026-12-23T15:49:53+00:00"
+    },
+    {
+      "id": "2612.39291",
+      "version_id": "2612.39291v1",
+      "title": "Most Cold Jupiters Have Near-Coplanar Hot Super-Earth Companions",
+      "abstract": "We conduct a uniform TESS transit search across 509 cold Jupiter (CJ; $M_{p} < 13\\,M_{J}$, $P > 300\\,$d) hosts from the Gaia Data Release 4 (DR4) astrometric gold sample, and identify seven hot super-Earths (HSEs; $1 \\le R_{p} \\le 4\\,R_\\oplus$, $1 \\le P \\le 10\\,$d) around six stars. Using Gaia DR4 epoch astrometry, we also derive orbital inclinations for 115 radial-velocity (RV) CJs from an earlier study. The joint sample consists of 620 unique CJ hosts and 12 transiting HSEs around ten stars. By explicitly incorporating transit probabilities and TESS detection completeness, we jointly constrain the HSE occurrence enhancement factor $f$ in CJ systems and their mutual inclination distribution. In both samples, CJs with detected HSEs are strongly concentrated near edge-on orbits, yielding a root-mean-square true mutual inclination of $σ_i = 16.7^{+5.2}_{-3.7}{}^\\circ$. While RV and Gaia CJs are preferentially edge-on and face-on, respectively, the overall inclination distribution remains close to isotropic, so mutual inclinations have a negligible impact on the inferred enhancement, so mutual inclinations have a negligible impact on the inferred enhancement. We measure an HSE enhancement factor of $f = 6.6^{+2.7}_{-2.1}$ (Gaia sample), $6.3^{+3.0}_{-2.3}$ (RV sample), and $6.1^{+1.9}_{-1.6}$ (combined sample), ruling out no enhancement ($f=1$) at $4.8σ$ for the combined sample. Accounting for the HSE multiplicity, the fraction of CJ hosts with at least one HSE is $P(\\mathrm{HSE}\\mid\\mathrm{CJ}) = 69^{+21}_{-18}\\%$. Thus, most cold Jupiters have nearly coplanar HSE companions, while their inclination-eccentricity distribution points to diverse dynamical origins that warrant further study.",
+      "published": "2026-12-23T15:07:25Z",
+      "updated": "2026-12-23T15:07:25Z",
+      "authors": [
+        "Quanyi Liu",
+        "Qingru Hu",
+        "Wei Zhu"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "url": "https://arxiv.org/abs/2612.39291",
+      "pdf": "https://arxiv.org/pdf/2612.39291v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "行星科学拓展阅读",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "Department of Astronomy, Tsinghua University, Beijing 100084, China"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Quanyi Liu (刘权毅)",
+          "institutions": [
+            "Department of Astronomy, Tsinghua University, Beijing 100084, China"
+          ],
+          "orcid": "https://orcid.org/0009-0007-6412-0545"
+        },
+        {
+          "name": "Qingru Hu (胡清茹)",
+          "institutions": [
+            "Department of Astronomy, Tsinghua University, Beijing 100084, China"
+          ],
+          "orcid": "https://orcid.org/0009-0007-9015-9451"
+        },
+        {
+          "name": "Wei Zhu (祝伟)",
+          "institutions": [
+            "Department of Astronomy, Tsinghua University, Beijing 100084, China"
+          ],
+          "orcid": "https://orcid.org/0000-0003-4027-4711"
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.39291v1",
+      "intro_en": "We conduct a uniform TESS transit search across 509 cold Jupiter (CJ; $M_{p} < 13\\,M_{J}$, $P > 300\\,$d) hosts from the Gaia Data Release 4 (DR4) astrometric gold sample, and identify seven hot super-Earths (HSEs; $1 \\le R_{p} \\le 4\\,R_\\oplus$, $1 \\le P \\le 10\\,$d) around six stars. Using Gaia DR4 epoch astrometry, we also derive orbital inclinations for 115 radial-velocity (RV) CJs from an earlier study.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-23",
+      "publication_date_source": "https://arxiv.org/abs/2612.39291v1",
+      "version_date": "2026-12-23T15:07:25+00:00"
+    },
+    {
+      "id": "2612.39263",
+      "version_id": "2612.39263v1",
+      "title": "TESSting the relation between inner transiting planets and outer astrometric giants using Gaia DR4",
+      "abstract": "The correlation between inner small planets and outer giant planets provides a key constraint on models of planet formation and evolution, but its strength has been debated. Here, we investigate the correlation using two homogeneous datasets: transiting planets from TESS and astrometric planets from Gaia DR4, compared with matched control stars. We find that TESS objects of interest are twice as likely ($2.1^{+0.6}_{-0.6}$, $2.4σ$) to host outer giant planets as the control sample. Vice versa, Gaia astrometric giant planet candidates are twice as likely to host a TOI as the control ($2.2^{+0.5}_{-0.5}$, $3.0σ$). These correlations persist for the more reliable candidates, and show no significant dependence on stellar metallicity or stellar mass. The enhancement around brown-dwarf companions ($3.0^{+3.1}_{-1.6}$) is consistent with that around planetary mass companions (ratio $1.0^{+0.9}_{-0.5}$), but is not detected around stellar-mass companions. The distributions of inner planet size and period and of outer companion mass, period, semi-major axis, and eccentricity do not differ significantly from the controls, and inner and outer planets are uncorrelated in size, period and mass-period slope, consistent with a random pairing. The only, tentative, exception is a lack of giants ($R\\geq6 R_\\oplus$) with short ($<$8 d) orbital periods around astrometric exoplanet hosts. An elegant interpretation of these results is that the formation of inner and outer planets is not connected, as if they were drawn independently from their respective occurrence rate distributions, with the apparent correlation arising because $53^{+10}_{-13}\\%$ of stars do not form any detectable planets.",
+      "published": "2026-12-23T14:57:42Z",
+      "updated": "2026-12-23T14:57:42Z",
+      "authors": [
+        "Gijs D. Mulders"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "url": "https://arxiv.org/abs/2612.39263",
+      "pdf": "https://arxiv.org/pdf/2612.39263v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [
+        "evolution"
+      ],
+      "matches": {
+        "evolution": [
+          "planet formation"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：planet formation",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 31,
+      "fit_matches": [],
+      "institutions": [
+        "Instituto de Astrofísica, Pontificia Universidad Católica de Chile, Av. Vicuña Mackenna 4860, 7820436 Macul, Santiago, Chile"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Gijs D. Mulders",
+          "institutions": [
+            "Instituto de Astrofísica, Pontificia Universidad Católica de Chile, Av. Vicuña Mackenna 4860, 7820436 Macul, Santiago, Chile"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.39263v1",
+      "intro_en": "The correlation between inner small planets and outer giant planets provides a key constraint on models of planet formation and evolution, but its strength has been debated. Here, we investigate the correlation using two homogeneous datasets: transiting planets from TESS and astrometric planets from Gaia DR4, compared with matched control stars.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-23",
+      "publication_date_source": "https://arxiv.org/abs/2612.39263v1",
+      "version_date": "2026-12-23T14:57:42+00:00"
+    },
+    {
+      "id": "2612.39178",
+      "version_id": "2612.39178v1",
+      "title": "Geometry-Generalizable Generative Implicit Neural Representation for Multi-Field Reconstruction from Sparse Velocity Measurements",
+      "abstract": "We introduce Geometry-Generalizable Generative Implicit Neural Representation (G3INR) for reconstructing multiple flow fields on geometries unseen during training. G3INR takes the known geometry, available case parameters, and sparse measurements of both velocity components at a single instant. Cross-attention relates the measurements to the geometry before the encoder pools a variable number of observations into a fixed set of latent vectors. A shared coordinate decoder reconstructs velocity and pressure at locations chosen independently of the sensors. Depending on the flow, it also predicts temperature or turbulent kinematic viscosity. Only velocity is measured. Conditional rectified flow in latent space generates repeated reconstructions whose spread helps locate large errors. We train separate models for four two-dimensional flow problems. With velocity sampled at 5% of the points, mean relative $L_2$ errors over 200 unseen airfoils (AirfRANS) are 5.04% for pressure and 4.43% for turbulent kinematic viscosity. In unsteady pipe flow (SURF) at the same sampling rate, mean pressure and temperature errors are 70.5% and 26.5% lower, respectively, than for a model retrained with standardized velocities set to zero at the same sensors. Among nodes without sensors, the 20% with the largest spread account for 64.2% of the squared velocity error in SURF and 57.0% of the squared pressure error in channel flow past obstacles (ObstacleFlow). In the wakes of paired obstacles, however, this channel-wide ranking captures only 21.9% of the squared pressure error, close to the 20% expected by chance.",
+      "published": "2026-12-23T14:19:51Z",
+      "updated": "2026-12-23T14:19:51Z",
+      "authors": [
+        "Jiawei Wu",
+        "Wang Han",
+        "Lijun Yang"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.flu-dyn"
+      ],
+      "url": "https://arxiv.org/abs/2612.39178",
+      "pdf": "https://arxiv.org/pdf/2612.39178v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "School of Astronautics, Beihang University, Beijing 100191, China.",
+        "National Key Laboratory of Aerospace Liquid Propulsion, Beihang University, Beijing 100191, China."
+      ],
+      "author_affiliations": [
+        {
+          "name": "Jiawei Wu",
+          "institutions": [
+            "School of Astronautics, Beihang University, Beijing 100191, China."
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Wang Han",
+          "institutions": [
+            "School of Astronautics, Beihang University, Beijing 100191, China.",
+            "National Key Laboratory of Aerospace Liquid Propulsion, Beihang University, Beijing 100191, China."
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Lijun Yang",
+          "institutions": [
+            "School of Astronautics, Beihang University, Beijing 100191, China.",
+            "National Key Laboratory of Aerospace Liquid Propulsion, Beihang University, Beijing 100191, China."
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.39178v1",
+      "intro_en": "We introduce Geometry-Generalizable Generative Implicit Neural Representation (G3INR) for reconstructing multiple flow fields on geometries unseen during training. G3INR takes the known geometry, available case parameters, and sparse measurements of both velocity components at a single instant.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-23",
+      "publication_date_source": "https://arxiv.org/abs/2612.39178v1",
+      "version_date": "2026-12-23T14:19:51+00:00"
+    },
+    {
+      "id": "2612.39110",
+      "version_id": "2612.39110v1",
+      "title": "Gaia-15: A wide binary with a transiting brown dwarf and a transiting sub-Saturn candidate found with Gaia DR4 astrometry and TESS",
+      "abstract": "Transiting brown dwarfs with measured masses, radii, and ages are benchmarks for substellar evolution models. This is particularly true for objects on longer orbits, which are little affected by irradiation from their host star. In this Letter, we report the discovery of Gaia-15 B b (Gaia-BDASOI-00386, TIC 339573920 b), a mildly irradiated brown dwarf on a 74.16-day orbit around a K dwarf. The object was first identified from Gaia DR4 astrometry, and subsequently found to transit in archival TESS photometry on two occasions. A joint fit of the Gaia DR4 epoch astrometry, the Gaia RVS epoch radial velocities, and both TESS transits reveals a 51.1 $\\pm$ 3.1 MJup brown dwarf with a radius of 0.98 $\\pm$ 0.06 RJup. Its host, Gaia-15 B, is the secondary component of a wide stellar binary with the G dwarf Gaia-15 A at a projected separation of 5200 au. A 13.5-day photometric modulation of the primary, inferred from Gaia DR4 photometry, suggests a gyrochronological age of 1.4 $\\pm$ 0.4 Gyr. At this age, the measured radius lies about 1.7$σ$ above cloud-free evolution models but agrees with cloudy ones. Gaia-15 A itself hosts a planet candidate, identified from a single 4.1 ppt transit in TESS photometry. This corresponds to a 5.9 $\\pm$ 0.4 R$_\\oplus$ sub-Saturn, most likely on a 30-120-day orbit. Statistical validation with TRICERATOPS lends a high credibility (98 %) to a planetary nature of the signal. These objects stand out as the first binary system in which one star hosts a transiting brown dwarf and the other a transiting planet candidate.",
+      "published": "2026-12-23T13:45:52Z",
+      "updated": "2026-12-23T13:45:52Z",
+      "authors": [
+        "Luis Thomas",
+        "Monika Lendl",
+        "Damien Ségransan"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "url": "https://arxiv.org/abs/2612.39110",
+      "pdf": "https://arxiv.org/pdf/2612.39110v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "行星科学拓展阅读",
+      "tags": [
+        "云与辐射 · Clouds & radiation"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "author_affiliation_status": "unavailable",
+      "institutions": [
+        "Observatoire de Genève, Département d’Astronomie, Université de Genève, Chemin Pegasi 51b, 1290 Versoix, Switzerland"
+      ],
+      "author_affiliations": [],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.39110v1",
+      "intro_en": "Transiting brown dwarfs with measured masses, radii, and ages are benchmarks for substellar evolution models. This is particularly true for objects on longer orbits, which are little affected by irradiation from their host star.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-23",
+      "publication_date_source": "https://arxiv.org/abs/2612.39110v1",
+      "version_date": "2026-12-23T13:45:52+00:00"
+    },
+    {
+      "id": "2612.39044",
+      "version_id": "2612.39044v1",
+      "title": "Why does added mass govern viscous-force partitioning on ellipsoids?",
+      "abstract": "How the viscous-pressure force is related to the viscous-stress force on a nonspherical body remains unresolved beyond restricted creeping-flow results. Here, combining numerical simulations with an analytical derivation, we establish an exact geometric identity for ellipsoidal bodies in unbounded incompressible flows: along each principal axis, the ratio of the viscous-pressure to viscous-stress force is precisely the corresponding inviscid added-mass coefficient. This relation is independent of Reynolds number, interfacial mobility, flow inhomogeneity and even unsteadiness, and extends to arbitrarily oriented ellipsoids through the added-mass tensor. Numerical simulations of oblate, prolate and triaxial ellipsoids corroborate the analytical predictions over a broad range of flow and interfacial conditions. We show that this unexpected correspondence originates from a geometric property of ellipsoids: the auxiliary potential varies linearly with the corresponding coordinate over the entire surface, making the viscous-force partition mathematically equivalent to the inviscid added-mass response. The previously established one-half law for spheres (Long, Ni, Zhang, Phys. Rev. Lett., 2026) emerges as the isotropic limit of this general identity. Beyond ellipsoids, composite-spheroid calculations reveal how departures from this geometric identity arise through the weighting and cancellation of local shear stresses.",
+      "published": "2026-12-23T13:00:59Z",
+      "updated": "2026-12-23T13:00:59Z",
+      "authors": [
+        "Tian Long",
+        "Jie Zhang"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.flu-dyn"
+      ],
+      "url": "https://arxiv.org/abs/2612.39044",
+      "pdf": "https://arxiv.org/pdf/2612.39044v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [
+        "海冰与表层 · Ice & surface",
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "author_affiliation_status": "unavailable",
+      "institutions": [
+        "\\aff1State Key Laboratory for Strength and Vibration of Mechanical Structures, School of Aerospace, Xi’an Jiaotong University, Xi’an, Shaanxi 710049, PR China"
+      ],
+      "author_affiliations": [],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.39044v1",
+      "intro_en": "How the viscous-pressure force is related to the viscous-stress force on a nonspherical body remains unresolved beyond restricted creeping-flow results. Here, combining numerical simulations with an analytical derivation, we establish an exact geometric identity for ellipsoidal bodies in unbounded incompressible flows: along each principal axis, the ratio of the viscous-pressure to viscous-stress force is precisely the corresponding inviscid added-mass coefficient.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-23",
+      "publication_date_source": "https://arxiv.org/abs/2612.39044v1",
+      "version_date": "2026-12-23T13:00:59+00:00"
+    },
+    {
+      "id": "2612.38928",
+      "version_id": "2612.38928v1",
+      "title": "A harmonised multiscale dataset of human and Earth systems across political jurisdictions",
+      "abstract": "Coupled human and Earth system processes unfold across nested geographical scales. However, environmental observations sit on regular grids whereas socioeconomic statistics follow political borders that change over time. Analyses confined to a single scale miss substantial within-country variation, and moving across scales without aligned boundaries, valid cells, and weights introduces silent inconsistencies. We present Matrioskale, a harmonised multiscale dataset of 19,137 human and Earth system indicators drawn from 80 open sources across 28 domains. Spanning mainly 1850-2025, it links four nested levels - 3,205 first-order subnational regions, 260 versioned countries and territories, 973 country groups in 54 international partitions, and the globe - alongside geodesic coastal bands. Exact polygon-grid intersections provide both territorial and population-weighted averages (which can shift a country's mean temperature by more than 10 degrees C), and differences from publisher-reported totals are documented and attributed. Matrioskale allows researchers to test how geographical scale, shifting borders, and aggregation weights shape coupled human-Earth measurements.",
+      "published": "2026-12-23T11:55:29Z",
+      "updated": "2026-12-23T11:55:29Z",
+      "authors": [
+        "Carlos Rodriguez-Pardo",
+        "Massimo Tavoni"
+      ],
+      "doi": "",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "econ.GN",
+        "physics.ao-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.38928",
+      "pdf": "https://arxiv.org/pdf/2612.38928v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "Department of Management, Economics and Industrial Engineering, Politecnico di Milano, Milan, Italy",
+        "RFF-CMCC European Institute on Economics and the Environment, Milan, Italy",
+        "CMCC Foundation – Euro-Mediterranean Center on Climate Change, Lecce, Italy",
+        "carlos.rodriguezpardo.jimenez@gmail.com"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Carlos Rodriguez-Pardo",
+          "institutions": [
+            "Department of Management, Economics and Industrial Engineering, Politecnico di Milano, Milan, Italy",
+            "RFF-CMCC European Institute on Economics and the Environment, Milan, Italy"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Massimo Tavoni",
+          "institutions": [
+            "Department of Management, Economics and Industrial Engineering, Politecnico di Milano, Milan, Italy",
+            "RFF-CMCC European Institute on Economics and the Environment, Milan, Italy",
+            "CMCC Foundation – Euro-Mediterranean Center on Climate Change, Lecce, Italy"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.38928v1",
+      "intro_en": "Coupled human and Earth system processes unfold across nested geographical scales. However, environmental observations sit on regular grids whereas socioeconomic statistics follow political borders that change over time.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-23",
+      "publication_date_source": "https://arxiv.org/abs/2612.38928v1",
+      "version_date": "2026-12-23T11:55:29+00:00"
+    },
+    {
+      "id": "2612.38923",
+      "version_id": "2612.38923v1",
+      "title": "Resolving and Reversing the Shower Curtain Effect",
+      "abstract": "Why the shower curtain draws inward, even in cold showers, is an unresolved scientific question. Combining a 2D model, 3D flow simulations, and experiments, we show that the shower curtain effect results from a spray-driven vortex and thermal buoyancy on roughly equal footing, with evaporation effects nearly canceling. In cold, low-flow showers, buoyancy works in the opposite direction and can overcome the vortex, pushing the curtain outward (reverse shower curtain effect). Because free-hanging curtains respond to torque, opposing pressures at different heights can reverse it even for net inward suction.",
+      "published": "2026-12-23T11:51:24Z",
+      "updated": "2026-12-23T11:51:24Z",
+      "authors": [
+        "Sigbjørn Løland Bore"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.flu-dyn"
+      ],
+      "url": "https://arxiv.org/abs/2612.38923",
+      "pdf": "https://arxiv.org/pdf/2612.38923v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [
+        "环流与波动 · Circulation & waves",
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "Hylleraas Centre for Quantum Molecular Sciences, Department of Chemistry, University of Oslo, PO Box 1033 Blindern, 0315 Oslo, Norway"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Sigbjørn Løland Bore",
+          "institutions": [
+            "Hylleraas Centre for Quantum Molecular Sciences, Department of Chemistry, University of Oslo, PO Box 1033 Blindern, 0315 Oslo, Norway"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.38923v1",
+      "intro_en": "Why the shower curtain draws inward, even in cold showers, is an unresolved scientific question. Combining a 2D model, 3D flow simulations, and experiments, we show that the shower curtain effect results from a spray-driven vortex and thermal buoyancy on roughly equal footing, with evaporation effects nearly canceling.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-23",
+      "publication_date_source": "https://arxiv.org/abs/2612.38923v1",
+      "version_date": "2026-12-23T11:51:24+00:00"
+    },
+    {
+      "id": "2612.38912",
+      "version_id": "2612.38912v1",
+      "title": "Multiscale atmospheric information improves high-resolution AI prediction of regional high-impact weather",
+      "abstract": "Accurate prediction of high-impact weather requires capturing both large-scale atmospheric conditions and the energy cascade processes that shape fine-scale atmospheric structures. This requirement challenges existing global AI weather forecasting models and motivates the development of high-resolution regional models. Here, we constructed a 0.1° dataset through dynamical downscaling and developed Tianxing-RHRES, a regional AI model that efficiently integrates information associated with cross-scale energy transport to predict atmospheric states at 0.1° spatial resolution and 6-h intervals. Compared with ERA5, the downscaled dataset better represents extreme weather events and fine-scale atmospheric structures. Tianxing-RHRES outperforms Aurora and IFS-HRES for most variables and lead times and better reproduces the intensity and structural evolution of typhoons, heatwaves, Meiyu fronts and Northeast China cold vortices. Background feature-replacement experiments reveal that Tianxing-RHRES adaptively captures the large-scale circulation features, fine-scale local signals and energy cascade processes linking them required for accurate prediction of extreme-event intensity. These findings demonstrate that high-quality data are a prerequisite for skillful AI weather prediction, while more appropriate modeling strategies can further enhance forecast skill.",
+      "published": "2026-12-23T11:47:44Z",
+      "updated": "2026-12-23T11:47:44Z",
+      "authors": [
+        "Shijin Yuan",
+        "Ao Li",
+        "Bin Mu",
+        "Bo Qin",
+        "Tianyu Shen",
+        "Yuxuan Chen",
+        "Xingzhou Wang"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.ao-ph",
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.38912",
+      "pdf": "https://arxiv.org/pdf/2612.38912v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [
+        "环流与波动 · Circulation & waves"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [],
+      "author_affiliations": [],
+      "affiliation_status": "unavailable",
+      "affiliation_source": "https://arxiv.org/html/2612.38912v1",
+      "intro_en": "Accurate prediction of high-impact weather requires capturing both large-scale atmospheric conditions and the energy cascade processes that shape fine-scale atmospheric structures. This requirement challenges existing global AI weather forecasting models and motivates the development of high-resolution regional models.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-23",
+      "publication_date_source": "https://arxiv.org/abs/2612.38912v1",
+      "version_date": "2026-12-23T11:47:44+00:00"
+    },
+    {
+      "id": "2612.38832",
+      "version_id": "2612.38832v1",
+      "title": "A three-dimensional gas-kinetic scheme for hypersonic flows in thermochemical nonequilibrium",
+      "abstract": "We develop a three-dimensional reactive two-temperature gas-kinetic scheme (R2T-GKS) for hypersonic flows in thermochemical nonequilibrium. The scheme couples finite-rate air chemistry, vibrational relaxation and species transport. The finite-volume update advances the mass and momentum of each of five neutral species and two mixture energies, total and vibrational--electronic. Moments of reconstructed species distributions give the interface fluxes, including the enthalpy carried by diffusion. We derive the interspecies drag coefficients from binary diffusivities to recover Stefan--Maxwell diffusion in smooth, nonreacting flows with fast mechanical relaxation. A catalytic kinetic wall boundary condition redistributes the incident mass among the emitted species according to the prescribed catalytic efficiencies while conserving each element. The incident and emitted distributions also yield the wall heat flux. We verify the source terms in a homogeneous reactor. In a smooth periodic diffusion test on 128 cells, the diffusion fluxes differ from an independent Stefan--Maxwell solution by 0.163% in the relative $L_2$ norm. In a linearized steady diffusion test with constant drag, the corrected interface flux removes a uniform bias in the species mass flux. For the HEG 627 cylinder, full catalysis increases near-stagnation heating by 10.85% relative to a non-catalytic wall. For the ELECTRE blunt cone, we compare the predicted wall heat flux with flight measurements and the bow-shock stand-off distance with published numerical results. For Apollo AS-202, the mean absolute difference from the flight medians at 19 calorimeters is 1.67 $\\mathrm{kW/m^2}$ over a measured range of 1.22--43.74 $\\mathrm{kW/m^2}$. Local afterbody heating remains sensitive to mesh resolution and iteration history.",
+      "published": "2026-12-23T11:04:21Z",
+      "updated": "2026-12-23T11:04:21Z",
+      "authors": [
+        "Xingjian Gao",
+        "Xing Ji"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.flu-dyn"
+      ],
+      "url": "https://arxiv.org/abs/2612.38832",
+      "pdf": "https://arxiv.org/pdf/2612.38832v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [
+        "热输送 · Heat transport",
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [],
+      "author_affiliations": [
+        {
+          "name": "Xingjian Gao",
+          "institutions": [],
+          "orcid": null
+        },
+        {
+          "name": "Xing Ji",
+          "institutions": [],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "unavailable",
+      "affiliation_source": "https://arxiv.org/html/2612.38832v1",
+      "intro_en": "We develop a three-dimensional reactive two-temperature gas-kinetic scheme (R2T-GKS) for hypersonic flows in thermochemical nonequilibrium. The scheme couples finite-rate air chemistry, vibrational relaxation and species transport.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-23",
+      "publication_date_source": "https://arxiv.org/abs/2612.38832v1",
+      "version_date": "2026-12-23T11:04:21+00:00"
+    },
+    {
+      "id": "2612.38622",
+      "version_id": "2612.38622v1",
+      "title": "Elasticity-driven mode selection in three-dimensional instabilities of falling viscoelastic films",
+      "abstract": "We investigate the three-dimensional secondary instability of finite-amplitude travelling waves in a gravity-driven Oldroyd-B film. An eight-equation integral boundary-layer model is developed by retaining the film thickness, the streamwise and spanwise flow rates, and five depth-integrated polymeric stresses. The model reproduces the primary instability of the uniform film in the long-wave regime and is then used to compute periodic $γ_2$ travelling waves. Their stability is examined using Bloch--Floquet disturbances characterized by a spanwise wavenumber and a streamwise Floquet parameter. The results show that the stabilizing--destabilizing duality of elasticity found in two-dimensional primary instability persists in the three-dimensional secondary instability of finite-amplitude waves. Increasing the Weissenberg number can either promote or suppress disturbance growth, depending on the base-wave and spanwise scales, and can produce non-monotonic and re-entrant unstable regions. More importantly, elasticity and the spanwise wavenumber affect not only the growth-rate magnitude and unstable bandwidth but also the competition among synchronous, subharmonic and higher-period modes. Nonlinear simulations initialized with the dominant eigenfunctions connect this spectral reorganization to distinct aligned, staggered and higher-period surface patterns. The higher-period mode additionally exhibits a spanwise phase drift, producing an obliquely propagating three-dimensional structure in the laboratory frame. Thus, elasticity reorganizes the secondary-instability spectrum rather than simply amplifying or attenuating a fixed instability mechanism.",
+      "published": "2026-12-23T08:58:26Z",
+      "updated": "2026-12-23T08:58:26Z",
+      "authors": [
+        "Weiyang Jiang",
+        "Demetrios T. Papageorgiou",
+        "Zijing Ding"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.flu-dyn"
+      ],
+      "url": "https://arxiv.org/abs/2612.38622",
+      "pdf": "https://arxiv.org/pdf/2612.38622v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [
+        "海冰与表层 · Ice & surface",
+        "流体与不稳定性 · Fluid dynamics",
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "author_affiliation_status": "unavailable",
+      "institutions": [
+        "\\aff1School of Energy Science and Engineering, Harbin Institute of Technology, Harbin, 150000, \\aff2Department of Mathematics, Imperial College London, London SW7 2AZ, UK, \\aff3International Research Center for Intelligent Fluid Mechanics, Harbin Institute of Technology, Harbin, 150000."
+      ],
+      "author_affiliations": [],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.38622v1",
+      "intro_en": "We investigate the three-dimensional secondary instability of finite-amplitude travelling waves in a gravity-driven Oldroyd-B film. An eight-equation integral boundary-layer model is developed by retaining the film thickness, the streamwise and spanwise flow rates, and five depth-integrated polymeric stresses.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-23",
+      "publication_date_source": "https://arxiv.org/abs/2612.38622v1",
+      "version_date": "2026-12-23T08:58:26+00:00"
+    },
+    {
       "id": "2612.37751",
       "version_id": "2612.37751v1",
       "title": "Two Space Telescopes, Three Detection Methods, and a Pair of Transiting Brown Dwarfs on Eccentric 100-Day Orbits",
@@ -903,15 +1998,20 @@
       "source": "arXiv",
       "first_seen": "2026-12-23T07:12:01.972921+00:00",
       "version_changed": false,
-      "topics": [],
+      "topics": [
+        "planetary",
+        "evolution",
+        "surface",
+        "detection"
+      ],
       "matches": {},
-      "status": "unmatched",
-      "reason": "行星科学拓展阅读",
+      "status": "candidate",
+      "reason": "Roman comet observations quantify dust loss and constrain volatile sublimation (CO/CO2 favored, not directly identified).",
       "tags": [
         "云与辐射 · Clouds & radiation",
         "岩浆与挥发分 · Magma & volatiles"
       ],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 0,
       "fit_matches": [],
       "institutions": [
@@ -1014,8 +2114,9 @@
       "first_seen": "2026-12-23T07:12:01.972921+00:00",
       "version_changed": false,
       "topics": [
-        "evolution",
-        "cryosphere"
+        "planetary",
+        "detection",
+        "orbital"
       ],
       "matches": {
         "evolution": [
@@ -1026,9 +2127,9 @@
         ]
       },
       "status": "candidate",
-      "reason": "关联线索：planet formation、water ice",
+      "reason": "Pulsation timing validates a specific cold giant planet; orbital-period ambiguity retained.",
       "tags": [],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 42,
       "fit_matches": [],
       "institutions": [
@@ -1091,21 +2192,23 @@
       "first_seen": "2026-12-23T07:12:01.972921+00:00",
       "version_changed": false,
       "topics": [
-        "methods"
+        "planetary",
+        "detection",
+        "models"
       ],
       "matches": {
         "methods": [
           "turbulence"
         ]
       },
-      "status": "unmatched",
-      "reason": "关联线索：turbulence",
+      "status": "candidate",
+      "reason": "Simulated atmospheric retrieval of AF Lep b with explicit speckle and separation sensitivity; future instrument not real spectra.",
       "tags": [
         "光谱与相曲线 · Spectra & phase curves",
         "流体与不稳定性 · Fluid dynamics",
         "反演与数值方法 · Inverse & numerical methods"
       ],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 20,
       "fit_matches": [],
       "institutions": [
@@ -1231,7 +2334,9 @@
       "first_seen": "2026-12-23T07:12:01.972921+00:00",
       "version_changed": false,
       "topics": [
-        "detection"
+        "planetary",
+        "orbital",
+        "evolution"
       ],
       "matches": {
         "detection": [
@@ -1239,9 +2344,9 @@
         ]
       },
       "status": "candidate",
-      "reason": "关联线索：radial velocity",
+      "reason": "Hierarchical population eccentricities in Gaia Gold sample; multi-component model preference is modest.",
       "tags": [],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 36,
       "fit_matches": [],
       "institutions": [
@@ -1404,7 +2509,10 @@
       "first_seen": "2026-12-23T07:12:01.972921+00:00",
       "version_changed": false,
       "topics": [
-        "planetary"
+        "planetary",
+        "detection",
+        "chemistry",
+        "models"
       ],
       "matches": {
         "planetary": [
@@ -1413,12 +2521,12 @@
         ]
       },
       "status": "candidate",
-      "reason": "关联线索：exoplanet atmosphere、sub neptune",
+      "reason": "Concrete injection-recovery and atmospheric retrieval simulations for specific planets; optimistic sensitivity not measured detection.",
       "tags": [
         "光谱与相曲线 · Spectra & phase curves",
         "反演与数值方法 · Inverse & numerical methods"
       ],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 50,
       "fit_matches": [
         "行星大气与辐射"
@@ -1508,11 +2616,11 @@
     },
     {
       "id": "2612.37450",
-      "version_id": "2612.37450v1",
+      "version_id": "2612.37450v2",
       "title": "From confined active rotors to vortex tripoles, self-rotating droplets with edge currents, and gyromers",
       "abstract": "Soft confinement, in which a deformable droplet confines one fluid inside another, is important in many physical and biological settings, especially for active fluids. We develop a minimal model for confined active rotors and show that it yields intriguing and experimentally verifiable predictions, namely, self-assembled vortex tripoles, spontaneous droplet rotation and self-propulsion, an edge current, and, for strongly interacting fluids, droplet elongation into a gyromer. Our two-dimensional model couples an incompressible Navier-Stokes velocity with two scalar fields, one of which is driven by an active torque.",
       "published": "2026-12-22T16:45:29Z",
-      "updated": "2026-12-22T16:45:29Z",
+      "updated": "2026-12-23T10:55:46Z",
       "authors": [
         "Biswajit Maji",
         "Rahul Pandit"
@@ -1523,10 +2631,10 @@
         "cond-mat.soft"
       ],
       "url": "https://arxiv.org/abs/2612.37450",
-      "pdf": "https://arxiv.org/pdf/2612.37450v1",
+      "pdf": "https://arxiv.org/pdf/2612.37450v2",
       "source": "arXiv",
       "first_seen": "2026-12-23T07:12:01.972921+00:00",
-      "version_changed": false,
+      "version_changed": true,
       "topics": [
         "methods"
       ],
@@ -1550,14 +2658,14 @@
       ],
       "author_affiliations": [],
       "affiliation_status": "verified",
-      "affiliation_source": "https://arxiv.org/html/2612.37450v1",
+      "affiliation_source": "https://arxiv.org/html/2612.37450v2",
       "intro_en": "Soft confinement, in which a deformable droplet confines one fluid inside another, is important in many physical and biological settings, especially for active fluids. We develop a minimal model for confined active rotors and show that it yields intriguing and experimentally verifiable predictions, namely, self-assembled vortex tripoles, spontaneous droplet rotation and self-propulsion, an edge current, and, for strongly interacting fluids, droplet elongation into a gyromer.",
       "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
       "intro_kind": "abstract_excerpt",
       "intro_basis": "英文摘要节选",
       "publication_date": "2026-12-23",
-      "publication_date_source": "https://arxiv.org/abs/2612.37450v1",
-      "version_date": "2026-12-22T16:45:29+00:00"
+      "publication_date_source": "https://arxiv.org/abs/2612.37450v2",
+      "version_date": "2026-12-23T10:55:46+00:00"
     },
     {
       "id": "2612.37401",
@@ -1946,7 +3054,10 @@
       "first_seen": "2026-12-23T07:12:01.972921+00:00",
       "version_changed": false,
       "topics": [
-        "planetary"
+        "planetary",
+        "physics",
+        "evolution",
+        "detection"
       ],
       "matches": {
         "planetary": [
@@ -1956,12 +3067,12 @@
         ]
       },
       "status": "candidate",
-      "reason": "关联线索：atmospheric escape、sub neptune、atmospheric mass loss",
+      "reason": "HST Ly-alpha signal plausibly traces planetary escape shaped by magnetized stellar wind, rather than space physics alone.",
       "tags": [
         "云与辐射 · Clouds & radiation",
         "海冰与表层 · Ice & surface"
       ],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 42,
       "fit_matches": [],
       "institutions": [
@@ -2287,10 +3398,10 @@
           "radial velocity"
         ]
       },
-      "status": "candidate",
-      "reason": "关联线索：radial velocity",
+      "status": "excluded",
+      "reason": "Original abstract read: instrumental line spread function width characterization on spectra of a known host; no independent planetary detection, atmospheric inference or orbital result.",
       "tags": [],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 44,
       "fit_matches": [
         "行星轨道与演化"
@@ -2637,7 +3748,9 @@
       "version_changed": false,
       "topics": [
         "planetary",
-        "chemistry"
+        "chemistry",
+        "models",
+        "detection"
       ],
       "matches": {
         "planetary": [
@@ -2648,9 +3761,9 @@
         ]
       },
       "status": "candidate",
-      "reason": "关联线索：exoplanet atmosphere、photochemical",
+      "reason": "Laboratory haze optical constants and synthetic JWST spectra distinguish composition under precision assumptions. Author PDF corrects malformed abstract and provides affiliations.",
       "tags": [],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 63,
       "fit_matches": [
         "行星大气与辐射",
@@ -2694,7 +3807,9 @@
       "first_seen": "2026-12-23T07:12:01.972921+00:00",
       "version_changed": false,
       "topics": [
-        "orbital"
+        "planetary",
+        "orbital",
+        "evolution"
       ],
       "matches": {
         "orbital": [
@@ -2702,9 +3817,9 @@
         ]
       },
       "status": "candidate",
-      "reason": "关联线索：planet-planet scattering",
+      "reason": "Mutual inclination constraints for 46 giant-planet pairs; interpretation as formation/dynamical history is conditional.",
       "tags": [],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 48,
       "fit_matches": [
         "行星轨道与演化"
@@ -9045,6 +10160,115 @@
       "version_date": "2026-12-09T13:09:00+00:00"
     },
     {
+      "id": "2612.14729",
+      "version_id": "2612.14729v2",
+      "title": "Towards Global 1km, 1hr Precipitation Data with Diffusion-Based Data Assimilation",
+      "abstract": "Spatially complete, kilometer-scale hourly precipitation fields are critical for flood risk assessment, yet dense gridded analyses cover only a fraction of the globe. We present a framework that (i) learns a conditional diffusion prior for ~800-m hourly precipitation from coarse MSWEP fields and spatiotemporal covariates over CONUS, and (ii) steers this prior at inference time with sparse observations via score-based data assimilation (SDA). On 512 held-out cases, SDA reduces RMSE relative to both the learned prior and Shepard interpolation across 16-512 observations per patch. SDA's improvement over the prior grows with observation density, while its advantage over Shepard is largest under sparse coverage. Because the observation operator is applied only at inference, station configurations can change without retraining, supporting future transfer to data-sparse regions.",
+      "published": "2026-12-09T10:22:15Z",
+      "updated": "2026-12-23T11:48:19Z",
+      "authors": [
+        "Shivanshi Singh",
+        "Anirudh Avireddy",
+        "Manmeet Singh",
+        "Ayush Raj",
+        "Saptarishi Dhanuka",
+        "Parthasarathi Mukhopadhyay",
+        "Sandeep Juneja"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.ao-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.14729",
+      "pdf": "https://arxiv.org/pdf/2612.14729v2",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [
+        "methods"
+      ],
+      "matches": {
+        "methods": [
+          "data assimilation"
+        ]
+      },
+      "status": "excluded",
+      "reason": "当前研究范围外的候选，供管理员复核",
+      "tags": [
+        "水循环 · Water cycle",
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 20,
+      "fit_matches": [],
+      "institutions": [
+        "Ashoka University",
+        "Shiv Nadar University",
+        "Western Kentucky University",
+        "IISER Pune, Ashoka University"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Shivanshi Singh",
+          "institutions": [
+            "Ashoka University"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Anirudh Avireddy",
+          "institutions": [
+            "Shiv Nadar University"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Manmeet Singh",
+          "institutions": [
+            "Western Kentucky University"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Ayush Raj",
+          "institutions": [
+            "IISER Pune, Ashoka University"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Saptarishi Dhanuka",
+          "institutions": [
+            "Ashoka University"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Parthasarathi Mukhopadhyay",
+          "institutions": [
+            "Ashoka University"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Sandeep Juneja",
+          "institutions": [
+            "Ashoka University"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.14729v2",
+      "intro_en": "Spatially complete, kilometer-scale hourly precipitation fields are critical for flood risk assessment, yet dense gridded analyses cover only a fraction of the globe. We present a framework that (i) learns a conditional diffusion prior for ~800-m hourly precipitation from coarse MSWEP fields and spatiotemporal covariates over CONUS, and (ii) steers this prior at inference time with sparse observations via score-based data assimilation (SDA).",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-09",
+      "publication_date_source": "https://arxiv.org/abs/2612.14729v2",
+      "version_date": "2026-12-23T11:48:19+00:00"
+    },
+    {
       "id": "2612.13635",
       "version_id": "2612.13635v1",
       "title": "Giants in Motion: Dynamic Percolation and Broadcasting in Interacting Mobile Geometric Graphs",
@@ -10755,11 +11979,11 @@
     },
     {
       "id": "2612.11553",
-      "version_id": "2612.11553v1",
-      "title": "Decay of pressure fluctuations in the hard sphere collision integral",
-      "abstract": "It is well known that, in a system of i.i.d. hard spheres, their pressure moment is preserved by the Boltzmann collision integral. In this work, we examine the scenario where the hard spheres are non-i.i.d.; in particular, their pressure moments fluctuate around a common average. We discover that small fluctuations of pressure moments are damped at a linear rate, which is independent on the fluctuation, and equals 5/6 of the stress damping rate of the usual Boltzmann collision integral. This finding may help explain some aspects of behavior of compressible gas flows at low Mach numbers.",
+      "version_id": "2612.11553v2",
+      "title": "Decay of momentum and pressure fluctuations in the hard sphere collision integral",
+      "abstract": "It is known that, in a system of i.i.d. hard spheres, their momentum and pressure moments are preserved by the Boltzmann collision integral. Here we examine the scenario where the hard spheres are non-i.i.d.; instead, their momentum and pressure moments fluctuate around common averages. We discover that small fluctuations of both moments are damped at the same linear rate, which is independent on the fluctuation, and equals 5/6 of the stress damping rate of the Boltzmann collision integral. This finding may help explain some aspects of behavior of compressible gas flows at low Mach numbers.",
       "published": "2026-12-07T17:35:39Z",
-      "updated": "2026-12-07T17:35:39Z",
+      "updated": "2026-12-23T17:47:55Z",
       "authors": [
         "Rafail V. Abramov"
       ],
@@ -10769,10 +11993,10 @@
         "physics.flu-dyn"
       ],
       "url": "https://arxiv.org/abs/2612.11553",
-      "pdf": "https://arxiv.org/pdf/2612.11553v1",
+      "pdf": "https://arxiv.org/pdf/2612.11553v2",
       "source": "arXiv",
       "first_seen": "2026-12-08T11:50:36.845907+00:00",
-      "version_changed": false,
+      "version_changed": true,
       "topics": [
         "methods"
       ],
@@ -10796,14 +12020,14 @@
         }
       ],
       "affiliation_status": "unavailable",
-      "affiliation_source": "https://arxiv.org/html/2612.11553v1",
-      "intro_en": "It is well known that, in a system of i.i.d. hard spheres, their pressure moment is preserved by the Boltzmann collision integral. In this work, we examine the scenario where the hard spheres are non-i.i.d.; in particular, their pressure moments fluctuate around a common average.",
+      "affiliation_source": "https://arxiv.org/html/2612.11553v2",
+      "intro_en": "It is known that, in a system of i.i.d. hard spheres, their momentum and pressure moments are preserved by the Boltzmann collision integral. Here we examine the scenario where the hard spheres are non-i.i.d.; instead, their momentum and pressure moments fluctuate around common averages.",
       "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
       "intro_kind": "abstract_excerpt",
       "intro_basis": "英文摘要节选",
       "publication_date": "2026-12-08",
-      "publication_date_source": "https://arxiv.org/abs/2612.11553v1",
-      "version_date": "2026-12-07T17:35:39+00:00"
+      "publication_date_source": "https://arxiv.org/abs/2612.11553v2",
+      "version_date": "2026-12-23T17:47:55+00:00"
     },
     {
       "id": "2612.11544",
@@ -37772,12 +38996,13 @@
     },
     {
       "id": "2611.07694",
-      "version_id": "2611.07694v1",
-      "title": "Richardson dispersion and anomalous dissipation for the random velocity model with controlled sweeping",
-      "abstract": "The present paper establishes the Richardson dispersion law, predicting the particle separation with time according to $\\E R_t^2 \\sim t^3$, as well as anomalous dissipation for the associated tracer, for a random Hölder continuous velocity vectorfield with controlled sweeping.",
+      "version_id": "2611.07694v2",
+      "title": "Richardson dispersion, anomalous dissipation, and an Obukhov--Corrsin--Yaglom law for a kinematic model of turbulence",
+      "abstract": "We consider a model of random time-dependent divergence-free velocity fields introduced in \\cite{JDEMS} and we establish rigorously that it satisfies three key predictions of turbulent motions. We prove, in particular, the validity of the Richardson dispersion law for particle separation, of anomalous dissipation for the associated passive scalar, and of the subcritical Sobolev regularity predicted by the Obukhov--Corrsin--Yaglom law for its energy spectrum.",
       "published": "2026-11-05T09:18:56Z",
-      "updated": "2026-11-05T09:18:56Z",
+      "updated": "2026-12-23T11:04:14Z",
       "authors": [
+        "Camillo De Lellis",
         "Charles Fefferman",
         "Svitlana Mayboroda"
       ],
@@ -37789,20 +39014,33 @@
         "physics.flu-dyn"
       ],
       "url": "https://arxiv.org/abs/2611.07694",
-      "pdf": "https://arxiv.org/pdf/2611.07694v1",
+      "pdf": "https://arxiv.org/pdf/2611.07694v2",
       "source": "arXiv",
       "first_seen": "2026-11-06T07:53:58.122322+00:00",
-      "version_changed": false,
-      "topics": [],
-      "matches": {},
-      "status": "unmatched",
-      "reason": "拓展阅读",
-      "tags": [],
+      "version_changed": true,
+      "topics": [
+        "methods"
+      ],
+      "matches": {
+        "methods": [
+          "turbulence"
+        ]
+      },
+      "status": "excluded",
+      "reason": "当前研究范围外的候选，供管理员复核",
+      "tags": [
+        "流体与不稳定性 · Fluid dynamics"
+      ],
       "method": "keyword",
-      "fit_score": 0,
+      "fit_score": 20,
       "fit_matches": [],
       "institutions": [],
       "author_affiliations": [
+        {
+          "name": "Camillo De Lellis",
+          "institutions": [],
+          "orcid": null
+        },
         {
           "name": "Charles Fefferman",
           "institutions": [],
@@ -37815,14 +39053,14 @@
         }
       ],
       "affiliation_status": "unavailable",
-      "affiliation_source": "https://arxiv.org/html/2611.07694v1",
-      "intro_en": "The present paper establishes the Richardson dispersion law, predicting the particle separation with time according to $\\E R_t^2 \\sim t^3$, as well as anomalous dissipation for the associated tracer, for a random Hölder continuous velocity vectorfield with controlled sweeping.",
+      "affiliation_source": "https://arxiv.org/html/2611.07694v2",
+      "intro_en": "We consider a model of random time-dependent divergence-free velocity fields introduced in \\cite{JDEMS} and we establish rigorously that it satisfies three key predictions of turbulent motions. We prove, in particular, the validity of the Richardson dispersion law for particle separation, of anomalous dissipation for the associated passive scalar, and of the subcritical Sobolev regularity predicted by the Obukhov--Corrsin--Yaglom law for its energy spectrum.",
       "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
       "intro_kind": "abstract_excerpt",
       "intro_basis": "英文摘要节选",
       "publication_date": "2026-11-05",
-      "publication_date_source": "https://arxiv.org/abs/2611.07694v1",
-      "version_date": "2026-11-05T09:18:56+00:00"
+      "publication_date_source": "https://arxiv.org/abs/2611.07694v2",
+      "version_date": "2026-12-23T11:04:14+00:00"
     },
     {
       "id": "2611.07666",
@@ -67868,6 +69106,119 @@
       "version_date": "2026-10-07T01:30:23+00:00"
     },
     {
+      "id": "2610.09110",
+      "version_id": "2610.09110v2",
+      "title": "Polarimetric Behaviour of (3200) Phaethon: New Observations with Implications for Surface Heterogeneity",
+      "abstract": "The near-Earth asteroid (3200) Phaethon exhibits unusually high linear polarisation at large phase angles. Previous observations revealed a significant difference between apparitions: measurements obtained in 2016 showed a polarisation up to $\\sim10$ percentage points higher than those obtained in 2017 at comparable phase angles. The distinct surface regions and viewing geometries sampled during the two apparitions have been suggested as possible explanations for this difference. Here, we present new R-band polarimetric observations obtained with the Nordic Optical Telescope, covering phase angles $32^\\circ<α<103^\\circ$. The 2019 measurements show polarisation intermediate between higher and lower values measured in 2016 and 2017, respectively. Using a recent shape model, we calculate the distribution of reflected flux across the surface during the three individual apparitions and find that the 2019 observations sample the surface more similarly to 2016 than to 2017. We explore several possible explanations for the different polarisation behaviours, including differences in regolith grain size, related surface albedo, and observing geometry. While the available observations do not allow these effects to be uniquely disentangled, our results and analysis suggest that surface heterogeneity is the most plausible underlying cause, with viewing geometry potentially contributing to the observed polarimetric differences.",
+      "published": "2026-10-06T21:01:45Z",
+      "updated": "2026-12-23T14:10:21Z",
+      "authors": [
+        "Zuri Gray",
+        "Mikko Vuori",
+        "Eric MacLennan",
+        "Mikael Granvik",
+        "Karri Muinonen",
+        "Antti Penttilä",
+        "Mikael Turkki"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "url": "https://arxiv.org/abs/2610.09110",
+      "pdf": "https://arxiv.org/pdf/2610.09110v2",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "行星科学拓展阅读",
+      "tags": [
+        "云与辐射 · Clouds & radiation",
+        "海冰与表层 · Ice & surface"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "Department of Physics, PO Box 64, FI-00014 University of Helsinki, Finland",
+        "Instituto de Astrofísica de Andalucía (IAA-CSIC), Glorieta de la Astronomía s/n, E-18008 Granada, Spain",
+        "Instituto de Astrofísica de Canarias, C/Vía Láctea s/n, E-38205, La Laguna, Tenerife, Spain",
+        "Departamento de Astrofísica, Universidad de La Laguna, C/Astrofísico Francisco Sánchez s/n, E-38200, La Laguna, Tenerife, Spain",
+        "Asteroid Engineering Laboratory, Luleå University of Technology, Box 848, SE-98128 Kiruna, Sweden",
+        "Finnish Centre for Astronomy with ESO (FINCA), FI-20014, University of Turku, Finland",
+        "Department of Physics and Astronomy,University of Turku, FI-20014, University of Turku, Finland",
+        "Aalto University Metsähovi Radio Observatory, Metsähovintie 114, 02540 Kylmälä, Finland"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Zuri Gray",
+          "institutions": [
+            "Department of Physics, PO Box 64, FI-00014 University of Helsinki, Finland",
+            "Instituto de Astrofísica de Andalucía (IAA-CSIC), Glorieta de la Astronomía s/n, E-18008 Granada, Spain"
+          ],
+          "orcid": "https://orcid.org/0000-0002-6610-1897"
+        },
+        {
+          "name": "Mikko Vuori",
+          "institutions": [
+            "Department of Physics, PO Box 64, FI-00014 University of Helsinki, Finland"
+          ],
+          "orcid": "https://orcid.org/0009-0007-9187-6460"
+        },
+        {
+          "name": "Eric MacLennan",
+          "institutions": [
+            "Department of Physics, PO Box 64, FI-00014 University of Helsinki, Finland",
+            "Instituto de Astrofísica de Canarias, C/Vía Láctea s/n, E-38205, La Laguna, Tenerife, Spain",
+            "Departamento de Astrofísica, Universidad de La Laguna, C/Astrofísico Francisco Sánchez s/n, E-38200, La Laguna, Tenerife, Spain"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Mikael Granvik",
+          "institutions": [
+            "Department of Physics, PO Box 64, FI-00014 University of Helsinki, Finland",
+            "Asteroid Engineering Laboratory, Luleå University of Technology, Box 848, SE-98128 Kiruna, Sweden"
+          ],
+          "orcid": "https://orcid.org/0000-0002-5624-1888"
+        },
+        {
+          "name": "Karri Muinonen",
+          "institutions": [
+            "Department of Physics, PO Box 64, FI-00014 University of Helsinki, Finland"
+          ],
+          "orcid": "https://orcid.org/0000-0001-8058-2642"
+        },
+        {
+          "name": "Antti Penttilä",
+          "institutions": [
+            "Department of Physics, PO Box 64, FI-00014 University of Helsinki, Finland"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7403-1721"
+        },
+        {
+          "name": "Mikael Turkki",
+          "institutions": [
+            "Finnish Centre for Astronomy with ESO (FINCA), FI-20014, University of Turku, Finland",
+            "Department of Physics and Astronomy,University of Turku, FI-20014, University of Turku, Finland",
+            "Aalto University Metsähovi Radio Observatory, Metsähovintie 114, 02540 Kylmälä, Finland"
+          ],
+          "orcid": "https://orcid.org/0009-0009-1581-1408"
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2610.09110v2",
+      "intro_en": "The near-Earth asteroid (3200) Phaethon exhibits unusually high linear polarisation at large phase angles. Previous observations revealed a significant difference between apparitions: measurements obtained in 2016 showed a polarisation up to $\\sim10$ percentage points higher than those obtained in 2017 at comparable phase angles.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-10-07",
+      "publication_date_source": "https://arxiv.org/abs/2610.09110v2",
+      "version_date": "2026-12-23T14:10:21+00:00"
+    },
+    {
       "id": "2610.08128",
       "version_id": "2610.08128v1",
       "title": "Ariel Tier 3 Observations: An Opportunity to Explore both Stellar and Planetary Variability through Broad Wavelength Time-domain Spectroscopy",
@@ -74036,6 +75387,55 @@
       "publication_date": "2026-09-29",
       "publication_date_source": "https://arxiv.org/abs/2609.35721v2",
       "version_date": "2026-11-02T11:33:08+00:00"
+    },
+    {
+      "id": "2609.34943",
+      "version_id": "2609.34943v2",
+      "title": "Surveying exogenous species in Saturn with ALMA. II. Detecting and Mapping HCN",
+      "abstract": "Several external sources (the rings, the satellites, cometary impacts, interplanetary dust particles) supply material to the upper atmosphere of Saturn. The signature of this external influx has been documented on the ionospheric electronic and ionic densities, and in the stratosphere on oxygenated molecules (CO, CO2, H2O). We search for the chemical signature of the external sources in nitrogen-bearing species in Saturn's stratosphere. We have targeted the HCN(4-3) rotational line and mapped its emission line at the planet limb with ALMA in 2018 with configuration C43-3, providing a synthetic beam of 0.61\"x0.50\". HCN was detected at all observable latitudes from 20°S to 60°N. The HCN abundance was measured at two independent pressure levels, 0.1 and 1 hPa. The measured volume mixing ratios are latitudinally uniform within uncertainties at both pressure levels. The mean vmr is $(7\\pm 2)\\times 10^{-11}$ and $(4\\pm 1)\\times 10^{-12}$ at 0.1 and 1 hPa respectively. This corresponds to a mean column-density of $(4\\pm 1)\\times 10^{12}$ cm$^{-2}$, and a total nitrogen mass of $(3.7 \\pm 0.9)\\times 10^{10}$ g. The steep vertical profile suggests that another loss mechanism, possibly sticking or heterogeneous chemistry on aerosols, is active besides photodissociation. The huge influx of material detected in the ring plane by Cassini left no detectable chemical signature on HCN. The detected HCN mass seems compatible with several sources: the ring rain at mid-latitudes, Enceladus, or an old cometary impact. The detected HCN could also be a chemical product of internal N2 transported from the deep atmosphere up to the stratosphere.",
+      "published": "2026-09-28T11:35:04Z",
+      "updated": "2026-12-23T09:21:43Z",
+      "authors": [
+        "T. Fouchet",
+        "T. Cavalié",
+        "R. Moreno",
+        "S. Guerlet",
+        "E. Lellouch",
+        "D. Bardet"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "url": "https://arxiv.org/abs/2609.34943",
+      "pdf": "https://arxiv.org/pdf/2609.34943v2",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "行星科学拓展阅读",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "author_affiliation_status": "unavailable",
+      "institutions": [
+        "LIRA, Observatoire de Paris, Université PSL, CNRS, Sorbonne Université, Université Paris Cité, 5 place Jules Janssen, 92195 Meudon, France",
+        "Univ. Bordeaux, CNRS, LAB, UMR 5804, F-33600 Pessac, France",
+        "LMD/IPSL, CNRS, Sorbonne Université, École Polytechnique, Institut Polytechnique de Paris, École Normale Supérieure, Université PSL, 75005 Paris, France"
+      ],
+      "author_affiliations": [],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2609.34943v2",
+      "intro_en": "Several external sources (the rings, the satellites, cometary impacts, interplanetary dust particles) supply material to the upper atmosphere of Saturn. The signature of this external influx has been documented on the ionospheric electronic and ionic densities, and in the stratosphere on oxygenated molecules (CO, CO2, H2O).",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-09-28",
+      "publication_date_source": "https://arxiv.org/abs/2609.34943v2",
+      "version_date": "2026-12-23T09:21:43+00:00"
     },
     {
       "id": "2609.34868",
@@ -87039,6 +88439,74 @@
       "version_date": "2026-11-12T08:27:45+00:00"
     },
     {
+      "id": "2608.16729",
+      "version_id": "2608.16729v2",
+      "title": "A source-term interpretation of turbulent rough wall-pressure spectra",
+      "abstract": "Wall-pressure fluctuations beneath a turbulent boundary layer drive the flow-induced noise and structural loading of rough surfaces. On a smooth wall the growth of their variance with Reynolds number can be represented logarithmically. We ask what sets that growth once the wall is fully rough. Above the roughness the mean flow keeps its smooth-wall logarithmic form, so the active source range is cut off at the roughness height rather than the viscous length. The same representation is then predicted to hold with the ratio of layer thickness to roughness height in place of the Reynolds number, at the smooth-wall rate. The spectrum separates into two populations by where their sources sit and what length each scales on: a roughness-local one, fixed at high frequency on the roughness scale, and an energetic outer one at the outer scale, which in the model carries the growth. Attributing them to the mean-shear and nonlinear sources is an interpretation, and the rate prediction does not depend on it. Calibrated against rough-wall cases, the model collapses the spectral shape onto the outer peak and holds it Reynolds-independent at fixed geometry, with the roughness contributing a finite offset. The measured range is too narrow to discriminate the predicted rate from twice or half it. The contribution is therefore a parameter-free prediction and the identification of the roughness-size sweep that would test it.",
+      "published": "2026-08-17T15:43:46Z",
+      "updated": "2026-12-23T12:08:25Z",
+      "authors": [
+        "Jonathan Massey",
+        "Alexander Smits",
+        "Beverley McKeon"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.flu-dyn"
+      ],
+      "url": "https://arxiv.org/abs/2608.16729",
+      "pdf": "https://arxiv.org/pdf/2608.16729v2",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [
+        "海冰与表层 · Ice & surface"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "Center for Turbulence Research, Stanford University, Stanford, CA 94305, USA",
+        "Department of Mechanical and Aerospace Engineering, Princeton University, Princeton, NJ 08544, USA"
+      ],
+      "author_affiliations": [
+        {
+          "name": "J. M. O. Massey",
+          "institutions": [
+            "Center for Turbulence Research, Stanford University, Stanford, CA 94305, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "A. J. Smits",
+          "institutions": [
+            "Department of Mechanical and Aerospace Engineering, Princeton University, Princeton, NJ 08544, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "B. J. McKeon",
+          "institutions": [
+            "Center for Turbulence Research, Stanford University, Stanford, CA 94305, USA"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2608.16729v2",
+      "intro_en": "Wall-pressure fluctuations beneath a turbulent boundary layer drive the flow-induced noise and structural loading of rough surfaces. On a smooth wall the growth of their variance with Reynolds number can be represented logarithmically.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-08-17",
+      "publication_date_source": "https://arxiv.org/abs/2608.16729v2",
+      "version_date": "2026-12-23T12:08:25+00:00"
+    },
+    {
       "id": "2608.15148",
       "version_id": "2608.15148v2",
       "title": "Parameter estimation in differential equations: Mathematical foundations for satellite gravimetry, review and perspectives",
@@ -87656,6 +89124,60 @@
       "publication_date": "2026-08-09",
       "publication_date_source": "https://arxiv.org/abs/2608.08568v2",
       "version_date": "2026-12-17T07:49:36+00:00"
+    },
+    {
+      "id": "2608.04687",
+      "version_id": "2608.04687v2",
+      "title": "Free-surface curvature and its relation to subsurface turbulence",
+      "abstract": "The free surface atop a turbulent liquid flow is deformed by the underlying fluid motion, with the turbulence imprinting its geometry on the surface. Here we develop a theoretical framework to model such deformations based on the Euler equation with gravity and surface tension, and evaluate it against simultaneous high-resolution measurements of surface topography and subsurface velocity fields in a zero-mean-flow turbulent water tank. We consider a range of Reynolds and Froude numbers, focusing on regimes in which the surface is unbroken. We find good agreement between the measured surface curvature and that which is modeled based on the velocity field a few millimeters beneath the surface. This is the case both from a statistical standpoint (with the magnitude and spectra of the reconstructed topology mirroring those of the measured topology) and from a local, instantaneous standpoint. In the latter, point-wise correlations between modeled and measured surface curvature are sensitive to the small-scale structure of the surface, and still exceed 0.5. Importantly, we verify a strong correlation between the magnitudes of the surface curvature and the divergence of the near-surface horizontal velocity, which in turn is directly related to interfacial transfer processes. We discuss how the sub-surface motion at increasing depths decorrelates from the surface shape, and does so more rapidly at smaller spatial scales. These findings demonstrate that measurements of surface deformations may be used to sense the state of the flow beneath the surface and provide a foundation to make optically-based inferences of processes controlled by near-surface turbulence.",
+      "published": "2026-08-05T10:54:04Z",
+      "updated": "2026-12-23T09:33:49Z",
+      "authors": [
+        "Daniel J. Ruth",
+        "Filippo Coletti"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.flu-dyn"
+      ],
+      "url": "https://arxiv.org/abs/2608.04687",
+      "pdf": "https://arxiv.org/pdf/2608.04687v2",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [
+        "methods"
+      ],
+      "matches": {
+        "methods": [
+          "turbulence"
+        ]
+      },
+      "status": "excluded",
+      "reason": "当前研究范围外的候选，供管理员复核",
+      "tags": [
+        "海冰与表层 · Ice & surface",
+        "流体与不稳定性 · Fluid dynamics"
+      ],
+      "method": "keyword",
+      "fit_score": 25,
+      "fit_matches": [
+        "理论机制与尺度关系"
+      ],
+      "author_affiliation_status": "unavailable",
+      "institutions": [
+        "\\aff1Institute of Fluid Dynamics, ETH Zurich, Zurich, Switzerland"
+      ],
+      "author_affiliations": [],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2608.04687v2",
+      "intro_en": "The free surface atop a turbulent liquid flow is deformed by the underlying fluid motion, with the turbulence imprinting its geometry on the surface. Here we develop a theoretical framework to model such deformations based on the Euler equation with gravity and surface tension, and evaluate it against simultaneous high-resolution measurements of surface topography and subsurface velocity fields in a zero-mean-flow turbulent water tank.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-08-05",
+      "publication_date_source": "https://arxiv.org/abs/2608.04687v2",
+      "version_date": "2026-12-23T09:33:49+00:00"
     },
     {
       "id": "2608.04512",
@@ -88285,6 +89807,105 @@
       "publication_date": "2026-07-29",
       "publication_date_source": "https://arxiv.org/abs/2607.25964v4",
       "version_date": "2026-10-14T07:44:36+00:00"
+    },
+    {
+      "id": "2607.25444",
+      "version_id": "2607.25444v2",
+      "title": "Accurate wetting dynamics via a conservative Allen-Cahn based lattice Boltzmann approach for multiphase flows",
+      "abstract": "In this work we propose a local geometric wetting boundary condition for a conservative Allen-Cahn-based lattice Boltzmann framework. The prescribed contact angle is imposed through ghost phase-field values constructed from a locally reconstructed wall normal and evaluated either through donor-fluid gradient extrapolation or, for non-grid-aligned and curved solid surfaces, through characteristic-based interpolation of the phase field. The ghost-node wetting update is local, geometrically consistent, and compatible with thread-safe large-scale implementations, while phase-field volume is controlled by a separate global correction in the original formulation or conserved without redistribution in the additional tests employing an impermeable face-flux discretization. Validation includes static contact-angle tests on flat, inclined, and convex spherical substrates, short-time droplet spreading, impact on a hydrophobic surface, and gravity-driven motion through a sharp-edged orifice. The simulations recover the imposed equilibrium angles, reproduce contact-angle-dependent spreading exponents between approximately $1/2$ and $1/4$, and follow the classical $We^{1/4}$ maximum-deformation scaling. In the new geometric benchmarks, apparent-angle errors do not exceed approximately $1.2^\\circ$. The model also captures the transition between capture, release, and release with breakup. The proposed approach provides an accurate and scalable framework for wetting-controlled flows with locally reconstructed solid geometries.",
+      "published": "2026-07-28T08:34:08Z",
+      "updated": "2026-12-23T08:43:21Z",
+      "authors": [
+        "Paolo Bello",
+        "Luca Mander",
+        "Marco Lauricella",
+        "Gianmarco Guglielmo",
+        "Michele La Rocca",
+        "Andrea Montessori"
+      ],
+      "doi": "10.1103/dyjm-2f9c",
+      "categories": [
+        "physics.flu-dyn"
+      ],
+      "url": "https://arxiv.org/abs/2607.25444",
+      "pdf": "https://arxiv.org/pdf/2607.25444v2",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [
+        "methods"
+      ],
+      "matches": {
+        "methods": [
+          "boltzmann"
+        ]
+      },
+      "status": "excluded",
+      "reason": "当前研究范围外的候选，供管理员复核",
+      "tags": [
+        "海冰与表层 · Ice & surface",
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 20,
+      "fit_matches": [],
+      "institutions": [
+        "Department of Civil, Computer Science and Aeronautical Technologies Engineering, Roma Tre University, Via Vito Volterra, 00146 Rome, Italy",
+        "Istituto per le Applicazioni del Calcolo, Consiglio Nazionale delle Ricerche, Via dei Taurini 19, 00185 Rome, Italy"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Paolo Bello",
+          "institutions": [
+            "Department of Civil, Computer Science and Aeronautical Technologies Engineering, Roma Tre University, Via Vito Volterra, 00146 Rome, Italy"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Luca Mander",
+          "institutions": [
+            "Department of Civil, Computer Science and Aeronautical Technologies Engineering, Roma Tre University, Via Vito Volterra, 00146 Rome, Italy"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Marco Lauricella",
+          "institutions": [
+            "Istituto per le Applicazioni del Calcolo, Consiglio Nazionale delle Ricerche, Via dei Taurini 19, 00185 Rome, Italy"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Gianmarco Guglielmo",
+          "institutions": [
+            "Istituto per le Applicazioni del Calcolo, Consiglio Nazionale delle Ricerche, Via dei Taurini 19, 00185 Rome, Italy"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Michele La Rocca",
+          "institutions": [
+            "Department of Civil, Computer Science and Aeronautical Technologies Engineering, Roma Tre University, Via Vito Volterra, 00146 Rome, Italy"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Andrea Montessori",
+          "institutions": [
+            "Department of Civil, Computer Science and Aeronautical Technologies Engineering, Roma Tre University, Via Vito Volterra, 00146 Rome, Italy"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2607.25444v2",
+      "intro_en": "In this work we propose a local geometric wetting boundary condition for a conservative Allen-Cahn-based lattice Boltzmann framework. The prescribed contact angle is imposed through ghost phase-field values constructed from a locally reconstructed wall normal and evaluated either through donor-fluid gradient extrapolation or, for non-grid-aligned and curved solid surfaces, through characteristic-based interpolation of the phase field.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-07-28",
+      "publication_date_source": "https://arxiv.org/abs/2607.25444v2",
+      "version_date": "2026-12-23T08:43:21+00:00"
     },
     {
       "id": "2607.25048",
@@ -92063,6 +93684,92 @@
       "version_date": "2026-11-12T15:57:23+00:00"
     },
     {
+      "id": "2605.21672",
+      "version_id": "2605.21672v3",
+      "title": "Numerical simulations of shock-driven, supersonic interstellar turbulence in colliding three-temperature laboratory plasmas",
+      "abstract": "Shock-driven turbulence is central to astrophysical plasmas in which explosions and compressive driving inject energy through shocks rather than steady stirring. We present three-dimensional, three-temperature (ion, electron, and radiation; 3T) radiation-hydrodynamic simulations of a laboratory platform in which two offset CH mesh targets are irradiated by a $30\\,\\rm ns$ X-ray pulse. Mesh ablation launches counter-streaming supersonic flows whose vorticity is seeded baroclinically at mesh-cell corners, advected into collimated channels over $\\sim15\\,\\rm ns$, and injected into the outgoing streams before collision. The flows first collide at $t\\simeq75\\,\\rm ns$, forming a shocked turbulent mixing layer that persists for at least $300\\,\\rm ns$, reaches $\\ell_0\\simeq4.5\\,\\rm mm$, and evolves toward an effectively isothermal equation of state with $γ_{\\rm eff}\\simeq1.1$. After stagnation, $u_0(t)\\propto t^{-1.1}$ while $t_0/t_{c_s}\\simeq0.2$ remains nearly fixed. Compression and stretching dominate the vorticity budget, and the velocity field relaxes toward a kinetic-energy partition of approximately $70\\%$ solenoidal and $30\\%$ compressive. The Reynolds stress is strongly anisotropic at the outer scale and remains measurably anisotropic over much of the resolved inertial interval, indicating directional memory of the collision axis and mesh geometry across many scales. The solenoidal strain spectrum implies $\\ell_{ν,\\rm s}\\simeq92\\,μ\\rm m$, $\\ell_0/\\ell_{ν,\\rm s}\\simeq49$, and an effective Reynolds number $\\mathrm{Re}\\sim2\\times10^2$. The density-gradient spectrum is directly tied to the compressive mode spectrum, which evolves independently from the incompressible cascade. Abridged.",
+      "published": "2026-05-20T19:25:53Z",
+      "updated": "2026-12-23T12:51:48Z",
+      "authors": [
+        "Stefano Merlini",
+        "James R. Beattie",
+        "Vicente Valenzuela-Villaseca"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.plasm-ph",
+        "astro-ph.GA",
+        "astro-ph.HE",
+        "physics.flu-dyn"
+      ],
+      "url": "https://arxiv.org/abs/2605.21672",
+      "pdf": "https://arxiv.org/pdf/2605.21672v3",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:21.719764+00:00",
+      "version_changed": false,
+      "topics": [
+        "methods"
+      ],
+      "matches": {
+        "methods": [
+          "turbulence"
+        ]
+      },
+      "status": "excluded",
+      "reason": "当前研究范围外的候选，供管理员复核",
+      "tags": [
+        "流体与不稳定性 · Fluid dynamics",
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 20,
+      "fit_matches": [],
+      "institutions": [
+        "Blackett Laboratory, Imperial College London, London, SW7 2BW, UK",
+        "School of Natural Sciences, Institute for Advanced Study, 1 Einstein Drive, Princeton, NJ 08540, USA",
+        "Department of Astrophysical Sciences, Princeton University, Princeton, 08540, NJ, USA",
+        "Canadian Institute for Theoretical Astrophysics, University of Toronto, Toronto, M5S3H8, ON, Canada",
+        "Lawrence Livermore National Laboratory, Livermore, California 94550, USA.",
+        "Plasma Science and Fusion Center, Massachusetts Institute of Technology, Cambridge, Massachusetts 02139, USA."
+      ],
+      "author_affiliations": [
+        {
+          "name": "Stefano Merlini†,⋆",
+          "institutions": [
+            "Blackett Laboratory, Imperial College London, London, SW7 2BW, UK"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7128-8895"
+        },
+        {
+          "name": "James R. Beattie‡,⋆,α",
+          "institutions": [
+            "School of Natural Sciences, Institute for Advanced Study, 1 Einstein Drive, Princeton, NJ 08540, USA",
+            "Department of Astrophysical Sciences, Princeton University, Princeton, 08540, NJ, USA",
+            "Canadian Institute for Theoretical Astrophysics, University of Toronto, Toronto, M5S3H8, ON, Canada"
+          ],
+          "orcid": "https://orcid.org/0000-0001-9199-7771"
+        },
+        {
+          "name": "Vicente Valenzuela-Villaseca",
+          "institutions": [
+            "Department of Astrophysical Sciences, Princeton University, Princeton, 08540, NJ, USA",
+            "Lawrence Livermore National Laboratory, Livermore, California 94550, USA.",
+            "Plasma Science and Fusion Center, Massachusetts Institute of Technology, Cambridge, Massachusetts 02139, USA."
+          ],
+          "orcid": "https://orcid.org/0000-0001-6772-1441"
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2605.21672v3",
+      "intro_en": "Shock-driven turbulence is central to astrophysical plasmas in which explosions and compressive driving inject energy through shocks rather than steady stirring. We present three-dimensional, three-temperature (ion, electron, and radiation; 3T) radiation-hydrodynamic simulations of a laboratory platform in which two offset CH mesh targets are irradiated by a $30\\,\\rm ns$ X-ray pulse.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-05-21",
+      "publication_date_source": "https://arxiv.org/abs/2605.21672v3",
+      "version_date": "2026-12-23T12:51:48+00:00"
+    },
+    {
       "id": "2605.21437",
       "version_id": "2605.21437v2",
       "title": "Evaluating Neural Probabilistic Forecasts of Sparse Earthquake Counts: What Survives a Careful Evaluation",
@@ -95750,14 +97457,21 @@
       "fit_score": 0,
       "fit_matches": [],
       "institutions": [],
-      "author_affiliations": [],
-      "affiliation_status": "pending",
+      "author_affiliations": [
+        {
+          "name": "Cengiz Aydin",
+          "institutions": [],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "unavailable",
       "intro_en": "Comet-type periodic orbits of the Circular Restricted Three-Body Problem (CR3BP) originate from large retrograde and direct circular Keplerian motions about the barycenter of the primaries. We first establish the existence of the corresponding one-parameter families using Poincaré's continuation method and determine their Conley--Zehnder indices via the crossing form formulation of the Maslov index.",
       "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
       "intro_kind": "abstract_excerpt",
       "intro_basis": "英文摘要节选",
       "publication_date": "2026-02-18",
       "publication_date_source": "https://arxiv.org/abs/2602.16354v3",
+      "affiliation_source": "https://arxiv.org/html/2602.16354v3",
       "version_date": "2026-12-22T14:46:21+00:00"
     },
     {
@@ -104526,11 +106240,11 @@
     },
     {
       "id": "2505.02320",
-      "version_id": "2505.02320v2",
+      "version_id": "2505.02320v3",
       "title": "Optimally accurate operators for partial differential equations",
-      "abstract": "In this contribution, we generalize the concept of \\textit{optimally accurate operators} proposed and used in a series of studies on the simulation of seismic wave propagation, particularly based on Geller \\& Takeuchi (1995). Although these operators have been mathematically and numerically proven to be more accurate than conventional methods, the theory was specifically developed for the equations of motion in linear elastic continuous media. Furthermore, the original theory requires compensation for errors from each term due to truncation at low orders during the error estimation, which has limited its application to other types of physics described by partial differential equations. Here, we present a new method that can automatically derive numerical operators for arbitrary partial differential equations. These operators, which involve a small number of nodes in time and space (compact operators), are more accurate than conventional ones and do not require meshing. Our method evaluates the weak formulation of the equations of motion, developed with the aid of Taylor expansions. We establish the link between our new method and the classic optimally accurate operators, showing that they produce identical coefficients in homogeneous media. Finally, we perform a benchmark test for the 1D Poisson problem across various heterogeneous media. The benchmarks demonstrate the superiority of our method compared to conventional operators, even when using a set of linear B-spline test functions (three-point hat functions). However, the convergence rate can depend on the wavelength of the material property: when the material property has the same wavelength as that of the field, the convergence rate is O(4), whereas it can be less efficient O(2) for other models.",
+      "abstract": "In this contribution, we generalize the concept of optimally accurate operators proposed and used in a series of studies on the simulation of seismic wave propagation, particularly based on Geller & Takeuchi (1995). Although these operators have been mathematically and numerically proven to be more accurate than conventional methods, the theory was specifically developed for the equations of motion in linear elastic continuous media. Furthermore, the original theory requires compensation for errors from each term due to truncation at low orders during the error estimation, which has limited its application to other types of physics described by partial differential equations. Here, we present a new method that can automatically derive numerical operators for arbitrary partial differential equations. These operators, which involve a small number of nodes in time and space (compact operators), are more accurate than conventional ones. Our method evaluates the weak formulation of the equations of motion, developed with the aid of Taylor expansions. We establish the link between our method and the classic optimally accurate operators, showing that they produce identical coefficients in homogeneous media. Finally, we perform a benchmark test for the 1D Poisson problem across various heterogeneous media. The benchmarks demonstrate the superiority of our method compared to conventional operators, even when using a set of linear B-spline test functions (three-point hat functions). However, the convergence rate can depend on the wavelength of the material property: when the material property has the same wavelength as that of the field, the convergence rate is O(4), whereas it can be less efficient O(2) for other models.",
       "published": "2025-05-05T02:29:19Z",
-      "updated": "2026-12-22T14:40:26Z",
+      "updated": "2026-12-23T15:41:10Z",
       "authors": [
         "Nobuaki Fuji",
         "Thibault Duretz"
@@ -104541,10 +106255,10 @@
         "math.NA"
       ],
       "url": "https://arxiv.org/abs/2505.02320",
-      "pdf": "https://arxiv.org/pdf/2505.02320v2",
+      "pdf": "https://arxiv.org/pdf/2505.02320v3",
       "source": "arXiv",
       "first_seen": "2026-12-23T07:12:01.972921+00:00",
-      "version_changed": false,
+      "version_changed": true,
       "topics": [],
       "matches": {},
       "status": "unmatched",
@@ -104558,13 +106272,13 @@
       "institutions": [],
       "author_affiliations": [],
       "affiliation_status": "pending",
-      "intro_en": "In this contribution, we generalize the concept of \\textit{optimally accurate operators} proposed and used in a series of studies on the simulation of seismic wave propagation, particularly based on Geller \\& Takeuchi (1995). Although these operators have been mathematically and numerically proven to be more accurate than conventional methods, the theory was specifically developed for the equations of motion in linear elastic continuous media.",
+      "intro_en": "In this contribution, we generalize the concept of optimally accurate operators proposed and used in a series of studies on the simulation of seismic wave propagation, particularly based on Geller & Takeuchi (1995). Although these operators have been mathematically and numerically proven to be more accurate than conventional methods, the theory was specifically developed for the equations of motion in linear elastic continuous media.",
       "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
       "intro_kind": "abstract_excerpt",
       "intro_basis": "英文摘要节选",
       "publication_date": "2025-05-05",
-      "publication_date_source": "https://arxiv.org/abs/2505.02320v2",
-      "version_date": "2026-12-22T14:40:26+00:00"
+      "publication_date_source": "https://arxiv.org/abs/2505.02320v3",
+      "version_date": "2026-12-23T15:41:10+00:00"
     },
     {
       "id": "2504.20191",
