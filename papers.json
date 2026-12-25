@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-24T07:23:21.719764+00:00",
+  "generated_at": "2026-12-25T07:38:45.860031+00:00",
   "ai_enabled": false,
   "sources": {
     "astro-ph.EP": {
-      "last_attempt": "2026-12-24T07:23:21.719764+00:00",
-      "last_success": "2026-12-24T07:23:21.719764+00:00",
+      "last_attempt": "2026-12-25T07:38:45.860031+00:00",
+      "last_success": "2026-12-25T07:38:45.860031+00:00",
       "status": "ok",
-      "fetched": 7
+      "fetched": 3
     },
     "physics.ao-ph": {
-      "last_attempt": "2026-12-24T07:23:21.719764+00:00",
-      "last_success": "2026-12-24T07:23:21.719764+00:00",
+      "last_attempt": "2026-12-25T07:38:45.860031+00:00",
+      "last_success": "2026-12-25T07:38:45.860031+00:00",
       "status": "ok",
-      "fetched": 5
+      "fetched": 3
     },
     "physics.geo-ph": {
-      "last_attempt": "2026-12-24T07:23:21.719764+00:00",
-      "last_success": "2026-12-24T07:23:21.719764+00:00",
+      "last_attempt": "2026-12-25T07:38:45.860031+00:00",
+      "last_success": "2026-12-25T07:38:45.860031+00:00",
       "status": "ok",
-      "fetched": 2
+      "fetched": 4
     },
     "physics.flu-dyn": {
-      "last_attempt": "2026-12-24T07:23:21.719764+00:00",
-      "last_success": "2026-12-24T07:23:21.719764+00:00",
+      "last_attempt": "2026-12-25T07:38:45.860031+00:00",
+      "last_success": "2026-12-25T07:38:45.860031+00:00",
       "status": "ok",
-      "fetched": 15
+      "fetched": 8
     }
   },
   "topics": [
@@ -814,6 +814,1153 @@
   "repository": "https://github.com/PkuJunyangGroup/planet-fluid-radar",
   "papers": [
     {
+      "id": "2612.41369",
+      "version_id": "2612.41369v1",
+      "title": "Flame-Wall Interaction of Lean Hydrogen Flames in Laminar Boundary Layers at Elevated Pressures",
+      "abstract": "The flame-wall interaction (FWI) of thermodiffusively unstable lean hydrogen-air flames in laminar boundary layers is investigated using pointwise adaptive mesh refinement (AMR) based direct numerical simulations at an equivalence ratio of 0.4, pressures of 1--40 bar and reactant temperatures of 300--700 K. To establish the dependence of quenching characteristics on pressure and reactant temperature in the absence of intrinsic flame instabilities and boundary-layer flow, corresponding one-dimensional head-on quenching (HOQ) simulations are also performed. These simulations reveal that the minimum quenching Péclet number increases with pressure despite a marginal reduction in the peak normalised wall heat flux. This behaviour reflects increased flame susceptibility to wall heat losses as $\\mathrm{HO_2}$ formation becomes increasingly competitive with chain branching at elevated pressures. In the 2D simulations, however, the local enhancement of flame reactivity associated with preferential diffusion counteracts this chemical weakening. Consequently, the enhancement of wall heat flux relative to 1D HOQ increases with pressure and decreases with reactant temperature. The interaction between thermodiffusively unstable flame structures and the boundary-layer flow gives rise to asymmetric cellular structures, local flow reversal and flashback. Substantial modifications of the momentum boundary layer precede appreciable wall heating. At 40 bar and 700 K, local wall heat fluxes exceed five times the corresponding 1D HOQ maximum, while wall shear stress magnitudes approach 20 times the non-reacting reference value.",
+      "published": "2026-12-24T18:22:05Z",
+      "updated": "2026-12-24T18:22:05Z",
+      "authors": [
+        "Umair Ahmed",
+        "Robert Stewart Cant"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.flu-dyn"
+      ],
+      "url": "https://arxiv.org/abs/2612.41369",
+      "pdf": "https://arxiv.org/pdf/2612.41369v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-25T07:38:45.860031+00:00",
+      "version_changed": false,
+      "topics": [
+        "methods"
+      ],
+      "matches": {
+        "methods": [
+          "direct numerical simulation"
+        ]
+      },
+      "status": "excluded",
+      "reason": "当前研究范围外的候选，供管理员复核",
+      "tags": [
+        "热输送 · Heat transport",
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 20,
+      "fit_matches": [],
+      "author_affiliation_status": "unavailable",
+      "institutions": [
+        "School of Engineering, Newcastle University, Newcastle upon Tyne, NE1 7RU, United Kingdom",
+        "Department of Engineering, University of Cambridge, Cambridge, CB2 1PZ, United Kingdom"
+      ],
+      "author_affiliations": [],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.41369v1",
+      "intro_en": "The flame-wall interaction (FWI) of thermodiffusively unstable lean hydrogen-air flames in laminar boundary layers is investigated using pointwise adaptive mesh refinement (AMR) based direct numerical simulations at an equivalence ratio of 0.4, pressures of 1--40 bar and reactant temperatures of 300--700 K. To establish the dependence of quenching characteristics on pressure and reactant temperature in the absence of intrinsic flame instabilities and boundary-layer flow, corresponding one-dimensional head-on quenching (HOQ) simulations are also performed.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-25",
+      "publication_date_source": "https://arxiv.org/abs/2612.41369v1",
+      "version_date": "2026-12-24T18:22:05+00:00"
+    },
+    {
+      "id": "2612.41216",
+      "version_id": "2612.41216v1",
+      "title": "Learning to Predict Subsurface Quantities of Interest from Their Own Histories",
+      "abstract": "Many subsurface applications require predictions of only a few quantities of interest (QoIs), although the underlying systems involve high-dimensional states, coupled physical processes, and uncertain geological properties. Direct prediction of these QoIs is challenging because their evolution depends on information that is not contained in their instantaneous values. In this work, we learn to forecast QoIs from their own histories using a data-driven approach that requires no other state or geological property inputs to the surrogate. We treat geological properties and unobserved physical states as unresolved variables. Motivated by the Mori-Zwanzig formalism, we use memory-based flow map learning (FML) to approximate their influence through finite QoI histories. Prescribed operational controls are included when applicable. We evaluate the approach using numerical examples of well production rates, carbon dioxide plume-center migration, and maximum fault slip tendency, spanning flow, transport, and coupled geomechanics in reservoir simulation. Tests on geological realizations excluded from training show that the learned models capture the principal temporal behavior of the target QoI responses. Once an initial history is supplied, the surrogates provide forecasts at substantially lower online cost than full-order simulations. These results demonstrate that low-dimensional QoI response histories can support efficient forecasting in complex multiphysics subsurface systems without reconstructing the full state or identifying the uncertain geological properties.",
+      "published": "2026-12-24T16:30:40Z",
+      "updated": "2026-12-24T16:30:40Z",
+      "authors": [
+        "Xuqi Zhang",
+        "Hannah Lu"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.geo-ph",
+        "math.DS"
+      ],
+      "url": "https://arxiv.org/abs/2612.41216",
+      "pdf": "https://arxiv.org/pdf/2612.41216v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-25T07:38:45.860031+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "excluded",
+      "reason": "当前研究范围外的候选，供管理员复核",
+      "tags": [
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "The Department of Aerospace Engineering and Engineering Mechanics, The University of Texas at Austin, Austin, TX, USA",
+        "1,2",
+        "The Oden Institute for Computational Engineering and Sciences, The University of Texas at Austin, Austin, TX, USA"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Xuqi Zhang",
+          "institutions": [
+            "The Department of Aerospace Engineering and Engineering Mechanics, The University of Texas at Austin, Austin, TX, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Hannah Lu",
+          "institutions": [
+            "1,2"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.41216v1",
+      "intro_en": "Many subsurface applications require predictions of only a few quantities of interest (QoIs), although the underlying systems involve high-dimensional states, coupled physical processes, and uncertain geological properties. Direct prediction of these QoIs is challenging because their evolution depends on information that is not contained in their instantaneous values.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-25",
+      "publication_date_source": "https://arxiv.org/abs/2612.41216v1",
+      "version_date": "2026-12-24T16:30:40+00:00"
+    },
+    {
+      "id": "2612.41180",
+      "version_id": "2612.41180v1",
+      "title": "Advective balance in axisymmetric vortex rings: globally matched equilibria and the onset of viscous evolution",
+      "abstract": "The reduced vorticity of a steadily translating, swirl-free axisymmetric Euler vortex can be prescribed as a function of the Stokes streamfunction through exact cancellation of nonlinear transport. We develop a global representation of this equilibrium problem using the five-dimensional Newtonian potential and a Gegenbauer spectral expansion, allowing the rotational core, exterior potential flow and translation speed to be determined simultaneously. Two equilibria with linear and quadratic reduced-vorticity functions reproduce the radial asymmetry of a post-formation vortex ring, although their cross-sectional areas are underestimated relative to a direct numerical simulation benchmark. We then derive an instantaneous viscous compatibility condition that accounts for both the evolving streamfunction and propagation speed. For axis-touching bubbles with a nonzero one-sided slope of the vorticity function at the dividing streamline, we prove that exact advective balance cannot persist under viscosity, irrespective of the initial acceleration of the translating frame. A multiple-time-scale analysis yields a conservative diffusion law in enclosed-volume coordinates and a periodic correction to the leading-order vorticity--streamfunction relation. At the initially sharp edge of the inviscid equilibrium, a local diffusion analysis predicts the emergence of nonzero reduced vorticity on the dividing streamline, proportional to the square root of diffusive time. Short-time axisymmetric Navier--Stokes computations quantify the initial response of the interior and the departure from the instantaneous streamline-averaged tendency. The analysis distinguishes the exact inviscid balance, its viscous obstruction and the regime in which an averaged description is admissible.",
+      "published": "2026-12-24T16:02:33Z",
+      "updated": "2026-12-24T16:02:33Z",
+      "authors": [
+        "Ruo-Qian Wang"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.flu-dyn",
+        "math-ph",
+        "math.AP"
+      ],
+      "url": "https://arxiv.org/abs/2612.41180",
+      "pdf": "https://arxiv.org/pdf/2612.41180v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-25T07:38:45.860031+00:00",
+      "version_changed": false,
+      "topics": [
+        "methods"
+      ],
+      "matches": {
+        "methods": [
+          "navier stokes",
+          "direct numerical simulation"
+        ]
+      },
+      "status": "excluded",
+      "reason": "当前研究范围外的候选，供管理员复核",
+      "tags": [
+        "环流与波动 · Circulation & waves",
+        "流体与不稳定性 · Fluid dynamics",
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 20,
+      "fit_matches": [],
+      "institutions": [],
+      "author_affiliations": [
+        {
+          "name": "Ruo-Qian Wang",
+          "institutions": [],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "unavailable",
+      "affiliation_source": "https://arxiv.org/html/2612.41180v1",
+      "intro_en": "The reduced vorticity of a steadily translating, swirl-free axisymmetric Euler vortex can be prescribed as a function of the Stokes streamfunction through exact cancellation of nonlinear transport. We develop a global representation of this equilibrium problem using the five-dimensional Newtonian potential and a Gegenbauer spectral expansion, allowing the rotational core, exterior potential flow and translation speed to be determined simultaneously.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-25",
+      "publication_date_source": "https://arxiv.org/abs/2612.41180v1",
+      "version_date": "2026-12-24T16:02:33+00:00"
+    },
+    {
+      "id": "2612.41069",
+      "version_id": "2612.41069v1",
+      "title": "Advances in Coherent and Incoherent MIMO Implementations for Multistatic Meteor Radars: The SIMONe Global Network",
+      "abstract": "Specular meteor radars require reliable echo locations and broad sampling to resolve winds in the mesosphere and lower thermosphere. We evaluate coherent and incoherent multiple-input multiple-output (MIMO) processing in the Spread Spectrum Interferometric Multistatic Meteor Radar Observing Network (SIMONe). SIMONe operates at multiple sites. Each transmitter-receiver site pair forms a link. For a multistatic link, we compare multiple-input single-output (MISO), single-input multiple-output (SIMO), and independent transmitter-receiver angle estimates with coupled MIMO, which fits both phase geometries subject to the measured bistatic range. During the February 2025 Falcon 9 re-entry over northern Germany, the coupled locations follow the optical ground track more consistently than the single-array solutions at low elevation. The coupled altitudes also agree more closely with the optical tracks than the transmitter-only estimates. Of the January 2023 specular meteor echoes, 240,667 meet the signal-to-noise ratio (SNR), elevation and altitude criteria with coupled MIMO (at least 3 dB, at least $10^\\circ$ and 70-110 km, respectively). Coupled MIMO thus retains 3.7% more detections than MISO and 4.7% more than SIMO and samples the region more continuously. Hourly wind estimates remain similar across modes; their agreement alone does not quantify the effect of coupled MIMO processing. Separately, iterative decoding of two simultaneous transmitters suppresses cross-code sidelobes, and sparse complex spectra compression (SCSC) preserves channel phase and amplitude at selected bins while using approximately 90-98% less storage than continuous recording of raw complex voltages. These results demonstrate complementary gains in echo geolocation, network sampling, and retention of non-meteor echoes.",
+      "published": "2026-12-24T14:44:47Z",
+      "updated": "2026-12-24T14:44:47Z",
+      "authors": [
+        "J. L. Chau",
+        "M. Clahsen",
+        "J. M. Urco",
+        "T. Renkwitz",
+        "D. Huyghebaert"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.space-ph",
+        "cs.IT",
+        "physics.ao-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.41069",
+      "pdf": "https://arxiv.org/pdf/2612.41069v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-25T07:38:45.860031+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [],
+      "author_affiliations": [],
+      "affiliation_status": "unavailable",
+      "affiliation_source": "https://arxiv.org/html/2612.41069v1",
+      "intro_en": "Specular meteor radars require reliable echo locations and broad sampling to resolve winds in the mesosphere and lower thermosphere. We evaluate coherent and incoherent multiple-input multiple-output (MIMO) processing in the Spread Spectrum Interferometric Multistatic Meteor Radar Observing Network (SIMONe).",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-24",
+      "publication_date_source": "https://arxiv.org/abs/2612.41069v1",
+      "version_date": "2026-12-24T14:44:47+00:00"
+    },
+    {
+      "id": "2612.41062",
+      "version_id": "2612.41062v1",
+      "title": "Transport closures for charged porous materials",
+      "abstract": "Charged porous materials are central to electrochemical energy storage, membrane separations, subsurface transport, and biological tissues, among other systems. In these media, three-dimensional pore geometry and connectivity span multiple length scales alongside nonlinear coupling among fluid, ionic, and electrostatic transport. As a result, connecting nano- and microstructure to macroscopic properties via explicit Onsager closures has remained elusive. Here, we address this challenge by combining large-scale GPU finite-element simulations with asymptotic and dimensional analysis. We perform over 850 three-dimensional continuum simulations spanning 48 periodic architectures (random packings, bicontinuous gyroids, and hierarchical networks) alongside blind tests on four real X-ray tomograms (rocks, beads, and a battery cathode). Across this entire library, transport organizes into five regimes governed by two dimensionless length ratios and the Dukhin number. We provide semi-analytical closure expressions that predict the full Onsager matrix across several orders of magnitude; while the two-lengthscale separation is validated computationally, the closures also reproduce sandstone and nanoporous-membrane trends from the literature. We demonstrate how these closures can be used for electrode inverse design, subsurface rock characterization, and plant xylem transport, opening new avenues for engineering charged porous media.",
+      "published": "2026-12-24T14:40:26Z",
+      "updated": "2026-12-24T14:40:26Z",
+      "authors": [
+        "Ankur Gupta",
+        "Karthik R. Narasimhan"
+      ],
+      "doi": "",
+      "categories": [
+        "cond-mat.soft",
+        "cond-mat.mtrl-sci",
+        "physics.chem-ph",
+        "physics.flu-dyn",
+        "physics.geo-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.41062",
+      "pdf": "https://arxiv.org/pdf/2612.41062v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-25T07:38:45.860031+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [],
+      "author_affiliations": [],
+      "affiliation_status": "unavailable",
+      "affiliation_source": "https://arxiv.org/html/2612.41062v1",
+      "intro_en": "Charged porous materials are central to electrochemical energy storage, membrane separations, subsurface transport, and biological tissues, among other systems. In these media, three-dimensional pore geometry and connectivity span multiple length scales alongside nonlinear coupling among fluid, ionic, and electrostatic transport.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-24",
+      "publication_date_source": "https://arxiv.org/abs/2612.41062v1",
+      "version_date": "2026-12-24T14:40:26+00:00"
+    },
+    {
+      "id": "2612.41055",
+      "version_id": "2612.41055v1",
+      "title": "Floquet analysis of meandering and pearling in liquid ropes",
+      "abstract": "We consider liquid ropes: slender liquid structures that can, just like the more usual solid ropes, sustain waves. A liquid rope is made by generating a rivulet flowing down a vertical Hele-Shaw cell. This rivulet can sustain transverse waves, which deform its path, and longitudinal waves, which modulate its width [Le Lay and Daerr, Phys. Rev. Lett. 134, 014001 (2025)]. We show that a spatially uniform, time-periodic transverse forcing couples these two families parametrically, and we characterize the resulting instability by applying the Floquet theory to the linearized problem, without any assumption on the strength of the damping or the forcing amplitude. The stability picture of the system is entirely organized by the triadic resonance conditions $ω_0 = \\pmω_T \\pm ω_L$, which create both unstable tongues, and counter-intuitive anti-tongues, inside which the forcing enhances the rivulet stability. The tongue of lowest threshold corresponds to the quasi-periodic pearl-necklace instability observed experimentally, and the computed threshold follows the measured one over the whole frequency range. Last, we consider rivulets that meander spontaneously in the absence of forcing. When the forcing amplitude is increased, the fastest-growing mode changes from meandering to pearling, either continuously or discontinuously depending on the excitation frequency. Both instabilities are thus described within the same framework, which allows for quantitative comparison.",
+      "published": "2026-12-24T14:30:10Z",
+      "updated": "2026-12-24T14:30:10Z",
+      "authors": [
+        "Grégoire Le Lay",
+        "François Gallaire"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.flu-dyn"
+      ],
+      "url": "https://arxiv.org/abs/2612.41055",
+      "pdf": "https://arxiv.org/pdf/2612.41055v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-25T07:38:45.860031+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [
+        "流体与不稳定性 · Fluid dynamics"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "Laboratory of Fluid Mechanics and Instabilities, EPFL, CH-1015 Lausanne, Switzerland"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Grégoire Le Lay",
+          "institutions": [
+            "Laboratory of Fluid Mechanics and Instabilities, EPFL, CH-1015 Lausanne, Switzerland"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "François Gallaire",
+          "institutions": [
+            "Laboratory of Fluid Mechanics and Instabilities, EPFL, CH-1015 Lausanne, Switzerland"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.41055v1",
+      "intro_en": "We consider liquid ropes: slender liquid structures that can, just like the more usual solid ropes, sustain waves. A liquid rope is made by generating a rivulet flowing down a vertical Hele-Shaw cell.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-24",
+      "publication_date_source": "https://arxiv.org/abs/2612.41055v1",
+      "version_date": "2026-12-24T14:30:10+00:00"
+    },
+    {
+      "id": "2612.40875",
+      "version_id": "2612.40875v1",
+      "title": "A liquid-resolved SPH framework with lumped vapour modelling for heat-flux-driven phase change and conjugate heat transfer",
+      "abstract": "This work presents a hybrid Lagrangian framework for simulating slow, heat-flux-driven liquid-vapour phase change at deforming free surfaces. The liquid flow and conjugate heat transfer at the walls are resolved using weakly compressible smoothed particle hydrodynamics (SPH), while the vapour is described by a lumped thermodynamic model. An energy balance at the saturated interface determines the phase-change rate. The resulting mass change is distributed uniformly among the liquid particles, preserving a fixed number of equal-mass particles, with a corrective heat source ensuring consistency in the sensible-energy balance. The framework is verified through five benchmark cases covering isothermal sloshing, buoyancy-driven channel flow, non-isothermal falling films, wall-ullage heat transfer, and closed-system thermodynamic relaxation. In the sloshing benchmark, estimating free-surface area from local tangential particle density reduces the mean area-estimation error from 51% to 0.3%. In the evaporating-film benchmark, the predicted liquid mass agrees with the transient one-dimensional solution to within an RMS deviation of 0.17% of the initial liquid mass. Finally, the framework is assessed against a liquid-nitrogen tank experiment comprising self-pressurisation, active pressurisation, and thermal relaxation. The baseline simulation, with uncorrected natural-convection correlations, underestimates the final pressure by 5.1 kPa; assimilating the measured pressure and the reconstructed mean vapour temperature into the vapour-side heat-transfer coefficients reproduces both with root-mean-square errors of 0.54 kPa and 0.07 K.",
+      "published": "2026-12-24T12:13:16Z",
+      "updated": "2026-12-24T12:13:16Z",
+      "authors": [
+        "Samuel Akatchi Ahizi",
+        "Miguel Alfonso Mendez"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.flu-dyn",
+        "physics.comp-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.40875",
+      "pdf": "https://arxiv.org/pdf/2612.40875v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-25T07:38:45.860031+00:00",
+      "version_changed": false,
+      "topics": [
+        "methods"
+      ],
+      "matches": {
+        "methods": [
+          "smoothed particle hydrodynamics"
+        ]
+      },
+      "status": "excluded",
+      "reason": "当前研究范围外的候选，供管理员复核",
+      "tags": [
+        "热输送 · Heat transport",
+        "海冰与表层 · Ice & surface",
+        "流体与不稳定性 · Fluid dynamics",
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 20,
+      "fit_matches": [],
+      "institutions": [],
+      "author_affiliations": [
+        {
+          "name": "Samuel Akatchi Ahizi",
+          "institutions": [],
+          "orcid": null
+        },
+        {
+          "name": "Miguel Alfonso Mendez",
+          "institutions": [],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "unavailable",
+      "affiliation_source": "https://arxiv.org/html/2612.40875v1",
+      "intro_en": "This work presents a hybrid Lagrangian framework for simulating slow, heat-flux-driven liquid-vapour phase change at deforming free surfaces. The liquid flow and conjugate heat transfer at the walls are resolved using weakly compressible smoothed particle hydrodynamics (SPH), while the vapour is described by a lumped thermodynamic model.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-24",
+      "publication_date_source": "https://arxiv.org/abs/2612.40875v1",
+      "version_date": "2026-12-24T12:13:16+00:00"
+    },
+    {
+      "id": "2612.40835",
+      "version_id": "2612.40835v1",
+      "title": "Which b-value estimator works best? A guide to incomplete and tapered seismic catalogues",
+      "abstract": "The slope of the Gutenberg-Richter law, referred to as the b-value, is central to earthquake forecasting and fault mechanics. Works on its estimation have focused mostly on catalogue incompleteness, but little is known about how estimators behave when the magnitude distribution tapers above a corner magnitude, a condition detected in induced seismicity and during some sequences. Here, we compare five estimators using simulated data where the b-value is known. In complete catalogues, b-positive and b-more-positive, designed for incompleteness, overestimate b more than Aki-Utsu. In incomplete catalogues, however, Aki-Utsu severely underestimates b-value, whereas b-positive and b-more-positive remain more robust. Fitting b and the corner magnitude together (b-tapered) removes the bias in complete catalogues. Adding a detection function (b-tapered incomplete, introduced here) extends this to incomplete catalogues, provided enough events sample both ends of the distribution, but it can underestimate the b-value when detection changes rapidly. Our results suggest that no universal estimator exists and its choice should be based on the completeness and tapering of the catalogue.",
+      "published": "2026-12-24T11:46:06Z",
+      "updated": "2026-12-24T11:46:06Z",
+      "authors": [
+        "Emanuele Biondini",
+        "Davide Zaccagnino",
+        "Danijel Schorlemmer",
+        "Laura Gulia"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.geo-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.40835",
+      "pdf": "https://arxiv.org/pdf/2612.40835v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-25T07:38:45.860031+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "Department of Earth Sciences, University of Pisa, Pisa, Italy",
+        "Institute of Risk Analysis, Prediction and Management (Risks-X), Academy for Advanced Interdisciplinary Studies, Southern University of Science and Technology, Shenzhen, China",
+        "Istituto Nazionale di Geofisica e Vulcanologia, Rome, Italy",
+        "Swiss Seismological Service, ETH Zürich, Zürich, Switzerland",
+        "GFZ Helmholtz Centre for Geosciences, Potsdam, Germany"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Emanuele Biondini",
+          "institutions": [
+            "Department of Earth Sciences, University of Pisa, Pisa, Italy"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Davide Zaccagnino",
+          "institutions": [
+            "Institute of Risk Analysis, Prediction and Management (Risks-X), Academy for Advanced Interdisciplinary Studies, Southern University of Science and Technology, Shenzhen, China",
+            "Istituto Nazionale di Geofisica e Vulcanologia, Rome, Italy"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Danijel Schorlemmer",
+          "institutions": [
+            "Swiss Seismological Service, ETH Zürich, Zürich, Switzerland",
+            "GFZ Helmholtz Centre for Geosciences, Potsdam, Germany"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Laura Gulia",
+          "institutions": [
+            "Department of Earth Sciences, University of Pisa, Pisa, Italy"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.40835v1",
+      "intro_en": "The slope of the Gutenberg-Richter law, referred to as the b-value, is central to earthquake forecasting and fault mechanics. Works on its estimation have focused mostly on catalogue incompleteness, but little is known about how estimators behave when the magnitude distribution tapers above a corner magnitude, a condition detected in induced seismicity and during some sequences.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-24",
+      "publication_date_source": "https://arxiv.org/abs/2612.40835v1",
+      "version_date": "2026-12-24T11:46:06+00:00"
+    },
+    {
+      "id": "2612.40733",
+      "version_id": "2612.40733v1",
+      "title": "A Four Martian Years Climatology of the Vertical Properties of Martian Water Ice Clouds with TGO/ACS MIR",
+      "abstract": "We use solar occultation data from the Mid-InfraRed (MIR) channel of the Atmospheric Chemistry Suite (ACS) instrument onboard the ExoMars Trace Gas Orbiter (TGO) to monitor the properties of Martian water ice clouds as a function of altitude over more than four Martian years (MYs), from $L_s$=163° in MY 34 to $L_s$=285° in MY 38. Using a methodology previously developed on a smaller dataset at the beginning of the mission, we retrieve the effective radii of the water ice crystals of the clouds, as well as their extinction, with a vertical resolution of a few kilometers. We showed that the different MYs exhibit the same seasonal and latitudinal variations of the clouds' properties, with the maximum altitude for water ice varying sinusoidally between ~50 km at aphelion ($L_s$~90°) and ~80 km at perihelion ($L_s$~270°). The repeatability of the seasonal pattern highlights the unique impact of the Global Dust Storm (GDS) that occurred in MY 34, and which is the only time when ACS has detected clouds up to 100 km and above, i.e., 20 km higher than the maximum altitude during a regular year. Plus, we observed a variation in the altitude of the clouds over the day during the first half of the year, which depends on the hemisphere. Finally, we compare our results with the predictions of the latest version (6) of the Mars Planetary Climate Model (PCM), which shows a good agreement overall for the altitude of the clouds over MY 35 to MY 37.",
+      "published": "2026-12-24T10:29:41Z",
+      "updated": "2026-12-24T10:29:41Z",
+      "authors": [
+        " Stcherbinine",
+        " Aurélien",
+        " Petzold",
+        " Guillaume",
+        " Montmessin",
+        " Franck",
+        " Vincendon",
+        " Mathieu",
+        " Wolff",
+        " Michael",
+        " Baggio",
+        " Lucio",
+        " Korablev",
+        " Oleg",
+        " Fedorova",
+        " Anna",
+        " Trokhimovskiy",
+        " Alexander",
+        "Lacombe Gaetan"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "url": "https://arxiv.org/abs/2612.40733",
+      "pdf": "https://arxiv.org/pdf/2612.40733v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-25T07:38:45.860031+00:00",
+      "version_changed": false,
+      "topics": [
+        "planetary",
+        "chemistry",
+        "models",
+        "cryosphere"
+      ],
+      "matches": {
+        "planetary": [
+          "planetary climate"
+        ],
+        "chemistry": [
+          "atmospheric chemistry"
+        ],
+        "models": [
+          "climate model"
+        ],
+        "cryosphere": [
+          "water ice"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：planetary climate、atmospheric chemistry、climate model、water ice",
+      "tags": [
+        "云与辐射 · Clouds & radiation"
+      ],
+      "method": "keyword",
+      "fit_score": 68,
+      "fit_matches": [
+        "行星气候与模式"
+      ],
+      "author_affiliation_status": "unavailable",
+      "institutions": [
+        "IRAP, CNRS, Université de Toulouse, CNES, Toulouse, France",
+        "LATMOS/IPSL, UVSQ Université Paris-Saclay, CNRS, Sorbonne Université, Guyancourt, France",
+        "IAS, Université Paris-Saclay, CNRS, Orsay, France",
+        "Space Science Institute, Boulder, CO, USA",
+        "Space Research Institute (IKI), Moscow, Russia",
+        "CNES, Toulouse, France"
+      ],
+      "author_affiliations": [],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.40733v1",
+      "intro_en": "We use solar occultation data from the Mid-InfraRed (MIR) channel of the Atmospheric Chemistry Suite (ACS) instrument onboard the ExoMars Trace Gas Orbiter (TGO) to monitor the properties of Martian water ice clouds as a function of altitude over more than four Martian years (MYs), from $L_s$=163° in MY 34 to $L_s$=285° in MY 38. Using a methodology previously developed on a smaller dataset at the beginning of the mission, we retrieve the effective radii of the water ice crystals of the clouds, as well as their extinction, with a vertical resolution of a few kilometers.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-24",
+      "publication_date_source": "https://arxiv.org/abs/2612.40733v1",
+      "version_date": "2026-12-24T10:29:41+00:00"
+    },
+    {
+      "id": "2612.40685",
+      "version_id": "2612.40685v1",
+      "title": "GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach",
+      "abstract": "The composition of exoplanetary atmospheres contains important clues about planet formation, evolution, and potential habitability. By observing these atmospheres at different wavelengths and orbital phases, we can reveal the chemical composition, thermal structure, and physical processes occurring in these distant worlds. The ability to retrieve atmospheric properties from spectroscopic data has rapidly developed with the advancement of observational capabilities and data analysis techniques. Ground-based high-resolution spectroscopy with optical and NIR echelle spectrographs and space-based low-resolution spectrophotometry provide complementary information thanks to their sensitivity to different atmospheric depths. Atmospheric characterization requires multiple, separate, sophisticated numerical tools that rely on common frameworks such as spectral processing pipelines for handling telluric and stellar contamination on HR datasets, radiative transfer codes, and Bayesian inference methods. However, retrieval frameworks that account for the different spectral content and analysis steps of space- and ground-based observations are still scarce. Here we present and validate GUIBRUSHR (Graphic User Interface for Bayesian Retrieval Using Spectroscopy at High Resolution), a module-based tool aimed at unifying data analysis and atmospheric retrievals, including HR-specific steps such as telluric line removal and cross-correlation function analysis. GUIBRUSHR is designed with a modular architecture intended to facilitate extension to current and upcoming instruments such as ANDES@ELT and ARIEL.",
+      "published": "2026-12-24T09:46:05Z",
+      "updated": "2026-12-24T09:46:05Z",
+      "authors": [
+        "Francesco Amadori",
+        "Paolo Giacobbe",
+        "Matteo Brogi",
+        "Patricio E. Cubillos",
+        "Alessia di Paola",
+        "Mario Basilicata",
+        "Federico Biassoni",
+        "Aldo Stefano Bonomo",
+        "Francesco Borsa",
+        "Mattia Claudio D'Arpa",
+        "Gloria Guilluy",
+        "Michael R. Line",
+        "Monica Rainer",
+        "Peter C. B. Smith",
+        "Alessandro Sozzetti",
+        "Tiziano Zingales"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "url": "https://arxiv.org/abs/2612.40685",
+      "pdf": "https://arxiv.org/pdf/2612.40685v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-25T07:38:45.860031+00:00",
+      "version_changed": false,
+      "topics": [
+        "planetary",
+        "physics",
+        "evolution"
+      ],
+      "matches": {
+        "planetary": [
+          "exoplanet atmosphere",
+          "exoplanetary atmosphere"
+        ],
+        "physics": [
+          "radiative transfer"
+        ],
+        "evolution": [
+          "planet formation"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：exoplanet atmosphere、exoplanetary atmosphere、radiative transfer、planet formation",
+      "tags": [
+        "云与辐射 · Clouds & radiation",
+        "宜居性 · Habitability",
+        "光谱与相曲线 · Spectra & phase curves",
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 58,
+      "fit_matches": [
+        "行星大气与辐射"
+      ],
+      "institutions": [
+        "INAF – Osservatorio Astrofisico di Torino, via Osservatorio 20, 10025, Pino Torinese, Italy",
+        "Dipartimento di Fisica, Università degli Studi di Torino, via Pietro Giuria 1, I-10125, Torino, Italy",
+        "Space Research Institute, Austrian Academy of Sciences, Schmiedlstrasse 6, A-8042, Graz, Austria",
+        "INAF – Osservatorio Astronomico di Brera, Via E. Bianchi 46, 23807, Merate, Italy",
+        "INAF – Osservatorio Astronomico di Palermo, Piazza del Parlamento 1, I-90134, Palermo, Italy",
+        "School of Earth and Space Exploration, Arizona State University, 781 Terrace Mall, Tempe, AZ, 85287, USA",
+        "Dipartimento di Fisica e Astronomia, Università di Padova, Vicolo dell’Osservatorio 2, 35122, Padova, Italy",
+        "INAF – Osservatorio Astronomico di Padova, Vicolo dell’Osservatorio 5, 35122, Padova, Italy"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Francesco Amadori",
+          "institutions": [
+            "INAF – Osservatorio Astrofisico di Torino, via Osservatorio 20, 10025, Pino Torinese, Italy",
+            "Dipartimento di Fisica, Università degli Studi di Torino, via Pietro Giuria 1, I-10125, Torino, Italy"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1316-1033"
+        },
+        {
+          "name": "Paolo Giacobbe",
+          "institutions": [
+            "INAF – Osservatorio Astrofisico di Torino, via Osservatorio 20, 10025, Pino Torinese, Italy"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7034-7024"
+        },
+        {
+          "name": "Matteo Brogi",
+          "institutions": [
+            "Dipartimento di Fisica, Università degli Studi di Torino, via Pietro Giuria 1, I-10125, Torino, Italy",
+            "INAF – Osservatorio Astrofisico di Torino, via Osservatorio 20, 10025, Pino Torinese, Italy"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7704-0153"
+        },
+        {
+          "name": "Patricio E. Cubillos",
+          "institutions": [
+            "Space Research Institute, Austrian Academy of Sciences, Schmiedlstrasse 6, A-8042, Graz, Austria",
+            "INAF – Osservatorio Astrofisico di Torino, via Osservatorio 20, 10025, Pino Torinese, Italy"
+          ],
+          "orcid": "https://orcid.org/0000-0002-1347-2600"
+        },
+        {
+          "name": "Alessia di Paola",
+          "institutions": [
+            "INAF – Osservatorio Astrofisico di Torino, via Osservatorio 20, 10025, Pino Torinese, Italy",
+            "Dipartimento di Fisica, Università degli Studi di Torino, via Pietro Giuria 1, I-10125, Torino, Italy"
+          ],
+          "orcid": "https://orcid.org/0009-0007-4446-7664"
+        },
+        {
+          "name": "Mario Basilicata",
+          "institutions": [
+            "INAF – Osservatorio Astronomico di Brera, Via E. Bianchi 46, 23807, Merate, Italy"
+          ],
+          "orcid": "https://orcid.org/0009-0007-3012-1072"
+        },
+        {
+          "name": "Federico Biassoni",
+          "institutions": [
+            "INAF – Osservatorio Astronomico di Brera, Via E. Bianchi 46, 23807, Merate, Italy"
+          ],
+          "orcid": "https://orcid.org/0000-0001-9113-3906"
+        },
+        {
+          "name": "Aldo Stefano Bonomo",
+          "institutions": [
+            "INAF – Osservatorio Astrofisico di Torino, via Osservatorio 20, 10025, Pino Torinese, Italy"
+          ],
+          "orcid": "https://orcid.org/0000-0002-6177-198X"
+        },
+        {
+          "name": "Francesco Borsa",
+          "institutions": [
+            "INAF – Osservatorio Astronomico di Brera, Via E. Bianchi 46, 23807, Merate, Italy"
+          ],
+          "orcid": "https://orcid.org/0000-0003-4830-0590"
+        },
+        {
+          "name": "Mattia Claudio D’Arpa",
+          "institutions": [
+            "INAF – Osservatorio Astronomico di Palermo, Piazza del Parlamento 1, I-90134, Palermo, Italy"
+          ],
+          "orcid": "https://orcid.org/0009-0004-5914-7274"
+        },
+        {
+          "name": "Gloria Guilluy",
+          "institutions": [
+            "INAF – Osservatorio Astrofisico di Torino, via Osservatorio 20, 10025, Pino Torinese, Italy"
+          ],
+          "orcid": "https://orcid.org/0000-0002-1259-2678"
+        },
+        {
+          "name": "Michael R. Line",
+          "institutions": [
+            "School of Earth and Space Exploration, Arizona State University, 781 Terrace Mall, Tempe, AZ, 85287, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0002-2338-476X"
+        },
+        {
+          "name": "Monica Rainer",
+          "institutions": [
+            "INAF – Osservatorio Astronomico di Brera, Via E. Bianchi 46, 23807, Merate, Italy"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8786-2572"
+        },
+        {
+          "name": "Peter C. B. Smith",
+          "institutions": [
+            "School of Earth and Space Exploration, Arizona State University, 781 Terrace Mall, Tempe, AZ, 85287, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9946-5259"
+        },
+        {
+          "name": "Alessandro Sozzetti",
+          "institutions": [
+            "INAF – Osservatorio Astrofisico di Torino, via Osservatorio 20, 10025, Pino Torinese, Italy"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7504-365X"
+        },
+        {
+          "name": "Tiziano Zingales",
+          "institutions": [
+            "Dipartimento di Fisica e Astronomia, Università di Padova, Vicolo dell’Osservatorio 2, 35122, Padova, Italy",
+            "INAF – Osservatorio Astronomico di Padova, Vicolo dell’Osservatorio 5, 35122, Padova, Italy"
+          ],
+          "orcid": "https://orcid.org/0000-0001-6880-5356"
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.40685v1",
+      "intro_en": "The composition of exoplanetary atmospheres contains important clues about planet formation, evolution, and potential habitability. By observing these atmospheres at different wavelengths and orbital phases, we can reveal the chemical composition, thermal structure, and physical processes occurring in these distant worlds.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-24",
+      "publication_date_source": "https://arxiv.org/abs/2612.40685v1",
+      "version_date": "2026-12-24T09:46:05+00:00"
+    },
+    {
+      "id": "2612.40624",
+      "version_id": "2612.40624v1",
+      "title": "Identifying Tropical Cyclone Track Equations for the North Indian Ocean from Meteosat-7 Imagery and SINDy",
+      "abstract": "Tropical cyclones in the North Indian Ocean (NIO) often make landfall on densely populated coasts, and so predicting their tracks accurately is of great importance. In this work, we study if a small equation can predict the track of a cyclone 24 h ahead, using only geostationary satellite imagery and best-track history. We compute the motion of clouds in Meteosat-7 infrared and water vapour images from 2007 to 2016 using dense optical flow, and average it over concentric rings around the last known position of the storm. Along with a satellite shear proxy, the latitude of the storm and its previous 3 h motion, these form the inputs to Sparse Identification of Nonlinear Dynamics (SINDy). We evaluate our models on 26 NIO cyclones using leave-one-cyclone-out cross-validation. When SINDy is fitted on 3 h steps, it has a mean 24 h track error of 144 km. Fitting the same sparse model on the 24 h error through a differentiable rollout brings this down to 120 km (95% CI: 108 to 134 km), the lowest among the 32 models we tested. A dense linear model trained with the same rollout has a similar error, while all the models fitted on 3 h steps have significantly larger errors. From this, we can infer that the improvement comes from the training objective, and not from the model class. We also find that centring the rings on the future best-track position lowers the error of the 3 h models by up to 21 km, which is a look-ahead bias. All our results are hindcasts, in which the satellite inputs at later rollout steps come from images observed along the best track. Hence, they overstate the skill that can be expected in real time.",
+      "published": "2026-12-24T09:02:16Z",
+      "updated": "2026-12-24T09:02:16Z",
+      "authors": [
+        "Naimish Mani B",
+        "Kappagantula Ram Narayan"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.ao-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.40624",
+      "pdf": "https://arxiv.org/pdf/2612.40624v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-25T07:38:45.860031+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "excluded",
+      "reason": "当前研究范围外的候选，供管理员复核",
+      "tags": [
+        "云与辐射 · Clouds & radiation"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "naimish@wayhike.com",
+        "ramnarayanbahadur@gmail.com"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Naimish Mani B",
+          "institutions": [
+            "naimish@wayhike.com"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Kappagantula Ram Narayan",
+          "institutions": [
+            "ramnarayanbahadur@gmail.com"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.40624v1",
+      "intro_en": "Tropical cyclones in the North Indian Ocean (NIO) often make landfall on densely populated coasts, and so predicting their tracks accurately is of great importance. In this work, we study if a small equation can predict the track of a cyclone 24 h ahead, using only geostationary satellite imagery and best-track history.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-24",
+      "publication_date_source": "https://arxiv.org/abs/2612.40624v1",
+      "version_date": "2026-12-24T09:02:16+00:00"
+    },
+    {
+      "id": "2612.40598",
+      "version_id": "2612.40598v1",
+      "title": "Surface elasticity and backflow in foam transport through a constriction",
+      "abstract": "At the same pressure drop, a foam with higher surface elasticity took longer to deliver a small volume through a constriction but less time to deliver twice that volume. We coupled a conservative $N$-phase field method to advection and diffusion of insoluble surfactant on each moving, deforming bubble. We followed 130 bubbles from rest in a two-dimensional channel with a throat 1.43 nominal bubble diameters wide. The two fluids had equal densities and viscosities. We fixed the initial gas area fraction at 0.80 and matched the initial surface tension. For nominal diameter $d_0$, increasing the elasticity parameter from 0.05 to 0.60 delayed delivery of a net area of $6.25d_0^2$ by 16% and 5% on the medium and fine grids, respectively. Delivery of twice that area took 29% and 18% less time. At high elasticity, Marangoni stress approximately doubled the time to the first reversal of the cross-sectionally integrated mixture flux. While the control without this stress underwent its first episode of backflow, the flow with Marangoni stress remained forward. On both grids, the kinetic energy of velocity deviations from the section-mean axial flow, averaged over this interval, was 77% lower than in the control. Over 90 convective time units, higher elasticity increased net transport by 60% on the medium grid and 51% on the fine grid. More fluid moved downstream on both grids, even though more also returned upstream on the fine grid.",
+      "published": "2026-12-24T08:48:04Z",
+      "updated": "2026-12-24T08:48:04Z",
+      "authors": [
+        "Shintaro Matsushita",
+        "Tetsuya Suekane"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.flu-dyn"
+      ],
+      "url": "https://arxiv.org/abs/2612.40598",
+      "pdf": "https://arxiv.org/pdf/2612.40598v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-25T07:38:45.860031+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [
+        "海冰与表层 · Ice & surface"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [],
+      "author_affiliations": [
+        {
+          "name": "Shintaro Matsushita",
+          "institutions": [],
+          "orcid": null
+        },
+        {
+          "name": "Tetsuya Suekane",
+          "institutions": [],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "unavailable",
+      "affiliation_source": "https://arxiv.org/html/2612.40598v1",
+      "intro_en": "At the same pressure drop, a foam with higher surface elasticity took longer to deliver a small volume through a constriction but less time to deliver twice that volume. We coupled a conservative $N$-phase field method to advection and diffusion of insoluble surfactant on each moving, deforming bubble.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-24",
+      "publication_date_source": "https://arxiv.org/abs/2612.40598v1",
+      "version_date": "2026-12-24T08:48:04+00:00"
+    },
+    {
+      "id": "2612.40570",
+      "version_id": "2612.40570v1",
+      "title": "Linear and Nonlinear Thermal Diffusion in Networks: A Metric Graph Approach",
+      "abstract": "We consider the problem of heat diffusion in branched systems and networks on the basis of a model described in terms of the heat equation on metric graphs. Using the explicit analytical solutions of the latter, evolution of the temperature profile and heat flow on each branch are computed. Extension of the study for nonlinear regime is considered using a nonlinear heat equation on metric graphs. It is found that in nonlinear regime is more intensive than that in linear case.",
+      "published": "2026-12-24T08:28:58Z",
+      "updated": "2026-12-24T08:28:58Z",
+      "authors": [
+        "K. Sabirov",
+        "J. Matrasulov",
+        "Kh. Matyokubov"
+      ],
+      "doi": "",
+      "categories": [
+        "cond-mat.other",
+        "physics.class-ph",
+        "physics.flu-dyn"
+      ],
+      "url": "https://arxiv.org/abs/2612.40570",
+      "pdf": "https://arxiv.org/pdf/2612.40570v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-25T07:38:45.860031+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "author_affiliation_status": "unavailable",
+      "institutions": [
+        "1Tashkent State University of Economics, 49 Islam Karimov street, 100066, Tashkent, Uzbekistan 2EMU University, Bunyodkor Ave. 42a, Tashkent 100100, Uzbekistan 3Urgench State University named after Abu Rayhan Biruni 14, Kh.Alimdjan str, Urgench city, 220100, Uzbekistan"
+      ],
+      "author_affiliations": [],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.40570v1",
+      "intro_en": "We consider the problem of heat diffusion in branched systems and networks on the basis of a model described in terms of the heat equation on metric graphs. Using the explicit analytical solutions of the latter, evolution of the temperature profile and heat flow on each branch are computed.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-24",
+      "publication_date_source": "https://arxiv.org/abs/2612.40570v1",
+      "version_date": "2026-12-24T08:28:58+00:00"
+    },
+    {
+      "id": "2612.40497",
+      "version_id": "2612.40497v1",
+      "title": "Quantifying Partial Cold Trapping and Strong Volatile Depletion in the Ultra-hot Jupiter TOI-1518 b",
+      "abstract": "Ultra-hot Jupiters are hot enough for refractory elements (R) to remain gaseous on their daysides, enabling simultaneous measurements with volatile elements (C and O) that trace the materials accreted during formation. Refractory species can also condense and rain out on the cooler nightside (cold trapping). For TOI-1518\\,b ($T_{\\rm eq} \\approx 2500$\\,K), the most refractory elements, key to assessing cold trapping, have not been measured. Using dayside high-resolution emission spectroscopy with IGRINS-2 on Gemini North, we detect H$_2$O, CO, OH, and neutral Mg, Al, Si, Ti, and Fe, and tentatively Ca, Cr, and Co. Relative to Si, the most refractory Al, Ca, and Ti are depleted by $\\sim$0.5\\,dex, whereas the less refractory Fe and Mg are not, suggestive of partial cold trapping. A retrieval incorporating equilibrium condensation favors cold trapping ($Δ\\ln Z = 2.5$) and places the cold trap below the dayside temperature--pressure profile, indicating that it lies on the nightside. Independently of cold trapping, C and O are depleted relative to R ([C/R] = $-0.64^{+0.13}_{-0.12}$ and [O/R] = $-0.67^{+0.09}_{-0.08}$), whereas C/O ($0.59^{+0.08}_{-0.08}$) is near-solar. Because the major rock-forming elements Mg, Si, and Fe are little affected by cold trapping, these ratios are insensitive to its correction ($\\lesssim$0.05\\,dex). The rock-like O/R ratio can be explained by accretion of dry, carbon-bearing solids and C- and O-depleted gas inside the H$_2$O snow line after the pebble flux declined. Together with other ultra-hot Jupiters, this suggests that formation inside the H$_2$O snow line may be common.",
+      "published": "2026-12-24T07:38:25Z",
+      "updated": "2026-12-24T07:38:25Z",
+      "authors": [
+        "Yuya Hayashi",
+        "Stevanus Kristianto Nugroho",
+        "Kazumasa Ohno",
+        "Yui Kawashima",
+        "Hajime Kawahara",
+        "Quentin Changeat",
+        "Shota Notsu",
+        "Peter C. Smith",
+        "Krishna Kanumalla",
+        "Yeon-Ho Choi",
+        "Changwoo Kye",
+        "Michael R. Line",
+        "Adam B. Langeveld",
+        "Swaetha Ramkumar",
+        "Taiki Kagetani",
+        "Kiyoe Kawauchi",
+        "Akihiko Fukui",
+        "Norio Narita",
+        "Enric Palle"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "url": "https://arxiv.org/abs/2612.40497",
+      "pdf": "https://arxiv.org/pdf/2612.40497v1",
+      "source": "arXiv",
+      "first_seen": "2026-12-25T07:38:45.860031+00:00",
+      "version_changed": false,
+      "topics": [
+        "evolution"
+      ],
+      "matches": {
+        "evolution": [
+          "volatile"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：volatile",
+      "tags": [
+        "水循环 · Water cycle",
+        "光谱与相曲线 · Spectra & phase curves",
+        "岩浆与挥发分 · Magma & volatiles",
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "keyword",
+      "fit_score": 31,
+      "fit_matches": [],
+      "institutions": [
+        "Department of Multi-Disciplinary Sciences, Graduate School of Arts and Sciences, The University of Tokyo, 3-8-1 Komaba, Meguro, Tokyo 153-8902, Japan",
+        "Department of Earth and Planetary Sciences, Institute of Science Tokyo, 2-12-1 Ookayama, Meguro, Tokyo 152-8551, Japan",
+        "Astrobiology Center, 2-21-1 Osawa, Mitaka, Tokyo 181-8588, Japan",
+        "National Astronomical Observatory of Japan, 2-21-1 Osawa, Mitaka, Tokyo 181-8588, Japan",
+        "Department of Astronomy, Graduate School of Science, Kyoto University, Kitashirakawa Oiwake-cho, Sakyo-ku, Kyoto 606-8502, Japan",
+        "Department of Space Astronomy and Astrophysics, ISAS/JAXA, 3-1-1, Yoshinodai, Sagamihara, Kanagawa, 252-5210 Japan",
+        "Department of Astronomy, Graduate School of Science, The University of Tokyo, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-0033, Japan",
+        "Kapteyn Institute, University of Groningen, 9747 AD Groningen, NL",
+        "Department of Earth and Planetary Science, Graduate School of Science, The University of Tokyo, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-0033, Japan",
+        "Star and Planet Formation Laboratory, Pioneering Research Institute, RIKEN, 2-1 Hirosawa, Wako, Saitama 351-0198, Japan",
+        "Max-Planck-Institut für Astronomie, Heidelberg 69117, Germany",
+        "School of Earth and Space Exploration, Arizona State University, 781 Terrace Mall, Tempe, AZ, 85287, USA",
+        "Korea Astronomy and Space Science Institute, 776 Daedeok-daero, Yuseong-gu, Daejeon 34055, Republic of Korea",
+        "Department of Physics and Astronomy, Seoul National University, Seoul 08826, Republic of Korea",
+        "Department of Physical Sciences, Ritsumeikan University, Kusatsu, Shiga 525-8577, Japan",
+        "Komaba Institute for Science, The University of Tokyo, 3-8-1 Komaba, Meguro, Tokyo 153-8902, Japan",
+        "Instituto de Astrofísica de Canarias (IAC), E-38200 La Laguna, Tenerife, Spain",
+        "Departamento de Astrofísica, Universidad de La Laguna (ULL), E-38206 La Laguna, Tenerife, Spain"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Yuya Hayashi",
+          "institutions": [
+            "Department of Multi-Disciplinary Sciences, Graduate School of Arts and Sciences, The University of Tokyo, 3-8-1 Komaba, Meguro, Tokyo 153-8902, Japan",
+            "Department of Earth and Planetary Sciences, Institute of Science Tokyo, 2-12-1 Ookayama, Meguro, Tokyo 152-8551, Japan"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Stevanus K. Nugroho",
+          "institutions": [
+            "Department of Earth and Planetary Sciences, Institute of Science Tokyo, 2-12-1 Ookayama, Meguro, Tokyo 152-8551, Japan",
+            "Astrobiology Center, 2-21-1 Osawa, Mitaka, Tokyo 181-8588, Japan",
+            "National Astronomical Observatory of Japan, 2-21-1 Osawa, Mitaka, Tokyo 181-8588, Japan"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Kazumasa Ohno",
+          "institutions": [
+            "National Astronomical Observatory of Japan, 2-21-1 Osawa, Mitaka, Tokyo 181-8588, Japan"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Yui Kawashima",
+          "institutions": [
+            "Department of Astronomy, Graduate School of Science, Kyoto University, Kitashirakawa Oiwake-cho, Sakyo-ku, Kyoto 606-8502, Japan"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Hajime Kawahara",
+          "institutions": [
+            "Department of Space Astronomy and Astrophysics, ISAS/JAXA, 3-1-1, Yoshinodai, Sagamihara, Kanagawa, 252-5210 Japan",
+            "Department of Astronomy, Graduate School of Science, The University of Tokyo, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-0033, Japan"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Quentin Changeat",
+          "institutions": [
+            "Kapteyn Institute, University of Groningen, 9747 AD Groningen, NL"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Shota Notsu",
+          "institutions": [
+            "Department of Earth and Planetary Science, Graduate School of Science, The University of Tokyo, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-0033, Japan",
+            "Star and Planet Formation Laboratory, Pioneering Research Institute, RIKEN, 2-1 Hirosawa, Wako, Saitama 351-0198, Japan"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Peter C. B. Smith",
+          "institutions": [
+            "Max-Planck-Institut für Astronomie, Heidelberg 69117, Germany"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9946-5259"
+        },
+        {
+          "name": "Krishna Kanumalla",
+          "institutions": [
+            "School of Earth and Space Exploration, Arizona State University, 781 Terrace Mall, Tempe, AZ, 85287, USA"
+          ],
+          "orcid": "https://orcid.org/0009-0005-4890-3326"
+        },
+        {
+          "name": "Yeon-Ho Choi",
+          "institutions": [
+            "Korea Astronomy and Space Science Institute, 776 Daedeok-daero, Yuseong-gu, Daejeon 34055, Republic of Korea"
+          ],
+          "orcid": "https://orcid.org/0009-0005-5145-5165"
+        },
+        {
+          "name": "Changwoo Kye",
+          "institutions": [
+            "Department of Physics and Astronomy, Seoul National University, Seoul 08826, Republic of Korea",
+            "Korea Astronomy and Space Science Institute, 776 Daedeok-daero, Yuseong-gu, Daejeon 34055, Republic of Korea"
+          ],
+          "orcid": "https://orcid.org/0000-0001-6876-8559"
+        },
+        {
+          "name": "Michael R. Line",
+          "institutions": [
+            "School of Earth and Space Exploration, Arizona State University, 781 Terrace Mall, Tempe, AZ, 85287, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Adam B. Langeveld",
+          "institutions": [
+            "School of Earth and Space Exploration, Arizona State University, 781 Terrace Mall, Tempe, AZ, 85287, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0002-4451-1705"
+        },
+        {
+          "name": "Swaetha Ramkumar",
+          "institutions": [
+            "School of Earth and Space Exploration, Arizona State University, 781 Terrace Mall, Tempe, AZ, 85287, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0003-0815-8366"
+        },
+        {
+          "name": "Taiki Kagetani",
+          "institutions": [
+            "Department of Multi-Disciplinary Sciences, Graduate School of Arts and Sciences, The University of Tokyo, 3-8-1 Komaba, Meguro, Tokyo 153-8902, Japan",
+            "National Astronomical Observatory of Japan, 2-21-1 Osawa, Mitaka, Tokyo 181-8588, Japan"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Kiyoe Kawauchi",
+          "institutions": [
+            "Department of Physical Sciences, Ritsumeikan University, Kusatsu, Shiga 525-8577, Japan"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Akihiko Fukui",
+          "institutions": [
+            "Komaba Institute for Science, The University of Tokyo, 3-8-1 Komaba, Meguro, Tokyo 153-8902, Japan",
+            "Instituto de Astrofísica de Canarias (IAC), E-38200 La Laguna, Tenerife, Spain"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Norio Narita",
+          "institutions": [
+            "Astrobiology Center, 2-21-1 Osawa, Mitaka, Tokyo 181-8588, Japan",
+            "Komaba Institute for Science, The University of Tokyo, 3-8-1 Komaba, Meguro, Tokyo 153-8902, Japan",
+            "Instituto de Astrofísica de Canarias (IAC), E-38200 La Laguna, Tenerife, Spain"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Enric Palle",
+          "institutions": [
+            "Instituto de Astrofísica de Canarias (IAC), E-38200 La Laguna, Tenerife, Spain",
+            "Departamento de Astrofísica, Universidad de La Laguna (ULL), E-38206 La Laguna, Tenerife, Spain"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2612.40497v1",
+      "intro_en": "Ultra-hot Jupiters are hot enough for refractory elements (R) to remain gaseous on their daysides, enabling simultaneous measurements with volatile elements (C and O) that trace the materials accreted during formation. Refractory species can also condense and rain out on the cooler nightside (cold trapping).",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-12-24",
+      "publication_date_source": "https://arxiv.org/abs/2612.40497v1",
+      "version_date": "2026-12-24T07:38:25+00:00"
+    },
+    {
       "id": "2612.39678",
       "version_id": "2612.39678v1",
       "title": "Turbulent magnetic decay at low Reynolds numbers across cosmic recombination",
@@ -917,7 +2064,8 @@
       "first_seen": "2026-12-24T07:23:21.719764+00:00",
       "version_changed": false,
       "topics": [
-        "detection",
+        "planetary",
+        "orbital",
         "evolution"
       ],
       "matches": {
@@ -929,11 +2077,11 @@
         ]
       },
       "status": "candidate",
-      "reason": "关联线索：radial velocity、planet formation",
+      "reason": "Giant planet RV demographic mass and orbital distributions; restore complete author manuscript abstract rather than author-abridged arXiv summary.",
       "tags": [
         "反演与数值方法 · Inverse & numerical methods"
       ],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 40,
       "fit_matches": [],
       "institutions": [
@@ -1381,12 +2529,17 @@
       "source": "arXiv",
       "first_seen": "2026-12-24T07:23:21.719764+00:00",
       "version_changed": false,
-      "topics": [],
+      "topics": [
+        "planetary",
+        "orbital",
+        "evolution",
+        "detection"
+      ],
       "matches": {},
-      "status": "unmatched",
-      "reason": "行星科学拓展阅读",
+      "status": "candidate",
+      "reason": "Gaia DR4 and TESS constrain mutual inclinations and conditional occurrence of hot super-Earths in cold-Jupiter systems.",
       "tags": [],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 0,
       "fit_matches": [],
       "institutions": [
@@ -1445,7 +2598,10 @@
       "first_seen": "2026-12-24T07:23:21.719764+00:00",
       "version_changed": false,
       "topics": [
-        "evolution"
+        "planetary",
+        "orbital",
+        "evolution",
+        "detection"
       ],
       "matches": {
         "evolution": [
@@ -1453,9 +2609,9 @@
         ]
       },
       "status": "candidate",
-      "reason": "关联线索：planet formation",
+      "reason": "TESS/Gaia inner-outer planet correlation and matched controls; formation interpretation remains conditional.",
       "tags": [],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 31,
       "fit_matches": [],
       "institutions": [
@@ -1569,14 +2725,18 @@
       "source": "arXiv",
       "first_seen": "2026-12-24T07:23:21.719764+00:00",
       "version_changed": false,
-      "topics": [],
+      "topics": [
+        "planetary",
+        "detection",
+        "evolution"
+      ],
       "matches": {},
-      "status": "unmatched",
-      "reason": "行星科学拓展阅读",
+      "status": "candidate",
+      "reason": "Specific transiting sub-Saturn candidate in a wide binary with a measured transiting brown dwarf; candidate remains unconfirmed.",
       "tags": [
         "云与辐射 · Clouds & radiation"
       ],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 0,
       "fit_matches": [],
       "author_affiliation_status": "unavailable",
@@ -30932,16 +32092,16 @@
     },
     {
       "id": "2611.17152",
-      "version_id": "2611.17152v1",
+      "version_id": "2611.17152v3",
       "title": "AeroZoo: A Benchmark of Well-Posed Flow Problems for Foundation Models of Aerodynamics",
-      "abstract": "Neural surrogates for computational fluid dynamics (CFD) are trained and ranked on datasets that each vary one design family in one flow domain. Such datasets cannot test the least that an aerodynamic foundation model must do: predict CFD-quality incompressible flow in seconds for new shapes in new enclosures. On DrivAerML, larger models and longer training barely lower Transolver's error; doubling the training cases cuts it by about 12% up to 400 cases, exhausting the dataset. We introduce AeroZoo, a benchmark and training corpus of 3,815 time-mean solutions to the unsteady Reynolds-averaged Navier--Stokes (RANS) equations with a transition model, across seven geometry families, eight enclosure configurations and Reynolds numbers from $10^3$ to $10^8$. Each sample poses a well-posed PDE problem in the form a solver receives it: the boundary meshes grouped by condition type, the prescribed values and the fluid properties. The 2,816 samples with a stable time mean form the canonical benchmark: two tasks, engineering metrics and 22 frozen splits, disjoint in geometry, that hold out geometry families, enclosures, boundary-condition layouts and Reynolds ranges. On the random split, boundary-condition tokens cut GeoTransolver's median velocity error from 76.9% to 8.4% of the inlet speed in single-seed runs (uniform inlet flow: 11.0%). ISLA, a transformer for boundary-driven PDEs, reaches 5.3% over four seeds, about 4 times the change from a finer mesh. On the same test samples, a held-out geometry family barely changes ISLA's error relative to uniform flow, and a held-out enclosure or boundary-condition layout raises it 2.4 to 9.2 times. The data and the scoring code will be released.",
+      "abstract": "Neural surrogates for computational fluid dynamics (CFD) are mostly trained and ranked on datasets that vary one design in one fixed domain. Such datasets cannot test the minimum bar for an aerodynamic foundation model: predicting incompressible flow with the accuracy of CFD, in seconds, for new shapes in new enclosures. They also saturate: on DrivAerML, larger models and longer training barely lower Transolver's error. More training cases still help, but there are only 400. We introduce AeroZoo, a benchmark and training corpus of 3,815 solved flow problems across seven geometry families, eight enclosures, and Reynolds numbers from $10^3$ to $10^8$. Each sample is a well-posed PDE problem, stated as a solver receives it: boundary meshes grouped by type of condition, the values prescribed on them, and the fluid's properties. The targets are time averages of unsteady Reynolds-averaged Navier-Stokes (URANS) solutions with a transition model. The 2,816 samples with a stable time average form the benchmark, with two tasks, an overall flow score $S_{\\mathrm{flow}}$ (uniform flow scores 1; lower is better), and 22 frozen splits. On the random split, giving GeoTransolver the boundary conditions lowers its mean velocity error from 89.8% to 15.2% of the inlet speed; predicting uniform flow gives 44.0%. The most accurate model we tested, the boundary-driven transformer ISLA, reaches 6.8% ($S_{\\mathrm{flow}} = 0.103$), still about 5 times the change from refining the CFD mesh. On the same test samples, holding out the blobs or the CAD parts barely changes ISLA's error, but holding out the non-box enclosures, or a layout of inlets and outlets, multiplies it by 6.8 to 8.8. The dataset is public; the scoring code will be released.",
       "published": "2026-11-12T17:36:09Z",
-      "updated": "2026-11-12T17:36:09Z",
+      "updated": "2026-12-24T16:19:45Z",
       "authors": [
         "Peter Sharpe",
         "Carmelo Gonzales",
         "Corey Adams",
-        "Mehdi Ataei",
+        "Mohammadmehdi Ataei",
         "Sanjay Choudhry"
       ],
       "doi": "",
@@ -30951,10 +32111,10 @@
         "physics.flu-dyn"
       ],
       "url": "https://arxiv.org/abs/2611.17152",
-      "pdf": "https://arxiv.org/pdf/2611.17152v1",
+      "pdf": "https://arxiv.org/pdf/2611.17152v3",
       "source": "arXiv",
       "first_seen": "2026-11-13T07:53:45.188625+00:00",
-      "version_changed": false,
+      "version_changed": true,
       "topics": [
         "methods"
       ],
@@ -30974,14 +32134,14 @@
       "institutions": [],
       "author_affiliations": [],
       "affiliation_status": "unavailable",
-      "affiliation_source": "https://arxiv.org/html/2611.17152v1",
-      "intro_en": "Neural surrogates for computational fluid dynamics (CFD) are trained and ranked on datasets that each vary one design family in one flow domain. Such datasets cannot test the least that an aerodynamic foundation model must do: predict CFD-quality incompressible flow in seconds for new shapes in new enclosures.",
+      "affiliation_source": "https://arxiv.org/html/2611.17152v3",
+      "intro_en": "Neural surrogates for computational fluid dynamics (CFD) are mostly trained and ranked on datasets that vary one design in one fixed domain. Such datasets cannot test the minimum bar for an aerodynamic foundation model: predicting incompressible flow with the accuracy of CFD, in seconds, for new shapes in new enclosures.",
       "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
       "intro_kind": "abstract_excerpt",
       "intro_basis": "英文摘要节选",
       "publication_date": "2026-11-13",
-      "publication_date_source": "https://arxiv.org/abs/2611.17152v1",
-      "version_date": "2026-11-12T17:36:09+00:00"
+      "publication_date_source": "https://arxiv.org/abs/2611.17152v3",
+      "version_date": "2026-12-24T16:19:45+00:00"
     },
     {
       "id": "2611.17141",
@@ -69130,15 +70290,20 @@
       "source": "arXiv",
       "first_seen": "2026-12-24T07:23:21.719764+00:00",
       "version_changed": false,
-      "topics": [],
+      "topics": [
+        "planetary",
+        "surface",
+        "physics",
+        "detection"
+      ],
       "matches": {},
-      "status": "unmatched",
-      "reason": "行星科学拓展阅读",
+      "status": "candidate",
+      "reason": "Latest v2 asteroid Phaethon polarimetry supports heterogeneous regolith/surface, with viewing geometry degeneracy.",
       "tags": [
         "云与辐射 · Clouds & radiation",
         "海冰与表层 · Ice & surface"
       ],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 0,
       "fit_matches": [],
       "institutions": [
@@ -75412,12 +76577,17 @@
       "source": "arXiv",
       "first_seen": "2026-12-24T07:23:21.719764+00:00",
       "version_changed": false,
-      "topics": [],
+      "topics": [
+        "planetary",
+        "chemistry",
+        "dynamics",
+        "detection"
+      ],
       "matches": {},
-      "status": "unmatched",
-      "reason": "行星科学拓展阅读",
+      "status": "candidate",
+      "reason": "Latest v2 Saturn stratospheric HCN latitude and vertical mixing profiles constrain possible sources and sinks.",
       "tags": [],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 0,
       "fit_matches": [],
       "author_affiliation_status": "unavailable",
@@ -86120,6 +87290,67 @@
       "version_date": "2026-12-16T15:33:15+00:00"
     },
     {
+      "id": "2609.18294",
+      "version_id": "2609.18294v2",
+      "title": "A general lightweight global modeling framework for three-dimensional seismic exploration",
+      "abstract": "In seismic exploration, the propagation of seismic waves naturally gives rise to long-range dependencies in seismic data. Capturing such global correlations can significantly improve the accuracies of seismic signal processing, inversion, and interpretation. Global modeling (GM) methods have therefore emerged as an effective paradigm for seismic exploration, offering a powerful tool for extracting the intrinsic global relationships within seismic data. However, the mainstream Transformer-based approaches incur prohibitively high computational costs owing to their inherent quadratic complexity, restricting their scalability to higher-dimensional data. To achieve efficient GM for three-dimensional (3D) seismic exploration, we propose a general lightweight Mamba-based global modeling (LMGM) framework to capture long-range dependencies with low computational cost. Specifically, LMGM fully leverages the linear complexity of Mamba to reduce the computational cost by processing 3D seismic data. A three-directional scanning Mamba block is designed to extract spatial correlations along the three dimensions. Meanwhile, a frequency-domain modeling block is further developed to integrate frequency-domain features for enhanced feature representation. In addition, a task-oriented plug-and-play nonlinear normalization strategy is proposed to enhance the adaptability of LMGM to diverse seismic records while preserving signals. We employ 3D seismic data interpolation as a representative task to evaluate LMGM on both synthetic and field data. Experimental results demonstrate that LMGM achieves superior performance while substantially reducing computational cost compared with U-Net-based and Transformer-based methods. Furthermore, experiments on random noise attenuation demonstrate the applicability of LMGM beyond interpolation, supporting its potential as a general GM framework for 3D seismic exploration.",
+      "published": "2026-09-16T08:15:56Z",
+      "updated": "2026-12-24T09:56:11Z",
+      "authors": [
+        "Changxin Wei",
+        "Jun Ma",
+        "Xintong Dong"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.geo-ph"
+      ],
+      "url": "https://arxiv.org/abs/2609.18294",
+      "pdf": "https://arxiv.org/pdf/2609.18294v2",
+      "source": "arXiv",
+      "first_seen": "2026-12-25T07:38:45.860031+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "organization=State Key Laboratory of Deep Earth Exploration and Imaging, College of Instrumentation and Electrical Engineering, Jilin University, addressline=938 West Minzhu Avenue, city=Changchun, postcode=130061, state=Jilin, country=China"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Changxin Wei",
+          "institutions": [
+            "organization=State Key Laboratory of Deep Earth Exploration and Imaging, College of Instrumentation and Electrical Engineering, Jilin University, addressline=938 West Minzhu Avenue, city=Changchun, postcode=130061, state=Jilin, country=China"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Jun Ma",
+          "institutions": [],
+          "orcid": null
+        },
+        {
+          "name": "Xintong Dong",
+          "institutions": [],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2609.18294v2",
+      "intro_en": "In seismic exploration, the propagation of seismic waves naturally gives rise to long-range dependencies in seismic data. Capturing such global correlations can significantly improve the accuracies of seismic signal processing, inversion, and interpretation.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-09-16",
+      "publication_date_source": "https://arxiv.org/abs/2609.18294v2",
+      "version_date": "2026-12-24T09:56:11+00:00"
+    },
+    {
       "id": "2609.17005",
       "version_id": "2609.17005v3",
       "title": "Odd slip at chiral active surfaces",
@@ -89669,6 +90900,54 @@
       "publication_date": "2026-07-31",
       "publication_date_source": "https://arxiv.org/abs/2607.29118v2",
       "version_date": "2026-11-24T13:29:18+00:00"
+    },
+    {
+      "id": "2607.28220",
+      "version_id": "2607.28220v2",
+      "title": "Weather Emulators at the Frontier of Heat Extremes Predictability",
+      "abstract": "Atmospheric predictability declines rapidly beyond the next ten days, such that forecasts at longer lead times primarily convey large-scale trends rather than specific states. Yet in a warming world, improving early warnings of extreme heat is an increasingly critical challenge. Here we evaluate six state-of-the-art deterministic deep learning weather emulators - Pangu-Weather, FuXi, ArchesWeather, AIFS, GraphCast and Aurora - alongside leading dynamical systems and statistical baselines in forecasting global near-surface temperature and extreme heat at lead times of 10--15 days. We find that several emulators rival or even surpass physics-based forecasts in temperature skill, but do so at the cost of reduced spectral fidelity, in a process widely known as blurring. While all models show some degree of predictive skill for extreme heat, most emulators under-represent peak intensities, yet AIFS retrieves more heat extremes than IFS at every lead time; only NCEP, which over-forecasts heat, retrieves more. These results highlight both the emerging potential of AI to enhance extended range temperature prediction, and the remaining challenges in delivering reliable, actionable early warnings in a changing climate.",
+      "published": "2026-07-30T13:54:53Z",
+      "updated": "2026-12-24T11:28:12Z",
+      "authors": [
+        "Cas Decancq",
+        "Thomas Mortier",
+        "Jessica Keune",
+        "Diego G. Miralles"
+      ],
+      "doi": "",
+      "categories": [
+        "physics.ao-ph",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2607.28220",
+      "pdf": "https://arxiv.org/pdf/2607.28220v2",
+      "source": "arXiv",
+      "first_seen": "2026-12-25T07:38:45.860031+00:00",
+      "version_changed": false,
+      "topics": [],
+      "matches": {},
+      "status": "unmatched",
+      "reason": "拓展阅读",
+      "tags": [
+        "海冰与表层 · Ice & surface"
+      ],
+      "method": "keyword",
+      "fit_score": 0,
+      "fit_matches": [],
+      "author_affiliation_status": "unavailable",
+      "institutions": [
+        "\\affaHydro-Climate Extremes Lab (H-CEL), Department of Environment, Ghent University, Ghent, Belgium \\affbEuropean Centre for Medium-Range Weather Forecasts (ECMWF), Reading, United Kingdom"
+      ],
+      "author_affiliations": [],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/html/2607.28220v2",
+      "intro_en": "Atmospheric predictability declines rapidly beyond the next ten days, such that forecasts at longer lead times primarily convey large-scale trends rather than specific states. Yet in a warming world, improving early warnings of extreme heat is an increasingly critical challenge.",
+      "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
+      "intro_kind": "abstract_excerpt",
+      "intro_basis": "英文摘要节选",
+      "publication_date": "2026-07-30",
+      "publication_date_source": "https://arxiv.org/abs/2607.28220v2",
+      "version_date": "2026-12-24T11:28:12+00:00"
     },
     {
       "id": "2607.28093",
@@ -106269,15 +107548,38 @@
       "method": "keyword",
       "fit_score": 0,
       "fit_matches": [],
-      "institutions": [],
-      "author_affiliations": [],
-      "affiliation_status": "pending",
+      "institutions": [
+        "Université Paris Cité, Institut de physique du globe de Paris, CNRS, Paris, F-75005, France",
+        "Institut universitaire de France, Paris, France",
+        "Institut für Geowissenschaften, Goethe-Universität Frankfurt, Frankfurt, Germany",
+        "School of Engineering, HES-SO Valais-Wallis, HES-SO University of Applied Sciences and Arts Western Switzerland, Sion, Switzerland"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Nobuaki Fuji",
+          "institutions": [
+            "Université Paris Cité, Institut de physique du globe de Paris, CNRS, Paris, F-75005, France",
+            "Institut universitaire de France, Paris, France"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Thibault Duretz",
+          "institutions": [
+            "Institut für Geowissenschaften, Goethe-Universität Frankfurt, Frankfurt, Germany",
+            "School of Engineering, HES-SO Valais-Wallis, HES-SO University of Applied Sciences and Arts Western Switzerland, Sion, Switzerland"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
       "intro_en": "In this contribution, we generalize the concept of optimally accurate operators proposed and used in a series of studies on the simulation of seismic wave propagation, particularly based on Geller & Takeuchi (1995). Although these operators have been mathematically and numerically proven to be more accurate than conventional methods, the theory was specifically developed for the equations of motion in linear elastic continuous media.",
       "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
       "intro_kind": "abstract_excerpt",
       "intro_basis": "英文摘要节选",
       "publication_date": "2025-05-05",
       "publication_date_source": "https://arxiv.org/abs/2505.02320v3",
+      "affiliation_source": "https://arxiv.org/html/2505.02320v3",
       "version_date": "2026-12-23T15:41:10+00:00"
     },
     {
