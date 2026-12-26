@@ -41,3 +41,18 @@ class ArxivRecoveryTests(unittest.TestCase):
   newer=dict(self.known,version_id='2612.15650v2',abstract='new version')
   p,=merge_arxiv_recoveries([newer],[pdf],self.cfg)
   self.assertEqual(p['abstract'],'new version')
+
+ def test_version_scoped_pdf_byline_repair(self):
+  raw=dict(self.known,authors=['Surname','Given'],author_affiliations=[])
+  pdf=dict(self.known,authors=['Given Surname'],
+           author_affiliations=[{'name':'Given Surname','institutions':['Verified institution']}],
+           author_source='https://arxiv.org/pdf/2612.15650v1#page=1',author_source_type='author_pdf')
+  p,=merge_arxiv_recoveries([raw],[pdf],self.cfg)
+  self.assertEqual(p['authors'],['Given Surname'])
+  self.assertEqual(p['author_affiliations'],pdf['author_affiliations'])
+  newer=dict(raw,version_id='2612.15650v2',authors=['New author'])
+  p,=merge_arxiv_recoveries([newer],[pdf],self.cfg)
+  self.assertEqual(p['authors'],['New author'])
+  bad=dict(pdf,author_affiliations=[{'name':'Different author','institutions':[]}])
+  p,=merge_arxiv_recoveries([raw],[bad],self.cfg)
+  self.assertEqual(p['authors'],raw['authors'])

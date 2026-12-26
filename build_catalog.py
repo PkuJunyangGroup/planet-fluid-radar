@@ -175,6 +175,15 @@ def merge_arxiv_recoveries(records, recoveries, config):
   merged['first_seen']=min(official['first_seen'],p['first_seen'])
   if official.get('version_id')==p['version_id']:
    # A verified version-specific author PDF can restore a malformed API
+   # byline (e.g. a comma-delimited surname/given-name list split into
+   # separate authors). Only a complete, consistently mapped byline qualifies.
+   if (p.get('author_source_type')=='author_pdf'
+       and p.get('author_source')=='https://arxiv.org/pdf/'+p['version_id']+'#page=1'
+       and p.get('authors')
+       and [a.get('name') for a in p.get('author_affiliations',[])]==p['authors']):
+    for field in ('authors','author_affiliations','institutions','affiliation_status','affiliation_source','author_source','author_source_type'):
+     if field in p:merged[field]=copy.deepcopy(p[field])
+   # A verified version-specific author PDF can restore a malformed API
    # abstract (e.g. stripped punctuation/words); do not affect newer versions.
    if p.get('abstract_source_type')=='author_pdf' and p.get('abstract_source')=='https://arxiv.org/pdf/'+p['version_id']+'#page=1' and p.get('abstract'):
     for field in ('abstract','abstract_source','abstract_source_type'):

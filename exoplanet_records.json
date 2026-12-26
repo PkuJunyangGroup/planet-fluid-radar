@@ -1391,25 +1391,38 @@
       "id": "exoplanet-bib:33586",
       "version_id": "exoplanet-bib:33586",
       "exoplanet_id": "33586",
-      "title": "High-Resolution Spectroscopy of the Ultra-Hot Jupiter TOI-1518b with SPIRou/CFHT: Detections of Refractory and Volatile Species in the Dayside Atmosphere",
-      "abstract": "",
-      "authors": [],
+      "title": "High-resolution Spectroscopy of the Ultrahot Jupiter TOI-1518b with SPIRou/CFHT: Detections of Refractory and Volatile Species in the Dayside Atmosphere",
+      "abstract": "We present high-resolution, near-infrared spectroscopy of the inflated ultrahot Jupiter TOI-1518b obtained with SPIRou/CFHT. Previous work has revealed the exceptional detectability of this planet’s atmosphere, yielding signals from more than a dozen species in optical transmission and emission spectra alongside a detection of the planet’s dayside atmosphere in the K band. Here we contribute a new analysis of the planet’s dayside atmosphere spanning the YJHK bands, finding evidence for Fe, Mg, Si, and CO in emission via the cross-correlation technique. Of these, only Fe and CO are detected on multiple nights (possibly due to poor data quality on the other nights of observation), with Fe at a combined signal-to-noise ratio (SNR) of 5.5 and CO at a combined SNR of 5.4. We further investigate the planet’s atmosphere through atmospheric retrievals, constraining the elemental abundances of C, O, Fe, Si, and Mg. Comparisons with models suggest that the atmosphere may be compatible with formation scenarios involving CO-related volatile enrichment, though additional observations will be needed to better constrain the planet’s formation history.",
+      "authors": [
+        "Emily K. Deibert",
+        "Ernst de Mooij",
+        "Ray Jayawardhana",
+        "Stevanus K. Nugroho",
+        "Suresh Sivanandam",
+        "Laura Flagg",
+        "Adam B. Langeveld",
+        "Jake D. Turner",
+        "Michael Balogh",
+        "Lisa Dang",
+        "Luke Finnerty",
+        "Ying Shu"
+      ],
       "source": "exoplanet.eu",
       "source_group": "exoplanet bibliography",
-      "journal": "",
-      "url": "https://doi.org/10.48550/arXiv.2612.02757",
-      "doi": null,
-      "publication_date": "2026",
-      "published": "2026",
-      "publication_date_source": "Exoplanet.eu bibliography",
+      "journal": "The Astronomical Journal",
+      "url": "https://doi.org/10.3847/1538-3881/aec9ff",
+      "doi": "10.3847/1538-3881/aec9ff",
+      "publication_date": "2026-12-24",
+      "published": "2026-12-24",
+      "publication_date_source": "https://doi.org/10.3847/1538-3881/aec9ff",
       "date_kind": "bibliography",
       "first_seen": "2026-12-06T10:01:58.196322+08:00",
-      "updated": "2026-12-05",
+      "updated": "2026-12-25",
       "metadata_source": "https://exoplanet.eu/bibliography/all/#publication_33586",
-      "affiliation_status": "unavailable",
-      "metadata_limited": true,
+      "affiliation_status": "verified",
+      "metadata_limited": false,
       "categories": [],
-      "exoplanet_update_date": "2026-12-05",
+      "exoplanet_update_date": "2026-12-25",
       "relations": {
         "preprint": [
           {
@@ -1420,25 +1433,130 @@
       "arxiv_id": "2612.02757",
       "topics": [
         "planetary",
+        "chemistry",
+        "detection",
         "evolution"
       ],
       "matches": {
-        "planetary": [
-          "hot jupiter"
-        ],
         "evolution": [
           "volatile"
         ]
       },
       "status": "candidate",
-      "reason": "关联线索：hot jupiter、volatile",
+      "reason": "New Dec24 formal AJ article surfaced by Dec25 bibliography update, SPIRou atmosphere retrieval (distinct from Hayashi IGRINS-2 paper).",
       "tags": [
         "光谱与相曲线 · Spectra & phase curves",
-        "岩浆与挥发分 · Magma & volatiles"
+        "岩浆与挥发分 · Magma & volatiles",
+        "反演与数值方法 · Inverse & numerical methods"
       ],
-      "method": "keyword",
-      "fit_score": 46,
-      "fit_matches": []
+      "method": "manual",
+      "fit_score": 31,
+      "fit_matches": [],
+      "abstract_source": "https://doi.org/10.3847/1538-3881/aec9ff",
+      "abstract_source_type": "publisher_abstract",
+      "author_affiliations": [
+        {
+          "name": "Emily K. Deibert",
+          "institutions": [
+            "University of Waterloo"
+          ],
+          "orcid": "https://orcid.org/0000-0001-9796-2158"
+        },
+        {
+          "name": "Ernst de Mooij",
+          "institutions": [
+            "Queen’s University Belfast"
+          ],
+          "orcid": "https://orcid.org/0000-0001-6391-9266"
+        },
+        {
+          "name": "Ray Jayawardhana",
+          "institutions": [
+            "California Institute of Technology"
+          ],
+          "orcid": "https://orcid.org/0000-0001-5349-6853"
+        },
+        {
+          "name": "Stevanus K. Nugroho",
+          "institutions": [
+            "Institute of Science Toky",
+            "Astrobiology Center",
+            "National Astronomical Observatory of Japan"
+          ],
+          "orcid": "https://orcid.org/0000-0003-4698-6285"
+        },
+        {
+          "name": "Suresh Sivanandam",
+          "institutions": [
+            "University of Toronto"
+          ],
+          "orcid": "https://orcid.org/0000-0002-0767-8135"
+        },
+        {
+          "name": "Laura Flagg",
+          "institutions": [
+            "The Pennsylvania State University",
+            "The Pennsylvania State Universit"
+          ],
+          "orcid": "https://orcid.org/0000-0001-6362-0571"
+        },
+        {
+          "name": "Adam B. Langeveld",
+          "institutions": [
+            "Arizona State University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-4451-1705"
+        },
+        {
+          "name": "Jake D. Turner",
+          "institutions": [
+            "Cornell University"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7836-1787"
+        },
+        {
+          "name": "Michael Balogh",
+          "institutions": [
+            "University of Waterloo"
+          ],
+          "orcid": "https://orcid.org/0000-0003-4849-9536"
+        },
+        {
+          "name": "Lisa Dang",
+          "institutions": [
+            "University of Waterloo"
+          ],
+          "orcid": "https://orcid.org/0000-0003-4987-6591"
+        },
+        {
+          "name": "Luke Finnerty",
+          "institutions": [
+            "California Institute of Technology"
+          ],
+          "orcid": "https://orcid.org/0000-0002-1392-0768"
+        },
+        {
+          "name": "Ying Shu",
+          "institutions": [
+            "University of Waterloo"
+          ],
+          "orcid": "https://orcid.org/0009-0002-5701-6276"
+        }
+      ],
+      "institutions": [
+        "University of Waterloo",
+        "Queen’s University Belfast",
+        "California Institute of Technology",
+        "Institute of Science Toky",
+        "Astrobiology Center",
+        "National Astronomical Observatory of Japan",
+        "University of Toronto",
+        "The Pennsylvania State University",
+        "The Pennsylvania State Universit",
+        "Arizona State University",
+        "Cornell University"
+      ],
+      "affiliation_source": "https://api.crossref.org/works/10.3847%2F1538-3881%2Faec9ff"
     },
     {
       "id": "exoplanet-bib:33570",
@@ -4681,6 +4799,539 @@
         "行星轨道与演化",
         "系外行星观测表征"
       ]
+    },
+    {
+      "id": "exoplanet-bib:32690",
+      "version_id": "exoplanet-bib:32690",
+      "exoplanet_id": "32690",
+      "title": "Mitigating Charge Migration in JWST NIRISS Reveals That KELT-7 b is a Metal-enriched Ultra-hot Jupiter Orbiting a Young Metal-rich Star",
+      "abstract": "We present the first panchromatic JWST transmission spectrum of an ultrahot Jupiter, combining NIRISS and NIRSpec observations to constrain KELT-7 b’s atmospheric properties. We show evidence for charge migration in our NIRISS observation between 1 and 1.5 μm, a wavelength range crucial to test for enhanced H⁻ previously inferred from HST WFC3/IR G141 observations. We mitigate charge migration by fitting the ramp after extracting 1D stellar spectra at the group level. This “late-ramp-fit” method calculates KELT-7 b’s transmission spectrum between 1 and 1.5 μm to more closely match data less affected by the brighter–fatter effect at higher signal-to-noise. Using the transit-derived stellar mean density during stellar property inference reveals that KELT-7 is a 640 ± 100 Myr-old, [Fe/H] = 0.46 ± 0.02 star. Combined with NIRSpec and re-reduced WFC3/UVIS G280 data, our free retrieval analysis shows strong evidence for H₂O, CO₂ , and TiO among high-temperature species, but not H⁻ or clouds. Unaccounted-for systematics may therefore bias longer-wavelength WFC3/IR G141 transit depths shallower. Our free retrieval, two equilibrium retrievals, and self-consistent grid fit all prefer a high metallicity but find discrepant C/O ratios. Agglomerated together, we constrain a superstellar $M/H = 92^{+24}_{-23}\\times$ Solar and C/O ≤ 0.9, suggesting enhanced metal accretion in the later stages of KELT-7 b’s formation. Our GCMs explain the observed lack of limb asymmetry with similar thermal structures between the two limbs, as well as superrotating jet-driven efficient horizontal mixing. The stark contrast between our panchromatic analysis and prior analyses on subsets of these data demonstrates the value of broad wavelength coverage for the comprehensive study of exoplanet atmospheres.",
+      "authors": [
+        "Stephen P. Schmidt",
+        "Erin M. May",
+        "Joshua D. Lothringer",
+        "Patrick McCreery",
+        "Mei Ting Mak",
+        "Myles Pope",
+        "Harry Baskett",
+        "Sagnick Mukherjee",
+        "David K. Sing",
+        "Katherine A. Bennett",
+        "Arika Egan",
+        "Guangwei Fu",
+        "Daniel P. Thorngren",
+        "Duncan A. Christie",
+        "Carlos Gascón",
+        "Le-Chris Wang",
+        "Lakeisha M. Ramos Rosado",
+        "Nathan J. Mayne",
+        "Natalie H. Allen",
+        "Zafar Rustamkulov",
+        "Mercedes López- Morales",
+        "Kevin C. Schlaufman"
+      ],
+      "source": "exoplanet.eu",
+      "source_group": "exoplanet bibliography",
+      "journal": "The Astronomical Journal",
+      "url": "https://doi.org/10.3847/1538-3881/aecb5c",
+      "doi": "10.3847/1538-3881/aecb5c",
+      "publication_date": "2026-12-24",
+      "published": "2026-12-24",
+      "publication_date_source": "https://doi.org/10.3847/1538-3881/aecb5c",
+      "date_kind": "bibliography",
+      "first_seen": "2026-12-26T02:00:00+00:00",
+      "updated": "2026-12-25",
+      "metadata_source": "https://exoplanet.eu/bibliography/all/#publication_32690",
+      "affiliation_status": "verified",
+      "metadata_limited": false,
+      "categories": [],
+      "exoplanet_update_date": "2026-12-25",
+      "relations": {
+        "preprint": [
+          {
+            "id": "https://arxiv.org/abs/2607.06708"
+          }
+        ]
+      },
+      "arxiv_id": "2607.06708",
+      "topics": [
+        "planetary",
+        "chemistry",
+        "detection",
+        "models",
+        "dynamics"
+      ],
+      "matches": {
+        "planetary": [
+          "exoplanet atmosphere",
+          "hot jupiter"
+        ],
+        "models": [
+          "gcm"
+        ],
+        "detection": [
+          "transmission spectrum"
+        ]
+      },
+      "status": "candidate",
+      "reason": "New Dec24 formal AJ article surfaced by Dec25 bibliography update; JWST charge migration correction, retrieval metallicity and GCM mixing.",
+      "tags": [
+        "云与辐射 · Clouds & radiation",
+        "光谱与相曲线 · Spectra & phase curves",
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "manual",
+      "fit_score": 76,
+      "fit_matches": [
+        "行星大气与辐射",
+        "行星气候与模式",
+        "系外行星观测表征"
+      ],
+      "abstract_source": "https://doi.org/10.3847/1538-3881/aecb5c",
+      "abstract_source_type": "publisher_abstract",
+      "author_affiliations": [
+        {
+          "name": "Stephen P. Schmidt",
+          "institutions": [
+            "Johns Hopkins University"
+          ],
+          "orcid": "https://orcid.org/0000-0001-8510-7365"
+        },
+        {
+          "name": "Erin M. May",
+          "institutions": [
+            "Johns Hopkins Applied Physics Laboratory"
+          ],
+          "orcid": "https://orcid.org/0000-0002-2739-1465"
+        },
+        {
+          "name": "Joshua D. Lothringer",
+          "institutions": [
+            "Space Telescope Science Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0003-3667-8633"
+        },
+        {
+          "name": "Patrick McCreery",
+          "institutions": [
+            "Johns Hopkins University"
+          ],
+          "orcid": "https://orcid.org/0000-0003-0473-6931"
+        },
+        {
+          "name": "Mei Ting Mak",
+          "institutions": [
+            "University of Oxford",
+            "University of Exeter"
+          ],
+          "orcid": "https://orcid.org/0000-0002-1624-3360"
+        },
+        {
+          "name": "Myles Pope",
+          "institutions": [
+            "Johns Hopkins University"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7361-0828"
+        },
+        {
+          "name": "Harry Baskett",
+          "institutions": [
+            "University of Exeter"
+          ],
+          "orcid": "https://orcid.org/0009-0003-1097-5792"
+        },
+        {
+          "name": "Sagnick Mukherjee",
+          "institutions": [
+            "Arizona State University"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1622-1302"
+        },
+        {
+          "name": "David K. Sing",
+          "institutions": [
+            "Johns Hopkins University"
+          ],
+          "orcid": "https://orcid.org/0000-0001-6050-7645"
+        },
+        {
+          "name": "Katherine A. Bennett",
+          "institutions": [
+            "Johns Hopkins University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9030-0132"
+        },
+        {
+          "name": "Arika Egan",
+          "institutions": [
+            "Johns Hopkins Applied Physics Laboratory"
+          ],
+          "orcid": "https://orcid.org/0000-0002-4701-8916"
+        },
+        {
+          "name": "Guangwei Fu",
+          "institutions": [
+            "Johns Hopkins University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-3263-2251"
+        },
+        {
+          "name": "Daniel P. Thorngren",
+          "institutions": [
+            "Johns Hopkins University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-5113-8558"
+        },
+        {
+          "name": "Duncan A. Christie",
+          "institutions": [
+            "University of Exeter",
+            "Max Planck Institute for Astronomy"
+          ],
+          "orcid": "https://orcid.org/0000-0002-4997-0847"
+        },
+        {
+          "name": "Carlos Gascón",
+          "institutions": [
+            "Space Telescope Science Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0001-5097-9251"
+        },
+        {
+          "name": "Le-Chris Wang",
+          "institutions": [
+            "Princeton University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-6379-3816"
+        },
+        {
+          "name": "Lakeisha M. Ramos Rosado",
+          "institutions": [
+            "Johns Hopkins University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-1056-3144"
+        },
+        {
+          "name": "Nathan J. Mayne",
+          "institutions": [
+            "University of Exeter"
+          ],
+          "orcid": "https://orcid.org/0000-0001-6707-4563"
+        },
+        {
+          "name": "Natalie H. Allen",
+          "institutions": [
+            "Johns Hopkins University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-0832-710X"
+        },
+        {
+          "name": "Zafar Rustamkulov",
+          "institutions": [
+            "California Institute of Technology"
+          ],
+          "orcid": "https://orcid.org/0000-0003-4408-0463"
+        },
+        {
+          "name": "Mercedes López- Morales",
+          "institutions": [
+            "Space Telescope Science Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0003-3204-8183"
+        },
+        {
+          "name": "Kevin C. Schlaufman",
+          "institutions": [
+            "Johns Hopkins University"
+          ],
+          "orcid": "https://orcid.org/0000-0001-5761-6779"
+        }
+      ],
+      "institutions": [
+        "Johns Hopkins University",
+        "Johns Hopkins Applied Physics Laboratory",
+        "Space Telescope Science Institute",
+        "University of Oxford",
+        "University of Exeter",
+        "Arizona State University",
+        "Max Planck Institute for Astronomy",
+        "Princeton University",
+        "California Institute of Technology"
+      ],
+      "affiliation_source": "https://api.crossref.org/works/10.3847%2F1538-3881%2Faecb5c"
+    },
+    {
+      "id": "exoplanet-bib:33633",
+      "version_id": "exoplanet-bib:33633",
+      "exoplanet_id": "33633",
+      "title": "TFAW survey – III. EPIC 212700926, a co-orbital candidate system from K2",
+      "abstract": "We present the detection and vetting of two candidate sub-Neptunes in a co-orbital configuration around EPIC 212700926. The planets, EPIC 212700926.01 and EPIC 212700926.02, have nearly identical periods of $P_\\mathrm{ b}=9.4883\\pm 0.0003$ d and $P_\\mathrm{ c}=9.4835\\pm 0.0002$ d ($|P_{\\rm b}-P_{\\rm c}| = 0.0048\\pm 0.0005 d$), radii of $R_{\\rm p,b}=2.8933^{+0.1147}_{-0.1167}\\, \\mathrm{ R}_{\\oplus }$ and $R_{\\rm p,c}=3.2528^{+0.1194}_{-0.1230}\\, \\mathrm{ R}_{\\oplus }$. Their phase separation is $174.96^\\circ$, placing the pair near opposition rather than in the classical L4/L5 Trojan points. Standard photometric and astrometric vetting disfavours several common false-positive scenarios. Dynamically, if the two signals were interpreted as two normal planets on two separate nearby orbits, the system would be dynamically implausible, with a mutual-Hill separation of only $\\Delta \\simeq 0.011$, but is compatible with a near-opposition 1:1 co-orbital configuration. The estimated masses satisfy the Gascheau–Routh co-orbital stability criterion, and numerical co-orbital tests show that near-opposition, horseshoe-like configurations can remain coherent over the simulated baseline. Transit-timing variation (TTV) forecasts predict large, coherent, anticorrelated timing variations so long-baseline observations should reveal large anticorrelated transit-timing variations, while radial velocity (RV)/Trojan phase-offset diagnostics are expected to have reduced sensitivity for a near-opposition configuration. We conclude that the EPIC 212700926 system is the first robust near-opposition horseshoe-like co-orbital candidate pair, requiring future TTV-aware photometric and phase-aware RV follow-up for confirmation.",
+      "authors": [
+        "D del Ser",
+        "R Martínez",
+        "O Fors",
+        "C Ziegler",
+        "J Ou",
+        "R Riddle",
+        "C Baranec"
+      ],
+      "source": "exoplanet.eu",
+      "source_group": "exoplanet bibliography",
+      "journal": "Monthly Notices of the Royal Astronomical Society",
+      "url": "https://doi.org/10.1093/mnras/stag2346",
+      "doi": "10.1093/mnras/stag2346",
+      "publication_date": "2026-12-08",
+      "published": "2026-12-08",
+      "publication_date_source": "https://doi.org/10.1093/mnras/stag2346",
+      "date_kind": "bibliography",
+      "first_seen": "2026-12-26T02:00:00+00:00",
+      "updated": "2026-12-25",
+      "metadata_source": "https://exoplanet.eu/bibliography/all/#publication_33633",
+      "affiliation_status": "verified",
+      "metadata_limited": false,
+      "categories": [],
+      "exoplanet_update_date": "2026-12-25",
+      "relations": {
+        "preprint": [
+          {
+            "id": "https://arxiv.org/abs/2612.13025"
+          }
+        ]
+      },
+      "arxiv_id": "2612.13025",
+      "topics": [
+        "planetary",
+        "orbital",
+        "detection"
+      ],
+      "matches": {
+        "detection": [
+          "transit timing",
+          "radial velocity"
+        ],
+        "orbital": [
+          "orbital stability",
+          "transit timing variations"
+        ]
+      },
+      "status": "candidate",
+      "reason": "Existing public co-orbital candidate preprint; Dec8 formal publication bibliography link verified Dec25, merge only.",
+      "tags": [
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "manual",
+      "fit_score": 54,
+      "fit_matches": [
+        "行星轨道与演化"
+      ],
+      "abstract_source": "https://doi.org/10.1093/mnras/stag2346",
+      "abstract_source_type": "publisher_abstract",
+      "author_affiliations": [
+        {
+          "name": "D del Ser",
+          "institutions": [
+            "Observatori Fabra, Reial Acadèmia de Ciències i Arts de Barcelona , Rambla dels Estudis, 115, E-08002 Barcelona ,",
+            "Dept. de Física Quàntica i Astrofísica, Institut de Ciències del Cosmos (ICCUB), Universitat de Barcelona , IEEC-UB, Martí i Franquès 1, E-08028 Barcelona ,",
+            "Institut d’Estudis Espacials de Catalunya (IEEC), Edifici RDIT , Campus UPC, E-08860 Castelldefels (Barcelona) ,"
+          ],
+          "orcid": "https://orcid.org/0000-0001-6776-3211"
+        },
+        {
+          "name": "R Martínez",
+          "institutions": [
+            "Dept. de Física Quàntica i Astrofísica, Institut de Ciències del Cosmos (ICCUB), Universitat de Barcelona , IEEC-UB, Martí i Franquès 1, E-08028 Barcelona ,"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "O Fors",
+          "institutions": [
+            "Dept. de Física Quàntica i Astrofísica, Institut de Ciències del Cosmos (ICCUB), Universitat de Barcelona , IEEC-UB, Martí i Franquès 1, E-08028 Barcelona ,",
+            "Institut d’Estudis Espacials de Catalunya (IEEC), Edifici RDIT , Campus UPC, E-08860 Castelldefels (Barcelona) ,"
+          ],
+          "orcid": "https://orcid.org/0000-0002-4227-9308"
+        },
+        {
+          "name": "C Ziegler",
+          "institutions": [
+            "Department of Physics, Engineering and Astronomy, Stephen F. Austin State University , 1936 North St, Nacogdoches, TX 75962 ,"
+          ],
+          "orcid": "https://orcid.org/0000-0002-0619-7639"
+        },
+        {
+          "name": "J Ou",
+          "institutions": [
+            "Institute for Astronomy, University of Hawai‘i at Mānoa , Hilo, HI 96720 ,"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8439-7767"
+        },
+        {
+          "name": "R Riddle",
+          "institutions": [
+            "Division of Physics, Mathematics, and Astronomy, California Institute of Technology , Pasadena, CA 91125 ,"
+          ],
+          "orcid": "https://orcid.org/0000-0002-0387-370X"
+        },
+        {
+          "name": "C Baranec",
+          "institutions": [
+            "Institute for Astronomy, University of Hawai‘i at Mānoa , Hilo, HI 96720 ,"
+          ],
+          "orcid": "https://orcid.org/0000-0002-1917-9157"
+        }
+      ],
+      "institutions": [
+        "Observatori Fabra, Reial Acadèmia de Ciències i Arts de Barcelona , Rambla dels Estudis, 115, E-08002 Barcelona ,",
+        "Dept. de Física Quàntica i Astrofísica, Institut de Ciències del Cosmos (ICCUB), Universitat de Barcelona , IEEC-UB, Martí i Franquès 1, E-08028 Barcelona ,",
+        "Institut d’Estudis Espacials de Catalunya (IEEC), Edifici RDIT , Campus UPC, E-08860 Castelldefels (Barcelona) ,",
+        "Department of Physics, Engineering and Astronomy, Stephen F. Austin State University , 1936 North St, Nacogdoches, TX 75962 ,",
+        "Institute for Astronomy, University of Hawai‘i at Mānoa , Hilo, HI 96720 ,",
+        "Division of Physics, Mathematics, and Astronomy, California Institute of Technology , Pasadena, CA 91125 ,"
+      ],
+      "affiliation_source": "https://api.crossref.org/works/10.1093%2Fmnras%2Fstag2346"
+    },
+    {
+      "id": "exoplanet-bib:32940",
+      "version_id": "exoplanet-bib:32940",
+      "exoplanet_id": "32940",
+      "title": "Preparing for the Early eVolution Explorer: The Impact of Flare Temperature on Ozone Column Density in Earth-like Atmospheres",
+      "abstract": "Atmospheric photochemical models incorporating the impacts of stellar flares often assume a ∼9000 K spectrum at ultraviolet-optical wavelengths. Recent multiwavelength observations, however, reveal a more complex picture with temperature measurements spanning 4000–40,000 K, although the occurrence rates for flares with different temperatures remain unknown. Here, we model the evolution of an Earth-like world with a Proterozoic-like 0.01 bar O₂ atmosphere under repeated flaring to identify the impact of flare effective temperatures. We explore four scenarios—two host star types (K2V and M2.5V) and two flare temperatures (9000 and 19,000 K)—that are representative spectral hypotheses. The hotter flares have a larger impact on O₃ photochemistry for both stellar types. In our adopted reference environments, M-star planetary atmospheres are more volatile and exhibit rapid changes in their O₃ production and destruction rates. Meanwhile, K-star planetary atmospheres are more stable and are only impacted by the hottest flares, proving advantageous for biosignature searches. We simulate 0.2–1.0 μm reflected light spectra for all four scenarios, and find that 19,000 K flares can result in either production or destruction of O₃ depending on the host star spectral type, increasing the 0.2 μm feature by ∼2× for the K2V star but decreasing it by 50% for the M2.5V star. Future missions such as the Early eVolution Explorer Small Explorer mission concept will provide robust flare temperature constraints for young FGKM stars, which will serve as inputs to improve photochemical models to inform future Habitable Worlds Observatory observations.",
+      "authors": [
+        "Jaime S. Crouse",
+        "Nicholas F. Wogan",
+        "Ward S. Howard",
+        "Meredith A. MacGregor",
+        "Guadalupe Tovar Mendoza",
+        "Jacob Lustig-Yaeger",
+        "Evgenya L. Shkolnik"
+      ],
+      "source": "exoplanet.eu",
+      "source_group": "exoplanet bibliography",
+      "journal": "The Astrophysical Journal Letters",
+      "url": "https://doi.org/10.3847/2041-8213/aecce2",
+      "doi": "10.3847/2041-8213/aecce2",
+      "publication_date": "2026-12-24",
+      "published": "2026-12-24",
+      "publication_date_source": "https://doi.org/10.3847/2041-8213/aecce2",
+      "date_kind": "bibliography",
+      "first_seen": "2026-12-26T02:00:00+00:00",
+      "updated": "2026-12-25",
+      "metadata_source": "https://exoplanet.eu/bibliography/all/#publication_32940",
+      "affiliation_status": "verified",
+      "metadata_limited": false,
+      "categories": [],
+      "exoplanet_update_date": "2026-12-25",
+      "relations": {
+        "preprint": [
+          {
+            "id": "https://arxiv.org/abs/2608.23548"
+          }
+        ]
+      },
+      "arxiv_id": "2608.23548",
+      "topics": [
+        "planetary",
+        "chemistry",
+        "models",
+        "detection"
+      ],
+      "matches": {
+        "planetary": [
+          "planetary atmosphere",
+          "photochemistry"
+        ],
+        "chemistry": [
+          "photochemistry",
+          "photochemical"
+        ],
+        "models": [
+          "photochemical model"
+        ],
+        "detection": [
+          "biosignature"
+        ],
+        "evolution": [
+          "volatile"
+        ]
+      },
+      "status": "candidate",
+      "reason": "Existing Dec24 ApJL ozone photochemistry article; publisher/preprint link from Dec25 bibliography update, merge only.",
+      "tags": [
+        "宜居性 · Habitability",
+        "岩浆与挥发分 · Magma & volatiles"
+      ],
+      "method": "manual",
+      "fit_score": 68,
+      "fit_matches": [
+        "行星大气与辐射"
+      ],
+      "abstract_source": "https://doi.org/10.3847/2041-8213/aecce2",
+      "abstract_source_type": "publisher_abstract",
+      "author_affiliations": [
+        {
+          "name": "Jaime S. Crouse",
+          "institutions": [
+            "John Hopkins University",
+            "NASA Goddard Space Flight Center"
+          ],
+          "orcid": "https://orcid.org/0000-0003-2273-8324"
+        },
+        {
+          "name": "Nicholas F. Wogan",
+          "institutions": [
+            "SETI Institute",
+            "NASA Ames Research Center"
+          ],
+          "orcid": "https://orcid.org/0000-0002-0413-3308"
+        },
+        {
+          "name": "Ward S. Howard",
+          "institutions": [
+            "NASA Hubble Fellowship Program Sagan Fellow",
+            "University of Colorado"
+          ],
+          "orcid": "https://orcid.org/0000-0002-0583-0949"
+        },
+        {
+          "name": "Meredith A. MacGregor",
+          "institutions": [
+            "John Hopkins University"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7891-8143"
+        },
+        {
+          "name": "Guadalupe Tovar Mendoza",
+          "institutions": [
+            "John Hopkins University"
+          ],
+          "orcid": "https://orcid.org/0000-0001-5455-6678"
+        },
+        {
+          "name": "Jacob Lustig-Yaeger",
+          "institutions": [
+            "Johns Hopkins Applied Physics Laboratory"
+          ],
+          "orcid": "https://orcid.org/0000-0002-0746-1980"
+        },
+        {
+          "name": "Evgenya L. Shkolnik",
+          "institutions": [
+            "Arizona State University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7260-5821"
+        }
+      ],
+      "institutions": [
+        "John Hopkins University",
+        "NASA Goddard Space Flight Center",
+        "SETI Institute",
+        "NASA Ames Research Center",
+        "NASA Hubble Fellowship Program Sagan Fellow",
+        "University of Colorado",
+        "Johns Hopkins Applied Physics Laboratory",
+        "Arizona State University"
+      ],
+      "affiliation_source": "https://api.crossref.org/works/10.3847%2F2041-8213%2Faecce2"
     }
   ]
 }
