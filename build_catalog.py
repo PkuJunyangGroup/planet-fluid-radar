@@ -150,7 +150,13 @@ def merge_journal_recoveries(records, recoveries, registry):
    for kind, entries in p.get('relations',{}).items():
     linked=official.setdefault('relations',{}).setdefault(kind,[])
     linked.extend(entry for entry in entries if entry not in linked)
-   if not official.get('abstract') and p.get('abstract'):
+   # Restore a verified, precisely identified lossy feed abstract without
+   # overriding any different (e.g. later corrected) publisher abstract.
+   exact_repair=(p.get('abstract_replaces') and p.get('abstract_source')
+       and p.get('abstract_source_type')=='publisher_metadata_repair'
+       and p.get('title')==official.get('title')
+       and official.get('abstract')==p['abstract_replaces'])
+   if (not official.get('abstract') or exact_repair) and p.get('abstract'):
     for field in ('abstract','abstract_source','abstract_source_type','abstract_license','metadata_limited'):
      if field in p:
       official[field]=p[field]

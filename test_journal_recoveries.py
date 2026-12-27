@@ -21,3 +21,19 @@ class RecoveryTest(unittest.TestCase):
         merge_journal_recoveries([r],[p,p],self.j)
         self.assertEqual(relation_arxiv(r),{'2610.38097'})
         self.assertEqual(len(r['relations']['has-preprint']),1)
+
+    def test_verified_exact_abstract_repair_preserves_other_feed_text(self):
+        broken='Reaction count reduced by of reactions.'
+        p=dict(self.r,abstract='Reaction count reduced by 58.2% of reactions.',
+               abstract_replaces=broken,abstract_source='https://doi.org/10.5555/test',
+               abstract_source_type='publisher_metadata_repair')
+        r=dict(self.r,abstract=broken,first_seen='2026-12-11')
+        merge_journal_recoveries([r],[p],self.j)
+        self.assertEqual(r['abstract'],p['abstract'])
+        self.assertEqual(r['first_seen'],self.r['first_seen'])
+        r=dict(self.r,abstract='Publisher corrected version')
+        merge_journal_recoveries([r],[p],self.j)
+        self.assertEqual(r['abstract'],'Publisher corrected version')
+        r=dict(self.r,abstract=broken,title='Updated title')
+        merge_journal_recoveries([r],[p],self.j)
+        self.assertEqual(r['abstract'],broken)
