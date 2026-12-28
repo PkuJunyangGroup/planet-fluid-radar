@@ -56,3 +56,9 @@ class ArxivRecoveryTests(unittest.TestCase):
   bad=dict(pdf,author_affiliations=[{'name':'Different author','institutions':[]}])
   p,=merge_arxiv_recoveries([raw],[bad],self.cfg)
   self.assertEqual(p['authors'],raw['authors'])
+
+ def test_mixed_zone_first_seen_uses_absolute_time(self):
+  old=dict(self.known,first_seen='2026-12-27T10:04:47+08:00')
+  raw=dict(self.known,first_seen='2026-12-27T07:09:03+00:00')
+  p,=merge_arxiv_recoveries([raw],[old],self.cfg)
+  self.assertEqual(p['first_seen'],old['first_seen'])

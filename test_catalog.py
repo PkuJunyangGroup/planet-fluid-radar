@@ -18,6 +18,11 @@ class Catalog(unittest.TestCase):
   a=self.paper('2609.12345');b=self.paper('doi:10.1/a',title='A different journal title',relations={'has-preprint':[{'id':'https://arxiv.org/abs/2609.12345'}]})
   b['source']='journal';b['first_seen']='2026-09-24T00:00:00Z';b['publication_date']='2026-09-23'
   self.assertEqual(c.match(a,b),'publisher relation');out=c.merge_records([a,b],{});self.assertEqual(len(out),1);self.assertEqual(out[0]['first_seen'],a['first_seen']);self.assertEqual(out[0]['variants'][1]['first_seen'],b['first_seen'])
+ def test_merged_first_seen_uses_absolute_time(self):
+  a=self.paper('1',doi='10.1/a');b=self.paper('2',doi='10.1/a')
+  a['first_seen']='2026-12-27T07:09:03+00:00'
+  b['first_seen']='2026-12-27T10:04:47+08:00'
+  self.assertEqual(c.merge_records([a,b],{})[0]['first_seen'],b['first_seen'])
  def test_partial_dates_and_missing_abstract(self):
   raw={'DOI':'10.1/a','title':['Test'],'published-online':{'date-parts':[[2026,9]]},'author':[{'given':'A','family':'Smith','affiliation':[{'name':'University A'}]}]}
   p=j.parse_record(raw,{'name':'Journal','id':'x','group':'general'},'today');self.assertEqual(p['publication_date'],'2026-09');self.assertTrue(p['metadata_limited']);self.assertEqual(p['author_affiliations'][0]['institutions'],['University A'])

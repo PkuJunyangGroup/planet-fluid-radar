@@ -11,6 +11,17 @@ from institution_utils import orcid_url,verified_hierarchy,parents,normalize
 from functools import lru_cache
 ROOT=Path(__file__).resolve().parent
 
+def first_seen_key(value):
+ """Compare first-seen instants, not their ISO representations.
+ Preserve the original timestamp string when selecting the earliest.
+ Legacy date-only/naive entries use UTC; malformed values sort last.
+ """
+ try:
+  stamp=dt.datetime.fromisoformat(value.replace('Z','+00:00'))
+  return stamp if stamp.tzinfo else stamp.replace(tzinfo=dt.timezone.utc)
+ except (ValueError,TypeError,AttributeError):
+  return dt.datetime.max.replace(tzinfo=dt.timezone.utc)
+
 def norm(s):return re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower())
 def doi_key(s):return re.sub(r'^https?://(?:dx\.)?doi.org/','',s or '',flags=re.I).lower().strip()
 def author_override_matches(item, author, paper, parent_names):
@@ -60,7 +71,7 @@ def merge_records(records,notes):
  for g in groups:
   rows=g['records'];primary=next((p for p in rows if p['source']=='arXiv'),rows[0]);p=copy.deepcopy(primary)
   apply_notes(p,notes)
-  p['first_seen']=min(r['first_seen'] for r in rows)
+  p['first_seen']=min((r['first_seen'] for r in rows),key=first_seen_key)
   p['topics']=list(dict.fromkeys(t for r in rows for t in r.get('topics',[])))
   p['fit_score']=max((r.get('fit_score',0) for r in rows),default=0)
   p['fit_matches']=list(dict.fromkeys(t for r in rows for t in r.get('fit_matches',[])))
@@ -145,7 +156,7 @@ def merge_journal_recoveries(records, recoveries, registry):
    records.append(official)
    by_doi[key]=official
   else:
-   official['first_seen']=min(official['first_seen'],p['first_seen'])
+   official['first_seen']=min(official['first_seen'],p['first_seen'],key=first_seen_key)
    # Keep explicit preprint links when Crossref later provides the same DOI.
    for kind, entries in p.get('relations',{}).items():
     linked=official.setdefault('relations',{}).setdefault(kind,[])
@@ -178,7 +189,7 @@ def merge_arxiv_recoveries(records, recoveries, config):
   live_version=re.fullmatch(re.escape(key)+r'v([1-9]\d*)',official.get('version_id',''))
   recovery_newer=live_version and int(recovered_version[1])>int(live_version[1])
   merged=copy.deepcopy(p if recovery_newer else official)
-  merged['first_seen']=min(official['first_seen'],p['first_seen'])
+  merged['first_seen']=min(official['first_seen'],p['first_seen'],key=first_seen_key)
   if official.get('version_id')==p['version_id']:
    # A verified version-specific author PDF can restore a malformed API
    # byline (e.g. a comma-delimited surname/given-name list split into

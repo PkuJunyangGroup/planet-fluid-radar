@@ -37,3 +37,9 @@ class RecoveryTest(unittest.TestCase):
         r=dict(self.r,abstract=broken,title='Updated title')
         merge_journal_recoveries([r],[p],self.j)
         self.assertEqual(r['abstract'],broken)
+
+    def test_mixed_zone_first_seen_uses_absolute_time(self):
+        p=dict(self.r,first_seen='2026-12-27T10:04:47.994854+08:00')
+        r=dict(self.r,first_seen='2026-12-27T07:09:03.708709+00:00')
+        merge_journal_recoveries([r],[p],self.j)
+        self.assertEqual(r['first_seen'],p['first_seen'])
