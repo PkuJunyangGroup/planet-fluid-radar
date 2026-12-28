@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-28T02:12:43.564728+00:00",
+  "generated_at": "2026-12-28T08:49:35.273331+00:00",
   "ai_enabled": false,
   "sources": {
     "astro-ph.EP": {
-      "last_attempt": "2026-12-27T07:08:22.383014+00:00",
-      "last_success": "2026-12-27T07:08:22.383014+00:00",
+      "last_attempt": "2026-12-28T08:03:03.247746+00:00",
+      "last_success": "2026-12-28T08:03:03.247746+00:00",
       "status": "ok",
       "fetched": 0
     },
     "physics.ao-ph": {
-      "last_attempt": "2026-12-27T07:08:22.383014+00:00",
-      "last_success": "2026-12-27T07:08:22.383014+00:00",
+      "last_attempt": "2026-12-28T08:03:03.247746+00:00",
+      "last_success": "2026-12-28T08:03:03.247746+00:00",
       "status": "ok",
       "fetched": 0
     },
     "physics.geo-ph": {
-      "last_attempt": "2026-12-27T07:08:22.383014+00:00",
-      "last_success": "2026-12-27T07:08:22.383014+00:00",
+      "last_attempt": "2026-12-28T08:03:03.247746+00:00",
+      "last_success": "2026-12-28T08:03:03.247746+00:00",
       "status": "ok",
       "fetched": 0
     },
     "physics.flu-dyn": {
-      "last_attempt": "2026-12-27T07:08:22.383014+00:00",
-      "last_success": "2026-12-27T07:08:22.383014+00:00",
+      "last_attempt": "2026-12-28T08:03:03.247746+00:00",
+      "last_success": "2026-12-28T08:03:03.247746+00:00",
       "status": "ok",
       "fetched": 0
     },
     "journal:1476-4687": {
       "name": "Nature",
       "status": "ok",
-      "last_attempt": "2026-12-27T07:09:03.708709+00:00",
-      "last_success": "2026-12-27T07:09:03.708709+00:00",
+      "last_attempt": "2026-12-28T08:05:03.188536+00:00",
+      "last_success": "2026-12-28T08:05:03.188536+00:00",
       "fetched": 0,
       "retained": 0,
       "method": "Crossref publisher metadata",
@@ -39,8 +39,8 @@
     "journal:1095-9203": {
       "name": "Science",
       "status": "ok",
-      "last_attempt": "2026-12-27T07:09:03.708709+00:00",
-      "last_success": "2026-12-27T07:09:03.708709+00:00",
+      "last_attempt": "2026-12-28T08:05:03.188536+00:00",
+      "last_success": "2026-12-28T08:05:03.188536+00:00",
       "fetched": 0,
       "retained": 0,
       "method": "Crossref publisher metadata",
@@ -48,29 +48,31 @@
     },
     "journal:1091-6490": {
       "name": "PNAS",
-      "status": "ok",
-      "last_attempt": "2026-12-27T07:09:03.708709+00:00",
+      "status": "error",
+      "last_attempt": "2026-12-28T08:05:03.188536+00:00",
       "last_success": "2026-12-27T07:09:03.708709+00:00",
       "fetched": 0,
       "retained": 0,
       "method": "Crossref publisher metadata",
-      "coverage_since": "2026-08-01"
+      "coverage_since": "2026-08-01",
+      "error": "TimeoutError"
     },
     "journal:1752-0908": {
       "name": "Nature Geoscience",
-      "status": "ok",
-      "last_attempt": "2026-12-27T07:09:03.708709+00:00",
+      "status": "error",
+      "last_attempt": "2026-12-28T08:05:03.188536+00:00",
       "last_success": "2026-12-27T07:09:03.708709+00:00",
       "fetched": 0,
       "retained": 0,
       "method": "Crossref publisher metadata",
-      "coverage_since": "2026-07-26"
+      "coverage_since": "2026-07-26",
+      "error": "TimeoutError"
     },
     "journal:2397-3366": {
       "name": "Nature Astronomy",
       "status": "ok",
-      "last_attempt": "2026-12-27T07:09:03.708709+00:00",
-      "last_success": "2026-12-27T07:09:03.708709+00:00",
+      "last_attempt": "2026-12-28T08:05:03.188536+00:00",
+      "last_success": "2026-12-28T08:05:03.188536+00:00",
       "fetched": 0,
       "retained": 0,
       "method": "Crossref publisher metadata",
@@ -78,41 +80,43 @@
     },
     "journal:1758-6798": {
       "name": "Nature Climate Change",
-      "status": "ok",
-      "last_attempt": "2026-12-27T07:09:03.708709+00:00",
+      "status": "error",
+      "last_attempt": "2026-12-28T08:05:03.188536+00:00",
       "last_success": "2026-12-27T07:09:03.708709+00:00",
       "fetched": 0,
       "retained": 0,
       "method": "Crossref publisher metadata",
-      "coverage_since": "2026-07-26"
+      "coverage_since": "2026-07-26",
+      "error": "TimeoutError"
     },
     "journal:1520-0469": {
       "name": "Journal of the Atmospheric Sciences",
-      "status": "ok",
-      "last_attempt": "2026-12-27T07:09:03.708709+00:00",
+      "status": "error",
+      "last_attempt": "2026-12-28T08:05:03.188536+00:00",
       "last_success": "2026-12-27T07:09:03.708709+00:00",
       "fetched": 0,
       "retained": 0,
       "method": "Crossref publisher metadata",
-      "coverage_since": "2026-08-01"
+      "coverage_since": "2026-08-01",
+      "error": "TimeoutError"
     },
     "journal:1680-7324": {
       "name": "Atmospheric Chemistry and Physics",
       "status": "ok",
-      "last_attempt": "2026-12-27T07:09:03.708709+00:00",
-      "last_success": "2026-12-27T07:09:03.708709+00:00",
-      "fetched": 5,
-      "retained": 3,
+      "last_attempt": "2026-12-28T08:05:03.188536+00:00",
+      "last_success": "2026-12-28T08:05:03.188536+00:00",
+      "fetched": 0,
+      "retained": 0,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
     },
     "journal:2169-8996": {
       "name": "Journal of Geophysical Research: Atmospheres",
       "status": "ok",
-      "last_attempt": "2026-12-27T07:09:03.708709+00:00",
-      "last_success": "2026-12-27T07:09:03.708709+00:00",
-      "fetched": 4,
-      "retained": 1,
+      "last_attempt": "2026-12-28T08:05:03.188536+00:00",
+      "last_success": "2026-12-28T08:05:03.188536+00:00",
+      "fetched": 3,
+      "retained": 2,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
     },
@@ -159,18 +163,18 @@
     "journal:1520-0442": {
       "name": "Journal of Climate",
       "status": "ok",
-      "last_attempt": "2026-12-27T07:09:03.708709+00:00",
-      "last_success": "2026-12-27T07:09:03.708709+00:00",
-      "fetched": 0,
-      "retained": 0,
+      "last_attempt": "2026-12-28T08:05:03.188536+00:00",
+      "last_success": "2026-12-28T08:05:03.188536+00:00",
+      "fetched": 22,
+      "retained": 18,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
     },
     "journal:1432-0894": {
       "name": "Climate Dynamics",
       "status": "ok",
-      "last_attempt": "2026-12-27T07:09:03.708709+00:00",
-      "last_success": "2026-12-27T07:09:03.708709+00:00",
+      "last_attempt": "2026-12-28T08:05:03.188536+00:00",
+      "last_success": "2026-12-28T08:05:03.188536+00:00",
       "fetched": 0,
       "retained": 0,
       "method": "Crossref publisher metadata",
@@ -179,8 +183,8 @@
     "journal:1814-9332": {
       "name": "Climate of the Past",
       "status": "ok",
-      "last_attempt": "2026-12-27T07:09:03.708709+00:00",
-      "last_success": "2026-12-27T07:09:03.708709+00:00",
+      "last_attempt": "2026-12-28T08:05:03.188536+00:00",
+      "last_success": "2026-12-28T08:05:03.188536+00:00",
       "fetched": 0,
       "retained": 0,
       "method": "Crossref publisher metadata",
@@ -189,9 +193,9 @@
     "journal:1477-870X": {
       "name": "Quarterly Journal of the Royal Meteorological Society",
       "status": "ok",
-      "last_attempt": "2026-12-27T07:09:03.708709+00:00",
-      "last_success": "2026-12-27T07:09:03.708709+00:00",
-      "fetched": 2,
+      "last_attempt": "2026-12-28T08:05:03.188536+00:00",
+      "last_success": "2026-12-28T08:05:03.188536+00:00",
+      "fetched": 1,
       "retained": 1,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
@@ -199,48 +203,49 @@
     "journal:1557-8070": {
       "name": "Astrobiology",
       "status": "ok",
-      "last_attempt": "2026-12-27T07:09:03.708709+00:00",
-      "last_success": "2026-12-27T07:09:03.708709+00:00",
-      "fetched": 0,
-      "retained": 0,
+      "last_attempt": "2026-12-28T08:05:03.188536+00:00",
+      "last_success": "2026-12-28T08:05:03.188536+00:00",
+      "fetched": 1,
+      "retained": 1,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-07-26"
     },
     "journal:1944-8007": {
       "name": "Geophysical Research Letters",
       "status": "ok",
-      "last_attempt": "2026-12-27T07:09:03.708709+00:00",
-      "last_success": "2026-12-27T07:09:03.708709+00:00",
-      "fetched": 8,
+      "last_attempt": "2026-12-28T08:05:03.188536+00:00",
+      "last_success": "2026-12-28T08:05:03.188536+00:00",
+      "fetched": 11,
       "retained": 3,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
     },
     "journal:2169-9100": {
       "name": "Journal of Geophysical Research: Planets",
-      "status": "ok",
-      "last_attempt": "2026-12-27T07:09:03.708709+00:00",
+      "status": "error",
+      "last_attempt": "2026-12-28T08:05:03.188536+00:00",
       "last_success": "2026-12-27T07:09:03.708709+00:00",
       "fetched": 4,
       "retained": 3,
       "method": "Crossref publisher metadata",
-      "coverage_since": "2026-08-01"
+      "coverage_since": "2026-08-01",
+      "error": "TimeoutError"
     },
     "journal:1538-4357": {
       "name": "The Astrophysical Journal",
       "status": "ok",
-      "last_attempt": "2026-12-27T07:09:03.708709+00:00",
-      "last_success": "2026-12-27T07:09:03.708709+00:00",
-      "fetched": 0,
-      "retained": 0,
+      "last_attempt": "2026-12-28T08:05:03.188536+00:00",
+      "last_success": "2026-12-28T08:05:03.188536+00:00",
+      "fetched": 11,
+      "retained": 2,
       "method": "Crossref publisher metadata",
       "coverage_since": "2026-08-01"
     },
     "journal:2041-8213": {
       "name": "The Astrophysical Journal Letters",
       "status": "ok",
-      "last_attempt": "2026-12-27T07:09:03.708709+00:00",
-      "last_success": "2026-12-27T07:09:03.708709+00:00",
+      "last_attempt": "2026-12-28T08:05:03.188536+00:00",
+      "last_success": "2026-12-28T08:05:03.188536+00:00",
       "fetched": 0,
       "retained": 0,
       "method": "Crossref publisher metadata",
@@ -248,23 +253,24 @@
     },
     "journal:0012-821X": {
       "name": "Earth and Planetary Science Letters",
-      "status": "ok",
-      "last_attempt": "2026-12-27T07:09:03.708709+00:00",
+      "status": "error",
+      "last_attempt": "2026-12-28T08:05:03.188536+00:00",
       "last_success": "2026-12-27T07:09:03.708709+00:00",
       "fetched": 18,
       "retained": 4,
       "method": "Crossref publisher metadata",
-      "coverage_since": "2026-08-01"
+      "coverage_since": "2026-08-01",
+      "error": "TimeoutError"
     },
     "exoplanet.eu": {
       "name": "Exoplanet.eu bibliography",
       "url": "https://exoplanet.eu/bibliography/all/",
       "status": "ok",
-      "last_attempt": "2026-12-28T10:10:41.743728+08:00",
-      "last_success": "2026-12-28T10:10:41.743728+08:00",
+      "last_attempt": "2026-12-28T16:04:58.452144+08:00",
+      "last_success": "2026-12-28T16:04:58.452144+08:00",
       "coverage_since": "2026-09-25",
       "pages_checked": 2,
-      "fetched": 3,
+      "fetched": 1,
       "retained": 0,
       "method": "daily incremental bibliography page scan; candidate-only"
     }
@@ -61865,11 +61871,211 @@
       "intake_kind": "recent"
     },
     {
+      "id": "doi:10.1177/15311074261519563",
+      "doi": "10.1177/15311074261519563",
+      "version_id": "doi:10.1177/15311074261519563",
+      "title": "Biological Impact and Backward Contamination Risks of Sample Return from Mars",
+      "abstract": "The possibility to return samples from Mars raises long-standing and evolving questions with regard to backward planetary protection and the potential biological impact of extraterrestrial materials on Earth’s biosphere. Although no evidence of extant life has been detected on Mars to date, samples collected by surface missions target geological environments with high potential for preserving biosignatures. As these samples might indicate extant indigenous martian life-forms, they make conservative containment strategies essential. This study reviews and updates scientific assumptions underlying biological impact assessments for Mars sample return, building on the 2012 study from the European Science Foundation’s European Space Sciences Committee. The current study incorporates advances in Mars exploration, microbiology, synthetic biology, and biosafety research. It examines the plausibility of harmful biological and nonbiological agents, including dormant microorganisms, viruses, prion-like entities, and reactive chemical compounds, as well as their potential survival through the sample return journey. Natural inactivation processes during spaceflight and Earth re-entry are likely insufficient to guarantee sterilization of the returned materials. This study synthesizes current evidence and provides updated recommendations for particle size thresholds, risk assessment methodologies, and adaptive policy approaches to ensure robust protection of Earth’s biosphere while enabling high-value scientific investigation of martian samples.",
+      "authors": [
+        "Mika O. Salminen",
+        "Alexandre M. Anesio",
+        "Matteo Bottai",
+        "Alexander Mahnert",
+        "Neil Pearce",
+        "Petra Rettberg",
+        "Mark Sephton",
+        "Nicole Schmitz",
+        "Caroline L. Smith",
+        "Jessica Vanhomwegen",
+        "Jonas L’Haridon",
+        "Alice Stephant",
+        "Mari Kolehmainen",
+        "Silvio Sinibaldi"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Mika O. Salminen",
+          "institutions": [
+            "Finnish Institute for Health and Welfare, Helsinki, Finland."
+          ],
+          "orcid": "https://orcid.org/0000-0003-3020-0866"
+        },
+        {
+          "name": "Alexandre M. Anesio",
+          "institutions": [
+            "Department of Environmental Science, Aarhus Universitet, Aarhus, Denmark."
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Matteo Bottai",
+          "institutions": [
+            "Institute of Environmental Medicine, Karolinska Institute, Stockholm, Sweden."
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Alexander Mahnert",
+          "institutions": [
+            "Diagnostic and Research Institute of Hygiene, Microbiology and Environmental Medicine, Medical University of Graz, Graz, Austria."
+          ],
+          "orcid": "https://orcid.org/0000-0001-7083-8894"
+        },
+        {
+          "name": "Neil Pearce",
+          "institutions": [
+            "Department of Medical Statistics, London School of Hygiene & Tropical Medicine, London, UK."
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Petra Rettberg",
+          "institutions": [
+            "Institute of Aerospace Medicine (Petra Rettberg), Institute of Planetary Research (Nicole Schmitz), Deutsches Zentrum fur Luft und Raumfahrt, Koln, Germany."
+          ],
+          "orcid": "https://orcid.org/0000-0003-4439-2395"
+        },
+        {
+          "name": "Mark Sephton",
+          "institutions": [
+            "Department of Earth Science and Engineering, Imperial College London, London, UK."
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Nicole Schmitz",
+          "institutions": [
+            "Institute of Aerospace Medicine (Petra Rettberg), Institute of Planetary Research (Nicole Schmitz), Deutsches Zentrum fur Luft und Raumfahrt, Koln, Germany."
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Caroline L. Smith",
+          "institutions": [
+            "Collections Department, Natural History Museum, London, UK."
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Jessica Vanhomwegen",
+          "institutions": [
+            "Laboratory for Urgent Response to Biological Threats, Pasteur Institute, Paris, France."
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Jonas L’Haridon",
+          "institutions": [
+            "European Science Foundation, Strasbourg, France."
+          ],
+          "orcid": "https://orcid.org/0000-0002-9323-1603"
+        },
+        {
+          "name": "Alice Stephant",
+          "institutions": [
+            "European Science Foundation, Strasbourg, France."
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Mari Kolehmainen",
+          "institutions": [
+            "European Science Foundation, Strasbourg, France."
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Silvio Sinibaldi",
+          "institutions": [
+            "Independent and Safety Office, Planetary Protection, European Space Agency, Paris, France."
+          ],
+          "orcid": null
+        }
+      ],
+      "institutions": [
+        "Finnish Institute for Health and Welfare, Helsinki, Finland.",
+        "Department of Environmental Science, Aarhus Universitet, Aarhus, Denmark.",
+        "Institute of Environmental Medicine, Karolinska Institute, Stockholm, Sweden.",
+        "Diagnostic and Research Institute of Hygiene, Microbiology and Environmental Medicine, Medical University of Graz, Graz, Austria.",
+        "Department of Medical Statistics, London School of Hygiene & Tropical Medicine, London, UK.",
+        "Institute of Aerospace Medicine (Petra Rettberg), Institute of Planetary Research (Nicole Schmitz), Deutsches Zentrum fur Luft und Raumfahrt, Koln, Germany.",
+        "Department of Earth Science and Engineering, Imperial College London, London, UK.",
+        "Collections Department, Natural History Museum, London, UK.",
+        "Laboratory for Urgent Response to Biological Threats, Pasteur Institute, Paris, France.",
+        "European Science Foundation, Strasbourg, France.",
+        "Independent and Safety Office, Planetary Protection, European Space Agency, Paris, France."
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://api.crossref.org/works/10.1177%2F15311074261519563",
+      "source": "journal",
+      "journal": "Astrobiology",
+      "journal_id": "1557-8070",
+      "source_group": "planet",
+      "categories": [],
+      "url": "https://doi.org/10.1177/15311074261519563",
+      "published": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "publication_date_source": "Crossref publisher metadata",
+      "date_kind": "journal",
+      "first_seen": "2026-12-28T08:05:03.188536+00:00",
+      "updated": "2026-12-28T03:01:20Z",
+      "metadata_source": "https://api.crossref.org/works/10.1177%2F15311074261519563",
+      "relations": {},
+      "metadata_limited": false,
+      "publication_dates": {
+        "published-online": "2026-12-27"
+      },
+      "topics": [
+        "detection"
+      ],
+      "matches": {
+        "detection": [
+          "biosignature"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：biosignature",
+      "tags": [
+        "海冰与表层 · Ice & surface"
+      ],
+      "method": "keyword",
+      "fit_score": 36,
+      "fit_matches": [],
+      "variants": [
+        {
+          "id": "doi:10.1177/15311074261519563",
+          "source": "journal",
+          "journal": "Astrobiology",
+          "journal_id": "1557-8070",
+          "title": "Biological Impact and Backward Contamination Risks of Sample Return from Mars",
+          "url": "https://doi.org/10.1177/15311074261519563",
+          "doi": "10.1177/15311074261519563",
+          "version_id": "doi:10.1177/15311074261519563",
+          "first_seen": "2026-12-28T08:05:03.188536+00:00",
+          "publication_date": "2026-12-27",
+          "version_date": null,
+          "metadata_source": "https://api.crossref.org/works/10.1177%2F15311074261519563",
+          "affiliation_source": "https://api.crossref.org/works/10.1177%2F15311074261519563"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "journal"
+      ],
+      "journals": [
+        "Astrobiology"
+      ],
+      "source_groups": [
+        "planet"
+      ],
+      "intake_kind": "recent"
+    },
+    {
       "id": "doi:10.1029/2026gl126018",
       "doi": "10.1029/2026gl126018",
       "version_id": "doi:10.1029/2026gl126018",
       "title": "The Role of Magnetic Mineralogy and Domain State in Lunar Crustal Magnetism",
-      "abstract": "The Moon's crust preserves magnetic records relating to its dynamo and impact history, but the origin of its strongest magnetic anomalies remains enigmatic because inferred source magnetizations exceed what is achievable using known iron‐bearing lunar materials. Recent Chang'e sample studies identified impact‐derived magnetite in regolith and proposed it as a contributor to magnetic anomalies. I find that, for a given domain state, the thermoremanent magnetization recording efficiency of magnetite is somewhat less than that of iron. However, highly efficient vortex domain state grains are far more likely to occur for magnetite than iron, which is predominantly multidomain in lunar rocks and other extraterrestrial materials. Therefore, magnetite may produce strong crustal magnetization on the Moon if associated with impact melt or ejecta derived from carbonaceous impactors. Lunar regolith is too thin and well‐mixed to produce magnetic anomalies at spacecraft altitude, even if magnetite is present.",
+      "abstract": "Abstract The Moon's crust preserves magnetic records relating to its dynamo and impact history, but the origin of its strongest magnetic anomalies remains enigmatic because inferred source magnetizations exceed what is achievable using known iron‐bearing lunar materials. Recent Chang'e sample studies identified impact‐derived magnetite in regolith and proposed it as a contributor to magnetic anomalies. I find that, for a given domain state, the thermoremanent magnetization recording efficiency of magnetite is somewhat less than that of iron. However, highly efficient vortex domain state grains are far more likely to occur for magnetite than iron, which is predominantly multidomain in lunar rocks and other extraterrestrial materials. Therefore, magnetite may produce strong crustal magnetization on the Moon if associated with impact melt or ejecta derived from carbonaceous impactors. Lunar regolith is too thin and well‐mixed to produce magnetic anomalies at spacecraft altitude, even if magnetite is present.",
       "authors": [
         "Sonia M. Tikoo"
       ],
@@ -61908,8 +62114,6 @@
         "published-online": "2026-12-27",
         "published-print": "2027-01-16"
       },
-      "abstract_source": "https://api.crossref.org/works/10.1029/2026gl126018",
-      "abstract_source_type": "publisher",
       "topics": [
         "planetary",
         "surface",
@@ -61947,6 +62151,235 @@
       ],
       "journals": [
         "Geophysical Research Letters"
+      ],
+      "source_groups": [
+        "planet"
+      ],
+      "intake_kind": "recent"
+    },
+    {
+      "id": "doi:10.3847/1538-4357/aec922",
+      "doi": "10.3847/1538-4357/aec922",
+      "version_id": "doi:10.3847/1538-4357/aec922",
+      "title": "Evidence That Comet Delivery in Compact Planetary Systems Is Stellar-mass Independent",
+      "abstract": "Abstract Understanding the delivery of volatiles to exoplanets from outer system reservoirs remains critical for assessing habitability. We present a general Markov Chain framework that models the dynamical delivery of comets from exo–Kuiper belts to inner planetary systems as a function of stellar mass and planetary system architecture. Our model treats cometary orbital evolution as a diffusion process driven by gravitational scattering from planets, accounting for collision and ejection probabilities along each orbital pathway. Comparing against N -body integrations, we find order-of-magnitude agreement across a range of planetary configurations. We apply this framework to systems spanning 0.1–1 M ⊙ and find that the efficiency of cometary delivery is primarily determined by system compactness rather than stellar mass alone. Such compact systems may be expected around M dwarfs when accounting for scaling with stellar luminosity. Additionally the presence of giant planets aids ejection rather than inward scatter. When applied to specific systems including the solar system, TRAPPIST-1, and Kepler architectures, our results indicate that if system orbital separations scale with stellar properties (consistent with observations), then the fractional delivery of cometary volatiles becomes largely independent of host- star mass, though we note the importance of also considering the delivery timescales relative to the pre-main-sequence stellar lifetimes when estimating volatile budgets. This has important implications for understanding water delivery to potentially habitable planets around the most common stars in our Galaxy, as well as for contextualizing observations with JWST and upcoming surveys targeting terrestrial planets around M dwarfs.",
+      "authors": [
+        "John Chambers",
+        "Shubham Kanodia"
+      ],
+      "author_affiliations": [
+        {
+          "name": "John Chambers",
+          "institutions": [
+            "Carnegie Institution for Science"
+          ],
+          "orcid": "https://orcid.org/0000-0001-9046-2265"
+        },
+        {
+          "name": "Shubham Kanodia",
+          "institutions": [
+            "Carnegie Institution for Science"
+          ],
+          "orcid": "https://orcid.org/0000-0001-8401-4300"
+        }
+      ],
+      "institutions": [
+        "Carnegie Institution for Science"
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faec922",
+      "source": "journal",
+      "journal": "The Astrophysical Journal",
+      "journal_id": "1538-4357",
+      "source_group": "planet",
+      "categories": [],
+      "url": "https://doi.org/10.3847/1538-4357/aec922",
+      "published": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "publication_date_source": "Crossref publisher metadata",
+      "date_kind": "journal",
+      "first_seen": "2026-12-28T08:05:03.188536+00:00",
+      "updated": "2026-12-28T07:00:42Z",
+      "metadata_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faec922",
+      "relations": {},
+      "metadata_limited": false,
+      "publication_dates": {
+        "published-online": "2026-12-28",
+        "published-print": "2027-01-01"
+      },
+      "topics": [
+        "orbital",
+        "evolution"
+      ],
+      "matches": {
+        "orbital": [
+          "orbital evolution",
+          "n-body"
+        ],
+        "evolution": [
+          "orbital evolution",
+          "volatile"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：orbital evolution、n-body、volatile",
+      "tags": [
+        "宜居性 · Habitability",
+        "岩浆与挥发分 · Magma & volatiles"
+      ],
+      "method": "keyword",
+      "fit_score": 59,
+      "fit_matches": [
+        "行星轨道与演化",
+        "系外行星观测表征"
+      ],
+      "variants": [
+        {
+          "id": "doi:10.3847/1538-4357/aec922",
+          "source": "journal",
+          "journal": "The Astrophysical Journal",
+          "journal_id": "1538-4357",
+          "title": "Evidence That Comet Delivery in Compact Planetary Systems Is Stellar-mass Independent",
+          "url": "https://doi.org/10.3847/1538-4357/aec922",
+          "doi": "10.3847/1538-4357/aec922",
+          "version_id": "doi:10.3847/1538-4357/aec922",
+          "first_seen": "2026-12-28T08:05:03.188536+00:00",
+          "publication_date": "2026-12-28",
+          "version_date": null,
+          "metadata_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faec922",
+          "affiliation_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faec922"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "journal"
+      ],
+      "journals": [
+        "The Astrophysical Journal"
+      ],
+      "source_groups": [
+        "planet"
+      ],
+      "intake_kind": "recent"
+    },
+    {
+      "id": "doi:10.3847/1538-4357/aecc31",
+      "doi": "10.3847/1538-4357/aecc31",
+      "version_id": "doi:10.3847/1538-4357/aecc31",
+      "title": "Single-point Multispectral Observations of the Earth: A Linear Analysis",
+      "abstract": "Abstract Characterizing Earth-like exoplanets is among the central goals of the next generation of telescope missions and the search for life, which requires robust, physically interpretable inversion frameworks to analyze spatially unresolved light curves. A number of increasingly sophisticated inversion models have been developed, motivating complementary benchmarks with transparent physical interpretations. Here, we test the extent of information presented in Earth’s single-point multiwavelength signals that can be physically interpreted using a linear framework with year-long, deep-space DSCOVR/EPIC observations of Earth in 10 wavelength channels as a proxy for future observations. By representing the observed light curves as linear combinations of six surface and cloud reflectors, whose coverage-fraction time series are derived from ground truth, we estimate the characteristic spectra of these reflectors from Earth’s single-point light curves without explicit radiative transfer modeling, and quantify their contributions to the mean spectrum and temporal variability. The model reproduces the observed light curves with high fidelity. Among the major reflectors, low clouds dominate both the mean disk-integrated reflectance and most of its temporal variability, while high clouds become comparatively prominent in the oxygen absorption bands. The linear framework helps to quantitatively relate principal components of the light curves to surface and cloud signals, which further enhances the interpretation of the broad spatial structures recovered in two-dimensional maps. These results establish an Earth-based linear benchmark for connecting spatially unresolved, multiband light curves to major surface and cloud reflectors, complementing more detailed inversion frameworks for exoplanet characterization.",
+      "authors": [
+        "Xun Jian",
+        "Lixiang Gu",
+        "Siteng Fan",
+        "Jiani Yang",
+        "Yuk L. Yung"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Xun Jian",
+          "institutions": [
+            "Southern University of Science and Technology",
+            "California Institute of Technology"
+          ],
+          "orcid": "https://orcid.org/0009-0009-4604-9380"
+        },
+        {
+          "name": "Lixiang Gu",
+          "institutions": [
+            "Southern University of Science and Technology"
+          ],
+          "orcid": "https://orcid.org/0000-0002-3089-3706"
+        },
+        {
+          "name": "Siteng Fan",
+          "institutions": [
+            "Southern University of Science and Technology"
+          ],
+          "orcid": "https://orcid.org/0000-0002-3041-4680",
+          "name_zh": "范斯腾",
+          "name_source": "https://ess.sustech.edu.cn/wap.php?s=%2FNew-detail-id-959.html"
+        },
+        {
+          "name": "Jiani Yang",
+          "institutions": [
+            "California Institute of Technology"
+          ],
+          "orcid": "https://orcid.org/0000-0003-0037-2413"
+        },
+        {
+          "name": "Yuk L. Yung",
+          "institutions": [
+            "California Institute of Technology"
+          ],
+          "orcid": "https://orcid.org/0000-0002-4263-2562"
+        }
+      ],
+      "institutions": [
+        "Southern University of Science and Technology",
+        "California Institute of Technology"
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faecc31",
+      "source": "journal",
+      "journal": "The Astrophysical Journal",
+      "journal_id": "1538-4357",
+      "source_group": "planet",
+      "categories": [],
+      "url": "https://doi.org/10.3847/1538-4357/aecc31",
+      "published": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "publication_date_source": "Crossref publisher metadata",
+      "date_kind": "journal",
+      "first_seen": "2026-12-28T08:05:03.188536+00:00",
+      "updated": "2026-12-28T07:00:34Z",
+      "metadata_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faecc31",
+      "relations": {},
+      "metadata_limited": false,
+      "publication_dates": {
+        "published-online": "2026-12-28",
+        "published-print": "2027-01-01"
+      },
+      "topics": [],
+      "matches": {
+        "physics": [
+          "radiative transfer"
+        ]
+      },
+      "status": "candidate",
+      "reason": "关联线索：radiative transfer",
+      "tags": [
+        "云与辐射 · Clouds & radiation",
+        "海冰与表层 · Ice & surface"
+      ],
+      "method": "keyword",
+      "fit_score": 40,
+      "fit_matches": [
+        "行星大气与辐射"
+      ],
+      "variants": [
+        {
+          "id": "doi:10.3847/1538-4357/aecc31",
+          "source": "journal",
+          "journal": "The Astrophysical Journal",
+          "journal_id": "1538-4357",
+          "title": "Single-point Multispectral Observations of the Earth: A Linear Analysis",
+          "url": "https://doi.org/10.3847/1538-4357/aecc31",
+          "doi": "10.3847/1538-4357/aecc31",
+          "version_id": "doi:10.3847/1538-4357/aecc31",
+          "first_seen": "2026-12-28T08:05:03.188536+00:00",
+          "publication_date": "2026-12-28",
+          "version_date": null,
+          "metadata_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faecc31",
+          "affiliation_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faecc31"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "journal"
+      ],
+      "journals": [
+        "The Astrophysical Journal"
       ],
       "source_groups": [
         "planet"
@@ -63488,6 +63921,7 @@
       "doi:10.1126/science.adz5646",
       "doi:10.1175/jas-d-25-0238.1",
       "doi:10.1177/15311074261493349",
+      "doi:10.1177/15311074261519563",
       "doi:10.3847/1538-4357/ae1cc5",
       "doi:10.3847/1538-4357/ae21d7",
       "doi:10.3847/1538-4357/ae3d35",
@@ -63537,7 +63971,9 @@
       "doi:10.3847/1538-4357/aec4de",
       "doi:10.3847/1538-4357/aec5c6",
       "doi:10.3847/1538-4357/aec689",
+      "doi:10.3847/1538-4357/aec922",
       "doi:10.3847/1538-4357/aec947",
+      "doi:10.3847/1538-4357/aecc31",
       "doi:10.3847/2041-8213/aea906",
       "doi:10.3847/2041-8213/aeace2",
       "doi:10.3847/2041-8213/aeb00b",
@@ -63904,7 +64340,10 @@
       "doi:10.1029/2026je010059": "recent",
       "doi:10.1029/2026je010145": "recent",
       "doi:10.1029/2026je010014": "recent",
-      "doi:10.1029/2026gl126018": "recent"
+      "doi:10.1029/2026gl126018": "recent",
+      "doi:10.1177/15311074261519563": "recent",
+      "doi:10.3847/1538-4357/aec922": "recent",
+      "doi:10.3847/1538-4357/aecc31": "recent"
     },
     "policy": {
       "recent_days": 2,
@@ -63915,7 +64354,9 @@
     "last_run": "2026-12-28",
     "mode": "recent",
     "selected": [
-      "doi:10.1029/2026gl126018"
+      "doi:10.1177/15311074261519563",
+      "doi:10.3847/1538-4357/aec922",
+      "doi:10.3847/1538-4357/aecc31"
     ],
     "search_errors": []
   },
@@ -64179,16 +64620,16 @@
       "2026-11": {
         "count": 410,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1476-4687/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
         "count": 318,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
-        "through": "2026-12-27",
-        "source_url": "https://api.crossref.org/journals/1476-4687/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
+        "through": "2026-12-28",
+        "source_url": "https://api.crossref.org/journals/1476-4687/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-28%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "1095-9203": {
@@ -64244,16 +64685,16 @@
       "2026-11": {
         "count": 166,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1095-9203/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
         "count": 177,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
-        "through": "2026-12-27",
-        "source_url": "https://api.crossref.org/journals/1095-9203/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
+        "through": "2026-12-28",
+        "source_url": "https://api.crossref.org/journals/1095-9203/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-28%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "1091-6490": {
@@ -64309,16 +64750,16 @@
       "2026-11": {
         "count": 394,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1091-6490/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
         "count": 294,
         "status": "ok",
-        "checked_at": "2026-12-26T07:21:21.394839+00:00",
-        "through": "2026-12-26",
-        "source_url": "https://api.crossref.org/journals/1091-6490/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-26%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
+        "through": "2026-12-28",
+        "source_url": "https://api.crossref.org/journals/1091-6490/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-28%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "1752-0908": {
@@ -64374,16 +64815,16 @@
       "2026-11": {
         "count": 17,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1752-0908/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
         "count": 10,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
-        "through": "2026-12-27",
-        "source_url": "https://api.crossref.org/journals/1752-0908/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
+        "through": "2026-12-28",
+        "source_url": "https://api.crossref.org/journals/1752-0908/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-28%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "2397-3366": {
@@ -64439,16 +64880,16 @@
       "2026-11": {
         "count": 19,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/2397-3366/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
         "count": 15,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
-        "through": "2026-12-27",
-        "source_url": "https://api.crossref.org/journals/2397-3366/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
+        "through": "2026-12-28",
+        "source_url": "https://api.crossref.org/journals/2397-3366/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-28%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "1758-6798": {
@@ -64504,16 +64945,16 @@
       "2026-11": {
         "count": 25,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1758-6798/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
         "count": 23,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
-        "through": "2026-12-27",
-        "source_url": "https://api.crossref.org/journals/1758-6798/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
+        "through": "2026-12-28",
+        "source_url": "https://api.crossref.org/journals/1758-6798/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-28%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "1520-0469": {
@@ -64569,16 +65010,16 @@
       "2026-11": {
         "count": 12,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1520-0469/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
         "count": 18,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
-        "through": "2026-12-27",
-        "source_url": "https://api.crossref.org/journals/1520-0469/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
+        "through": "2026-12-28",
+        "source_url": "https://api.crossref.org/journals/1520-0469/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-28%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "1680-7324": {
@@ -64633,17 +65074,19 @@
       },
       "2026-11": {
         "count": 82,
-        "status": "ok",
+        "status": "error",
         "checked_at": "2026-12-27T07:18:47.228372+00:00",
         "through": "2026-11-30",
-        "source_url": "https://api.crossref.org/journals/1680-7324/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
+        "source_url": "https://api.crossref.org/journals/1680-7324/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0",
+        "last_attempt": "2026-12-28T08:24:00.009482+00:00",
+        "error": "TimeoutError"
       },
       "2026-12": {
         "count": 61,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
-        "through": "2026-12-27",
-        "source_url": "https://api.crossref.org/journals/1680-7324/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
+        "through": "2026-12-28",
+        "source_url": "https://api.crossref.org/journals/1680-7324/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-28%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "2169-8996": {
@@ -64698,17 +65141,19 @@
       },
       "2026-11": {
         "count": 100,
-        "status": "ok",
+        "status": "error",
         "checked_at": "2026-12-27T07:18:47.228372+00:00",
         "through": "2026-11-30",
-        "source_url": "https://api.crossref.org/journals/2169-8996/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
+        "source_url": "https://api.crossref.org/journals/2169-8996/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0",
+        "last_attempt": "2026-12-28T08:24:00.009482+00:00",
+        "error": "TimeoutError"
       },
       "2026-12": {
-        "count": 93,
+        "count": 96,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
-        "through": "2026-12-27",
-        "source_url": "https://api.crossref.org/journals/2169-8996/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
+        "through": "2026-12-28",
+        "source_url": "https://api.crossref.org/journals/2169-8996/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-28%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "1520-0485": {
@@ -64940,16 +65385,18 @@
       "2026-11": {
         "count": 56,
         "status": "ok",
-        "checked_at": "2026-12-26T07:21:21.394839+00:00",
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1520-0442/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
         "count": 67,
-        "status": "ok",
+        "status": "error",
         "checked_at": "2026-12-27T07:18:47.228372+00:00",
         "through": "2026-12-27",
-        "source_url": "https://api.crossref.org/journals/1520-0442/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=0"
+        "source_url": "https://api.crossref.org/journals/1520-0442/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-28%2Ctype%3Ajournal-article&rows=0",
+        "last_attempt": "2026-12-28T08:24:00.009482+00:00",
+        "error": "TimeoutError"
       }
     },
     "1432-0894": {
@@ -65005,16 +65452,16 @@
       "2026-11": {
         "count": 35,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1432-0894/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
         "count": 28,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
-        "through": "2026-12-27",
-        "source_url": "https://api.crossref.org/journals/1432-0894/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
+        "through": "2026-12-28",
+        "source_url": "https://api.crossref.org/journals/1432-0894/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-28%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "1814-9332": {
@@ -65070,16 +65517,18 @@
       "2026-11": {
         "count": 12,
         "status": "ok",
-        "checked_at": "2026-12-26T07:21:21.394839+00:00",
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1814-9332/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
         "count": 4,
-        "status": "ok",
+        "status": "error",
         "checked_at": "2026-12-27T07:18:47.228372+00:00",
         "through": "2026-12-27",
-        "source_url": "https://api.crossref.org/journals/1814-9332/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=0"
+        "source_url": "https://api.crossref.org/journals/1814-9332/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-28%2Ctype%3Ajournal-article&rows=0",
+        "last_attempt": "2026-12-28T08:24:00.009482+00:00",
+        "error": "TimeoutError"
       }
     },
     "1477-870X": {
@@ -65135,16 +65584,16 @@
       "2026-11": {
         "count": 22,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1477-870X/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
-        "count": 16,
+        "count": 17,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
-        "through": "2026-12-27",
-        "source_url": "https://api.crossref.org/journals/1477-870X/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
+        "through": "2026-12-28",
+        "source_url": "https://api.crossref.org/journals/1477-870X/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-28%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "1557-8070": {
@@ -65200,16 +65649,16 @@
       "2026-11": {
         "count": 6,
         "status": "ok",
-        "checked_at": "2026-12-26T07:21:21.394839+00:00",
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1557-8070/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
-        "count": 1,
+        "count": 2,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
-        "through": "2026-12-27",
-        "source_url": "https://api.crossref.org/journals/1557-8070/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
+        "through": "2026-12-28",
+        "source_url": "https://api.crossref.org/journals/1557-8070/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-28%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "1944-8007": {
@@ -65265,16 +65714,16 @@
       "2026-11": {
         "count": 196,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1944-8007/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
-        "count": 101,
+        "count": 112,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
-        "through": "2026-12-27",
-        "source_url": "https://api.crossref.org/journals/1944-8007/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
+        "through": "2026-12-28",
+        "source_url": "https://api.crossref.org/journals/1944-8007/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-28%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "2169-9100": {
@@ -65330,16 +65779,16 @@
       "2026-11": {
         "count": 37,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/2169-9100/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
         "count": 30,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
-        "through": "2026-12-27",
-        "source_url": "https://api.crossref.org/journals/2169-9100/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
+        "through": "2026-12-28",
+        "source_url": "https://api.crossref.org/journals/2169-9100/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-28%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "1538-4357": {
@@ -65395,16 +65844,16 @@
       "2026-11": {
         "count": 397,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/1538-4357/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
-        "count": 327,
+        "count": 338,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
-        "through": "2026-12-27",
-        "source_url": "https://api.crossref.org/journals/1538-4357/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
+        "through": "2026-12-28",
+        "source_url": "https://api.crossref.org/journals/1538-4357/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-28%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "2041-8213": {
@@ -65460,16 +65909,16 @@
       "2026-11": {
         "count": 73,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/2041-8213/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
         "count": 90,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
-        "through": "2026-12-27",
-        "source_url": "https://api.crossref.org/journals/2041-8213/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
+        "through": "2026-12-28",
+        "source_url": "https://api.crossref.org/journals/2041-8213/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-28%2Ctype%3Ajournal-article&rows=0"
       }
     },
     "0012-821X": {
@@ -65525,31 +65974,59 @@
       "2026-11": {
         "count": 27,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
         "through": "2026-11-30",
         "source_url": "https://api.crossref.org/journals/0012-821X/works?filter=from-pub-date%3A2026-11-01%2Cuntil-pub-date%3A2026-11-30%2Ctype%3Ajournal-article&rows=0"
       },
       "2026-12": {
         "count": 90,
         "status": "ok",
-        "checked_at": "2026-12-27T07:18:47.228372+00:00",
-        "through": "2026-12-27",
-        "source_url": "https://api.crossref.org/journals/0012-821X/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=0"
+        "checked_at": "2026-12-28T08:24:00.009482+00:00",
+        "through": "2026-12-28",
+        "source_url": "https://api.crossref.org/journals/0012-821X/works?filter=from-pub-date%3A2026-12-01%2Cuntil-pub-date%3A2026-12-28%2Ctype%3Ajournal-article&rows=0"
       }
     }
   },
-  "record_count": 4706,
+  "record_count": 4714,
   "merged_count": 58,
   "daily_brief": {
     "date": "2026-12-28",
-    "built_at": "2026-12-28T02:12:43.564987+00:00",
+    "built_at": "2026-12-28T08:49:35.273553+00:00",
     "review_basis": "Automated rule screening; reading review is recorded separately.",
-    "new_count": 1,
+    "new_count": 4,
     "recent_ids": [
-      "doi:10.1029/2026gl126018"
+      "doi:10.1177/15311074261519563",
+      "doi:10.1029/2026gl126018",
+      "doi:10.3847/1538-4357/aec922",
+      "doi:10.3847/1538-4357/aecc31"
     ],
     "older_ids": [],
     "updated_ids": [],
-    "source_issues": []
+    "source_issues": [
+      {
+        "name": "journal:1091-6490",
+        "status": "error"
+      },
+      {
+        "name": "journal:1752-0908",
+        "status": "error"
+      },
+      {
+        "name": "journal:1758-6798",
+        "status": "error"
+      },
+      {
+        "name": "journal:1520-0469",
+        "status": "error"
+      },
+      {
+        "name": "journal:2169-9100",
+        "status": "error"
+      },
+      {
+        "name": "journal:0012-821X",
+        "status": "error"
+      }
+    ]
   }
 }
