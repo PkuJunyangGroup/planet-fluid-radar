@@ -1,30 +1,30 @@
 {
-  "generated_at": "2027-01-01T08:11:25.323364+00:00",
+  "generated_at": "2027-01-02T07:42:09.239772+00:00",
   "ai_enabled": false,
   "sources": {
     "astro-ph.EP": {
-      "last_attempt": "2027-01-01T08:11:25.323364+00:00",
-      "last_success": "2027-01-01T08:11:25.323364+00:00",
+      "last_attempt": "2027-01-02T07:42:09.239772+00:00",
+      "last_success": "2027-01-02T07:42:09.239772+00:00",
       "status": "ok",
-      "fetched": 5
+      "fetched": 0
     },
     "physics.ao-ph": {
-      "last_attempt": "2027-01-01T08:11:25.323364+00:00",
-      "last_success": "2027-01-01T08:11:25.323364+00:00",
+      "last_attempt": "2027-01-02T07:42:09.239772+00:00",
+      "last_success": "2027-01-02T07:42:09.239772+00:00",
       "status": "ok",
-      "fetched": 4
+      "fetched": 0
     },
     "physics.geo-ph": {
-      "last_attempt": "2027-01-01T08:11:25.323364+00:00",
-      "last_success": "2027-01-01T08:11:25.323364+00:00",
+      "last_attempt": "2027-01-02T07:42:09.239772+00:00",
+      "last_success": "2027-01-02T07:42:09.239772+00:00",
       "status": "ok",
-      "fetched": 5
+      "fetched": 0
     },
     "physics.flu-dyn": {
-      "last_attempt": "2027-01-01T08:11:25.323364+00:00",
-      "last_success": "2027-01-01T08:11:25.323364+00:00",
+      "last_attempt": "2027-01-02T07:42:09.239772+00:00",
+      "last_success": "2027-01-02T07:42:09.239772+00:00",
       "status": "ok",
-      "fetched": 13
+      "fetched": 0
     }
   },
   "topics": [
@@ -835,14 +835,18 @@
       "source": "arXiv",
       "first_seen": "2027-01-01T08:11:25.323364+00:00",
       "version_changed": false,
-      "topics": [],
+      "topics": [
+        "planetary",
+        "orbital",
+        "detection"
+      ],
       "matches": {},
-      "status": "unmatched",
-      "reason": "行星科学拓展阅读",
+      "status": "candidate",
+      "reason": "Roman candidate trans-Neptunian object counts, brightness distribution and constraints on distance and radial extent, not confirmed objects. Original English abstract read; official Jan1 announcement. Submission/version date kept separately.",
       "tags": [
         "云与辐射 · Clouds & radiation"
       ],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 0,
       "fit_matches": [],
       "institutions": [
@@ -1126,12 +1130,16 @@
       "source": "arXiv",
       "first_seen": "2027-01-01T08:11:25.323364+00:00",
       "version_changed": false,
-      "topics": [],
+      "topics": [
+        "planetary",
+        "detection",
+        "evolution"
+      ],
       "matches": {},
-      "status": "unmatched",
-      "reason": "行星科学拓展阅读",
+      "status": "candidate",
+      "reason": "Simultaneous Subaru optical polarimetric and spectral differential imaging constrains candidate AB Aur b and variable accretion interpretation. Original English abstract read; official Jan1 announcement. Submission/version date kept separately.",
       "tags": [],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 0,
       "fit_matches": [],
       "institutions": [
@@ -1513,6 +1521,9 @@
       "first_seen": "2027-01-01T08:11:25.323364+00:00",
       "version_changed": false,
       "topics": [
+        "planetary",
+        "surface",
+        "chemistry",
         "evolution"
       ],
       "matches": {
@@ -1521,11 +1532,11 @@
         ]
       },
       "status": "candidate",
-      "reason": "关联线索：radiogenic",
+      "reason": "JWST Ennomos carbonates and interior aqueous alteration; existing ApJL merged with newly announced arXiv variant. Original English abstract read; official Jan1 announcement. Submission/version date kept separately.",
       "tags": [
         "海冰与表层 · Ice & surface"
       ],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 38,
       "fit_matches": [
         "系外行星观测表征"
@@ -1907,12 +1918,12 @@
       "version_changed": false,
       "topics": [],
       "matches": {},
-      "status": "unmatched",
-      "reason": "行星科学拓展阅读",
+      "status": "excluded",
+      "reason": "Original English abstract read. Gaia bulk metadata and time-origin audit; no planet-specific orbital result.",
       "tags": [
         "反演与数值方法 · Inverse & numerical methods"
       ],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 0,
       "fit_matches": [],
       "institutions": [
@@ -2198,14 +2209,18 @@
       "source": "arXiv",
       "first_seen": "2027-01-01T08:11:25.323364+00:00",
       "version_changed": false,
-      "topics": [],
+      "topics": [
+        "planetary",
+        "surface",
+        "detection"
+      ],
       "matches": {},
-      "status": "unmatched",
-      "reason": "行星科学拓展阅读",
+      "status": "candidate",
+      "reason": "Unified SDSS and SkyMapper asteroid taxonomy and compositional gradients for 566120 asteroids. Original English abstract read; official Jan1 announcement. Submission/version date kept separately.",
       "tags": [
         "云与辐射 · Clouds & radiation"
       ],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 0,
       "fit_matches": [],
       "institutions": [
@@ -95536,15 +95551,185 @@
       "method": "manual",
       "fit_score": 0,
       "fit_matches": [],
-      "institutions": [],
-      "author_affiliations": [],
-      "affiliation_status": "pending",
+      "institutions": [
+        "Caltech/IPAC, Pasadena, CA 91125, USA",
+        "Carnegie Science Observatories, Pasadena, CA 91101, USA",
+        "Department of Astronomy, Caltech, Pasadena, CA 91125, USA",
+        "Kavli Institute for Astrophysics and Space Research, MIT, Cambridge, MA 02139, USA",
+        "Center for Astrophysics || Harvard & Smithsonian, Cambridge, MA 02138, USA",
+        "Astrobiology Center, 2-21-1 Osawa, Mitaka, Tokyo 181-8588, Japan",
+        "National Astronomical Observatory of Japan, 2-21-1 Osawa, Mitaka, Tokyo 181-8588, Japan",
+        "Astronomical Science Program, Graduate University for Advanced Studies, SOKENDAI, 2-21-1 Osawa, Mitaka, Tokyo 181-8588, Japan",
+        "Okayama Observatory, Kyoto University, 3037-5 Honjo, Kamogatacho, Asakuchi, Okayama 719-0232, Japan",
+        "Department of Multi-Disciplinary Sciences, Graduate School of Arts and Sciences, The University of Tokyo, 3-8-1 Komaba, Meguro, Tokyo 153-8902, Japan",
+        "Komaba Institute for Science, The University of Tokyo, 3-8-1 Komaba, Meguro, Tokyo 153-8902, Japan",
+        "Instituto de Astrofísica de Canarias (IAC), 38205 La Laguna, Tenerife, Spain",
+        "Departamento de Astrofísica, Universidad de La Laguna (ULL), 38206 La Laguna, Tenerife, Spain",
+        "Astronomy Department, University of California, Berkeley, CA 94720, USA",
+        "School of Physics and Astronomy, University of St Andrews, St Andrews, Scotland KY16 9SS, UK",
+        "Space Telescope Science Institute, Baltimore, MD 21218, USA"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Luke G. Bouma",
+          "institutions": [
+            "Caltech/IPAC, Pasadena, CA 91125, USA",
+            "Carnegie Science Observatories, Pasadena, CA 91101, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Facundo Pérez Paolino",
+          "institutions": [
+            "Department of Astronomy, Caltech, Pasadena, CA 91125, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Lynne A. Hillenbrand",
+          "institutions": [
+            "Department of Astronomy, Caltech, Pasadena, CA 91125, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Juliana García-Mejía",
+          "institutions": [
+            "Kavli Institute for Astrophysics and Space Research, MIT, Cambridge, MA 02139, USA",
+            "Center for Astrophysics || Harvard & Smithsonian, Cambridge, MA 02138, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Allyson Bieryla",
+          "institutions": [
+            "Center for Astrophysics || Harvard & Smithsonian, Cambridge, MA 02138, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Patrick Tamburo",
+          "institutions": [
+            "Center for Astrophysics || Harvard & Smithsonian, Cambridge, MA 02138, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "David Charbonneau",
+          "institutions": [
+            "Center for Astrophysics || Harvard & Smithsonian, Cambridge, MA 02138, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "John H. Livingston",
+          "institutions": [
+            "Astrobiology Center, 2-21-1 Osawa, Mitaka, Tokyo 181-8588, Japan",
+            "National Astronomical Observatory of Japan, 2-21-1 Osawa, Mitaka, Tokyo 181-8588, Japan",
+            "Astronomical Science Program, Graduate University for Advanced Studies, SOKENDAI, 2-21-1 Osawa, Mitaka, Tokyo 181-8588, Japan"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Keisuke Isogai",
+          "institutions": [
+            "Okayama Observatory, Kyoto University, 3037-5 Honjo, Kamogatacho, Asakuchi, Okayama 719-0232, Japan",
+            "Department of Multi-Disciplinary Sciences, Graduate School of Arts and Sciences, The University of Tokyo, 3-8-1 Komaba, Meguro, Tokyo 153-8902, Japan"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Norio Narita",
+          "institutions": [
+            "Komaba Institute for Science, The University of Tokyo, 3-8-1 Komaba, Meguro, Tokyo 153-8902, Japan",
+            "Astrobiology Center, 2-21-1 Osawa, Mitaka, Tokyo 181-8588, Japan",
+            "Instituto de Astrofísica de Canarias (IAC), 38205 La Laguna, Tenerife, Spain"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Akihiko Fukui",
+          "institutions": [
+            "Komaba Institute for Science, The University of Tokyo, 3-8-1 Komaba, Meguro, Tokyo 153-8902, Japan",
+            "Instituto de Astrofísica de Canarias (IAC), 38205 La Laguna, Tenerife, Spain"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Enric Pallé",
+          "institutions": [
+            "Instituto de Astrofísica de Canarias (IAC), 38205 La Laguna, Tenerife, Spain",
+            "Departamento de Astrofísica, Universidad de La Laguna (ULL), 38206 La Laguna, Tenerife, Spain"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Felipe Murgas",
+          "institutions": [
+            "Instituto de Astrofísica de Canarias (IAC), 38205 La Laguna, Tenerife, Spain",
+            "Departamento de Astrofísica, Universidad de La Laguna (ULL), 38206 La Laguna, Tenerife, Spain"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Adolfo S. Carvalho",
+          "institutions": [
+            "Department of Astronomy, Caltech, Pasadena, CA 91125, USA",
+            "Center for Astrophysics || Harvard & Smithsonian, Cambridge, MA 02138, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Howard Isaacson",
+          "institutions": [
+            "Astronomy Department, University of California, Berkeley, CA 94720, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0002-0531-1073"
+        },
+        {
+          "name": "Jessica J. Spake",
+          "institutions": [
+            "Carnegie Science Observatories, Pasadena, CA 91101, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Luisa M. Rebull",
+          "institutions": [
+            "Caltech/IPAC, Pasadena, CA 91125, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Moira M. Jardine",
+          "institutions": [
+            "School of Physics and Astronomy, University of St Andrews, St Andrews, Scotland KY16 9SS, UK"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "David R. Ciardi",
+          "institutions": [
+            "Caltech/IPAC, Pasadena, CA 91125, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Jeff A. Valenti",
+          "institutions": [
+            "Space Telescope Science Institute, Baltimore, MD 21218, USA"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
       "intro_en": "Complex periodic variables (CPVs) are young low-mass stars whose light curves show periodic dips indicative of transiting corotating material. The origin and composition of this material are unclear.",
       "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
       "intro_kind": "abstract_excerpt",
       "intro_basis": "英文摘要节选",
       "publication_date": "2026-09-01",
       "publication_date_source": "https://arxiv.org/abs/2609.00136v2",
+      "affiliation_source": "https://arxiv.org/html/2609.00136v2",
       "version_date": "2026-12-30T17:56:47+00:00"
     },
     {
@@ -99893,13 +100078,14 @@
       "fit_matches": [],
       "institutions": [],
       "author_affiliations": [],
-      "affiliation_status": "pending",
+      "affiliation_status": "unavailable",
       "intro_en": "The Carruthers Geocorona Observatory, launched in September 2025, is NASA's first mission devoted to investigating the fundamental nature of Earth's exosphere from its distant vantage in halo orbit around the Earth-Sun Lagrange 1 (L1) point. Its primary payload, the GeoCoronal Imager, consists of two coaligned photometric imagers that measure ultraviolet Lyman-alpha emission radiance from exospheric hydrogen simultaneously at wide and narrow fields of view.",
       "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
       "intro_kind": "abstract_excerpt",
       "intro_basis": "英文摘要节选",
       "publication_date": "2026-06-23",
       "publication_date_source": "https://arxiv.org/abs/2606.24030v3",
+      "affiliation_source": "https://arxiv.org/html/2606.24030v3",
       "version_date": "2026-12-30T18:21:37+00:00"
     },
     {
@@ -100922,15 +101108,19 @@
       "method": "keyword",
       "fit_score": 0,
       "fit_matches": [],
-      "institutions": [],
+      "institutions": [
+        "\\affaDepartment of Astronomy, University of Wisconsin-Madison, Madison, Wisconsin \\affbSchool of Geography, Earth and Environmental Sciences, University of Birmingham, Birmingham, United Kingdom \\affcDepartment of Chemistry and Biochemistry, University of California, Los Angeles, California \\affdDepartment of Atmospheric and Oceanic Sciences, University of Wisconsin-Madison, Madison, Wisconsin \\affeCooperative Institute for Meteorological Satellite Studies, University of Wisconsin-Madison, Madison, Wisconsin"
+      ],
       "author_affiliations": [],
-      "affiliation_status": "pending",
+      "affiliation_status": "verified",
       "intro_en": "This study presents a novel framework for estimating the central sea-level pressure ($P_\\mathrm{c}$) of tropical cyclones (TCs) using infrared radiometers. We leverage the long-overlooked combination of high spatial resolution and sounding capability of the Moderate Resolution Imaging Spectroradiometer (MODIS) to measure warm-core anomalies in TC eyes.",
       "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
       "intro_kind": "abstract_excerpt",
       "intro_basis": "英文摘要节选",
       "publication_date": "2026-06-05",
       "publication_date_source": "https://arxiv.org/abs/2606.06408v3",
+      "author_affiliation_status": "unavailable",
+      "affiliation_source": "https://arxiv.org/html/2606.06408v3",
       "version_date": "2026-12-31T17:16:09+00:00"
     },
     {
@@ -103790,15 +103980,26 @@
       "method": "keyword",
       "fit_score": 0,
       "fit_matches": [],
-      "institutions": [],
-      "author_affiliations": [],
-      "affiliation_status": "pending",
+      "institutions": [
+        "Department of Aerospace Engineering, Embry-Riddle Aeronautical University, Prescott, AZ, 86301."
+      ],
+      "author_affiliations": [
+        {
+          "name": "Sarasija Sudharsan",
+          "institutions": [
+            "Department of Aerospace Engineering, Embry-Riddle Aeronautical University, Prescott, AZ, 86301."
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
       "intro_en": "The Wagner function describes the development of circulatory lift following a step change in effective angle of attack in two-dimensional, incompressible, inviscid flow. The present work establishes analytically that the $t^{-2}$ power-law decay of the Wagner impulse response kernel constitutes a critical boundary for convergence of the first temporal moment.",
       "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
       "intro_kind": "abstract_excerpt",
       "intro_basis": "英文摘要节选",
       "publication_date": "2026-04-18",
       "publication_date_source": "https://arxiv.org/abs/2604.16633v2",
+      "affiliation_source": "https://arxiv.org/html/2604.16633v2",
       "version_date": "2026-12-30T18:59:07+00:00"
     },
     {
@@ -104719,13 +104920,14 @@
       "fit_matches": [],
       "institutions": [],
       "author_affiliations": [],
-      "affiliation_status": "pending",
+      "affiliation_status": "unavailable",
       "intro_en": "Accurate non-invasive estimation of trans-stenotic pressure gradients remains a challenge. In clinical practice, pressure gradients are often estimated from velocity measurements using Bernoulli-based formulas, but these simplified relations do not explicitly account for how pressure losses change with the flow regime.",
       "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
       "intro_kind": "abstract_excerpt",
       "intro_basis": "英文摘要节选",
       "publication_date": "2026-03-26",
       "publication_date_source": "https://arxiv.org/abs/2603.25523v3",
+      "affiliation_source": "https://arxiv.org/html/2603.25523v3",
       "version_date": "2026-12-31T08:53:31+00:00"
     },
     {
@@ -105192,15 +105394,57 @@
       "method": "keyword",
       "fit_score": 0,
       "fit_matches": [],
-      "institutions": [],
-      "author_affiliations": [],
-      "affiliation_status": "pending",
+      "institutions": [
+        "Institute for Mechanical Systems, ETH Zurich, Zurich, Switzerland",
+        "Center for Turbulence Research, Stanford University, Stanford, USA",
+        "Department of Engineering Cybernetics, NTNU, Trondheim, Norway"
+      ],
+      "author_affiliations": [
+        {
+          "name": "James King",
+          "institutions": [
+            "Institute for Mechanical Systems, ETH Zurich, Zurich, Switzerland"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Bálint Kaszás",
+          "institutions": [
+            "Institute for Mechanical Systems, ETH Zurich, Zurich, Switzerland",
+            "Center for Turbulence Research, Stanford University, Stanford, USA"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Gergely Buza",
+          "institutions": [
+            "Institute for Mechanical Systems, ETH Zurich, Zurich, Switzerland"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "William Jussiau",
+          "institutions": [
+            "Department of Engineering Cybernetics, NTNU, Trondheim, Norway"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "George Haller",
+          "institutions": [
+            "Institute for Mechanical Systems, ETH Zurich, Zurich, Switzerland"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
       "intro_en": "We investigate the persistence and regularity of spectral submanifolds (SSMs) in high-dimensional parametric dynamical systems undergoing a Hopf bifurcation. By analyzing how resonances in the linearized spectrum near bifurcation points limit the existence and smoothness of SSMs, a phenomenon that has been mostly overlooked, we show that low-order Taylor coefficients of the SSM expansion and the associated reduced dynamics persist smoothly through the bifurcation.",
       "intro_zh": "中文导读待整理；可展开英文摘要查看研究内容。",
       "intro_kind": "abstract_excerpt",
       "intro_basis": "英文摘要节选",
       "publication_date": "2026-03-20",
       "publication_date_source": "https://arxiv.org/abs/2603.19079v3",
+      "affiliation_source": "https://arxiv.org/html/2603.19079v3",
       "version_date": "2026-12-30T11:35:28+00:00"
     },
     {
