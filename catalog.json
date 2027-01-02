@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:24:41.556844+00:00",
+  "generated_at": "2027-01-02T02:08:57.364278+00:00",
   "ai_enabled": false,
   "sources": {
     "astro-ph.EP": {
@@ -260,12 +260,12 @@
       "name": "Exoplanet.eu bibliography",
       "url": "https://exoplanet.eu/bibliography/all/",
       "status": "ok",
-      "last_attempt": "2027-01-01T16:11:55.688790+08:00",
-      "last_success": "2027-01-01T16:11:55.688790+08:00",
+      "last_attempt": "2027-01-02T10:07:00.261582+08:00",
+      "last_success": "2027-01-02T10:07:00.261582+08:00",
       "coverage_since": "2026-09-25",
-      "pages_checked": 1,
-      "fetched": 0,
-      "retained": 0,
+      "pages_checked": 2,
+      "fetched": 2,
+      "retained": 1,
       "method": "daily incremental bibliography page scan; candidate-only"
     }
   },
@@ -1056,6 +1056,408 @@
   "repository": "https://github.com/PkuJunyangGroup/planet-fluid-radar",
   "papers": [
     {
+      "id": "2612.51135",
+      "version_id": "2612.51135v1",
+      "title": "The Brightness Distribution of Faint Trans-Neptunian Object Candidates (F146 $\\approx 28$ AB) from a Single Deep, Wide-Field Roman Space Telescope Visit",
+      "abstract": "Serendipitous detections of distant solar system objects in space-based surveys can constrain the faint end of the trans-Neptunian luminosity function and the radial extent of the Kuiper belt. A single Nancy Grace Roman Space Telescope visit near the ecliptic yielded 153 trans-Neptunian object candidates as faint as F146 = 28.99 AB. Counts roughly double per magnitude from F146 = 26 to 28 ($α= 0.32 \\pm 0.09$ mag$^{-1}$). We detect 59 candidates at F146 $\\geq 28$, but declining completeness leaves any turnover unresolved. Assuming a geometric albedo of 0.10, we estimate diameters of 25--155 km (median 53 km) for the 21 candidates with distances constrained to 30--60 au. At $28 \\leq \\mathrm{F146} < 28.5$, the 95% upper limit on the fraction beyond 60 au ranges from 22% to 41%, depending on the radial model. A separate multiday Roman survey places eight brighter candidates beyond 60 au, including three at 91--100 au with estimated diameters of 160--264 km for the same albedo.",
+      "published": "2026-12-31T18:47:30Z",
+      "updated": "2026-12-31T18:47:30Z",
+      "authors": [
+        "Bryce T. Bolin",
+        "Michael W. Coughlin",
+        "Antoine Le Calloch",
+        "Argyro Sasli"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "url": "https://arxiv.org/abs/2612.51135",
+      "pdf": "https://arxiv.org/pdf/2612.51135v1",
+      "source": "arXiv",
+      "first_seen": "2027-01-01T08:11:25.323364+00:00",
+      "version_changed": false,
+      "topics": [
+        "planetary",
+        "orbital",
+        "detection"
+      ],
+      "matches": {},
+      "status": "candidate",
+      "reason": "Roman candidate trans-Neptunian object counts, brightness distribution and constraints on distance and radial extent, not confirmed objects. Original English abstract read; official Jan1 announcement. Submission/version date kept separately.",
+      "tags": [
+        "云与辐射 · Clouds & radiation"
+      ],
+      "method": "manual",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "Eureka Scientific",
+        "University of Minnesota"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Bryce T. Bolin",
+          "institutions": [
+            "Eureka Scientific"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Michael W. Coughlin",
+          "institutions": [
+            "University of Minnesota"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Antoine Le Calloch",
+          "institutions": [
+            "University of Minnesota"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Argyro Sasli",
+          "institutions": [
+            "University of Minnesota"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/pdf/2612.51135v1#page=1",
+      "publication_date": "2027-01-01",
+      "publication_date_source": "https://arxiv.org/abs/2612.51135v1",
+      "version_date": "2026-12-31T18:47:30+00:00",
+      "author_source": "https://arxiv.org/pdf/2612.51135v1#page=1",
+      "author_source_type": "author_pdf",
+      "abstract_source": "https://arxiv.org/abs/2612.51135v1",
+      "variants": [
+        {
+          "id": "2612.51135",
+          "source": "arXiv",
+          "journal": null,
+          "journal_id": null,
+          "title": "The Brightness Distribution of Faint Trans-Neptunian Object Candidates (F146 $\\approx 28$ AB) from a Single Deep, Wide-Field Roman Space Telescope Visit",
+          "url": "https://arxiv.org/abs/2612.51135",
+          "doi": "",
+          "version_id": "2612.51135v1",
+          "first_seen": "2027-01-01T08:11:25.323364+00:00",
+          "publication_date": "2027-01-01",
+          "version_date": "2026-12-31T18:47:30+00:00",
+          "metadata_source": null,
+          "affiliation_source": "https://arxiv.org/pdf/2612.51135v1#page=1"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "arXiv"
+      ],
+      "journals": [],
+      "source_groups": [],
+      "intake_kind": "recent"
+    },
+    {
+      "id": "2612.50787",
+      "version_id": "2612.50787v1",
+      "title": "Simultaneous H$α$ Polarimetric and Spectral Differential Imaging of AB Aur: A Localized H$α$ Excess at $f_1$ and the Optical Variation of AB Aur b",
+      "abstract": "AB Aur hosts a complex protoplanetary disk and an enigmatic signal widely identified as a protoplanet (AB Aur b). We present 2024 Subaru/SCExAO+VAMPIRES imaging with simultaneous narrowband H$α$ and adjacent-continuum (H$α$_cont) filters, which allows polarimetric and spectral differential imaging (PDI and SDI) on the same data set, with simultaneous SCExAO/CHARIS near-infrared imaging, and re-reduced 2021 VLT/SPHERE/ZIMPOL H$α$/continuum data. VAMPIRES detected AB Aur b in total intensity in both filters, with no large change in shape and a polarization below $24\\%$. CHARIS also detected it, whereas ZIMPOL did not. Since 2020 its optical flux has varied more than the star's, while its near-infrared brightness remained similar, suggesting they trace different components. Like the HST H$α$ variability, this is a potential signature of variable accretion. These results and earlier near-infrared and H$α$ observations are consistent with an accreting object embedded in circumplanetary material. In H$α$ polarized intensity the $S_2$ spiral, the bridge and the $f_1$ arm are detected. The $f_1$ arm follows a logarithmic spiral of sky pitch angle $67^\\circ \\pm 6^\\circ$ out to an inflection node at $29 \\pm 2$ au, beyond which it flattens to $39^\\circ \\pm 4^\\circ$. After SDI, only $f_1$ retains a likely H$α$ excess, which coincides with the brightest polarized emission at its radius in both filters and can arise from a local density or illumination enhancement scattering the stellar H$α$ line or from in-situ H$α$. The suppression of $S_2$ and the bridge and the stable stellar line-to-continuum ratio suggest that the excess is local to $f_1$ and may include an in-situ component.",
+      "published": "2026-12-31T16:03:41Z",
+      "updated": "2026-12-31T16:03:41Z",
+      "authors": [
+        "Taichi Uyama",
+        "Miles Lucas",
+        "Jun Hashimoto",
+        "Ya-Wen Tang",
+        "Yuuhiko Aoyama",
+        "Thayne Currie",
+        "Ruobing Dong",
+        "Olivier Guyon",
+        "Kellen Lawson",
+        "Julien Lozi",
+        "Maxwell Millar-Blanchaer",
+        "Barnaby Norris",
+        "Motohide Tamura",
+        "Peter Tuthill",
+        "Manxuan Zhang",
+        "Kyohoon Ahn",
+        "Jeffrey Chilcote",
+        "Vincent Deo",
+        "Tyler Groff",
+        "Nemanja Jovanovic",
+        "Sandrine Juillard",
+        "Yoshito Ono",
+        "Garima Singh",
+        "Nour Skaf",
+        "Sébastien Vievard"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM",
+        "astro-ph.SR"
+      ],
+      "url": "https://arxiv.org/abs/2612.50787",
+      "pdf": "https://arxiv.org/pdf/2612.50787v1",
+      "source": "arXiv",
+      "first_seen": "2027-01-01T08:11:25.323364+00:00",
+      "version_changed": false,
+      "topics": [
+        "planetary",
+        "detection",
+        "evolution"
+      ],
+      "matches": {},
+      "status": "candidate",
+      "reason": "Simultaneous Subaru optical polarimetric and spectral differential imaging constrains candidate AB Aur b and variable accretion interpretation. Original English abstract read; official Jan1 announcement. Submission/version date kept separately.",
+      "tags": [],
+      "method": "manual",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "Astrobiology Center, Japan",
+        "National Astronomical Observatory of Japan",
+        "University of Arizona",
+        "Subaru Telescope, National Astronomical Observatory of Japan",
+        "Academia Sinica Institute of Astronomy & Astrophysics",
+        "Sun Yat-sen University",
+        "University of Texas at San Antonio",
+        "Peking University",
+        "University of Victoria",
+        "University of Maryland, Baltimore County",
+        "NASA Goddard Space Flight Center",
+        "University of California, Santa Barbara",
+        "University of Sydney",
+        "Korea Astronomy and Space Science Institute",
+        "University of Notre Dame",
+        "Optical Sharpeners, France",
+        "California Institute of Technology",
+        "University of Hawai‘i"
+      ],
+      "author_affiliations": [
+        {
+          "name": "Taichi Uyama",
+          "institutions": [
+            "Astrobiology Center, Japan",
+            "National Astronomical Observatory of Japan"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Miles Lucas",
+          "institutions": [
+            "University of Arizona",
+            "Subaru Telescope, National Astronomical Observatory of Japan"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Jun Hashimoto",
+          "institutions": [
+            "Academia Sinica Institute of Astronomy & Astrophysics",
+            "Astrobiology Center, Japan"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Ya-Wen Tang",
+          "institutions": [
+            "Academia Sinica Institute of Astronomy & Astrophysics"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Yuuhiko Aoyama",
+          "institutions": [
+            "Sun Yat-sen University"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Thayne Currie",
+          "institutions": [
+            "University of Texas at San Antonio",
+            "Subaru Telescope, National Astronomical Observatory of Japan"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Ruobing Dong",
+          "institutions": [
+            "Peking University",
+            "University of Victoria"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Olivier Guyon",
+          "institutions": [
+            "University of Arizona",
+            "Subaru Telescope, National Astronomical Observatory of Japan",
+            "Astrobiology Center, Japan"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Kellen Lawson",
+          "institutions": [
+            "University of Maryland, Baltimore County",
+            "NASA Goddard Space Flight Center"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Julien Lozi",
+          "institutions": [
+            "Subaru Telescope, National Astronomical Observatory of Japan"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Maxwell Millar-Blanchaer",
+          "institutions": [
+            "University of California, Santa Barbara"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Barnaby Norris",
+          "institutions": [
+            "University of Sydney"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Motohide Tamura",
+          "institutions": [
+            "Astrobiology Center, Japan"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Peter Tuthill",
+          "institutions": [
+            "University of Sydney"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Manxuan Zhang",
+          "institutions": [
+            "University of California, Santa Barbara"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Kyohoon Ahn",
+          "institutions": [
+            "Subaru Telescope, National Astronomical Observatory of Japan",
+            "Korea Astronomy and Space Science Institute"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Jeffrey Chilcote",
+          "institutions": [
+            "University of Notre Dame"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Vincent Deo",
+          "institutions": [
+            "Optical Sharpeners, France",
+            "Subaru Telescope, National Astronomical Observatory of Japan"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Tyler Groff",
+          "institutions": [
+            "NASA Goddard Space Flight Center"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Nemanja Jovanovic",
+          "institutions": [
+            "California Institute of Technology"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Sandrine Juillard",
+          "institutions": [
+            "Subaru Telescope, National Astronomical Observatory of Japan",
+            "University of Arizona"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Yoshito Ono",
+          "institutions": [
+            "Subaru Telescope, National Astronomical Observatory of Japan"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Garima Singh",
+          "institutions": [
+            "Subaru Telescope, National Astronomical Observatory of Japan"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Nour Skaf",
+          "institutions": [
+            "University of Hawai‘i"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Sébastien Vievard",
+          "institutions": [
+            "Subaru Telescope, National Astronomical Observatory of Japan",
+            "University of Hawai‘i"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/pdf/2612.50787v1#page=1",
+      "publication_date": "2027-01-01",
+      "publication_date_source": "https://arxiv.org/abs/2612.50787v1",
+      "version_date": "2026-12-31T16:03:41+00:00",
+      "author_source": "https://arxiv.org/pdf/2612.50787v1#page=1",
+      "author_source_type": "author_pdf",
+      "abstract_source": "https://arxiv.org/abs/2612.50787v1",
+      "variants": [
+        {
+          "id": "2612.50787",
+          "source": "arXiv",
+          "journal": null,
+          "journal_id": null,
+          "title": "Simultaneous H$α$ Polarimetric and Spectral Differential Imaging of AB Aur: A Localized H$α$ Excess at $f_1$ and the Optical Variation of AB Aur b",
+          "url": "https://arxiv.org/abs/2612.50787",
+          "doi": "",
+          "version_id": "2612.50787v1",
+          "first_seen": "2027-01-01T08:11:25.323364+00:00",
+          "publication_date": "2027-01-01",
+          "version_date": "2026-12-31T16:03:41+00:00",
+          "metadata_source": null,
+          "affiliation_source": "https://arxiv.org/pdf/2612.50787v1#page=1"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "arXiv"
+      ],
+      "journals": [],
+      "source_groups": [],
+      "intake_kind": "recent"
+    },
+    {
       "id": "2612.50675",
       "version_id": "2612.50675v1",
       "title": "Evidence of Aqueous Alteration on the Collisionally Processed Surface of a Jupiter Trojan",
@@ -1079,10 +1481,10 @@
       "first_seen": "2026-12-31T07:56:24.026174+00:00",
       "version_changed": false,
       "topics": [
-        "evolution",
         "planetary",
         "surface",
-        "chemistry"
+        "chemistry",
+        "evolution"
       ],
       "matches": {
         "evolution": [
@@ -1090,20 +1492,16 @@
         ]
       },
       "status": "candidate",
-      "reason": "关联线索：radiogenic",
+      "reason": "JWST Ennomos carbonates and interior aqueous alteration; existing ApJL merged with newly announced arXiv variant. Original English abstract read; official Jan1 announcement. Submission/version date kept separately.",
       "tags": [
         "海冰与表层 · Ice & surface"
       ],
-      "method": "keyword",
+      "method": "manual",
       "fit_score": 38,
       "fit_matches": [
         "系外行星观测表征"
       ],
       "institutions": [
-        "Space Telescope Science Institute, 3700 San Martin Drive, Baltimore, MD 21218, USA",
-        "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, CA, USA",
-        "Department of Astronomy and Planetary Science, Northern Arizona University, Flagstaff, AZ, USA",
-        "Planetary Science Institute, Tucson, AZ, USA",
         "Space Telescope Science Institute",
         "California Institute of Technology",
         "Northern Arizona University",
@@ -1113,37 +1511,37 @@
         {
           "name": "Ian Wong",
           "institutions": [
-            "Space Telescope Science Institute, 3700 San Martin Drive, Baltimore, MD 21218, USA"
+            "Space Telescope Science Institute"
           ],
-          "orcid": "https://orcid.org/0000-0001-9665-8429"
+          "orcid": null
         },
         {
           "name": "Matthew Belyakov",
           "institutions": [
-            "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, CA, USA"
+            "California Institute of Technology"
           ],
-          "orcid": "https://orcid.org/0000-0003-4778-6170"
+          "orcid": null
         },
         {
           "name": "Joshua P. Emery",
           "institutions": [
-            "Department of Astronomy and Planetary Science, Northern Arizona University, Flagstaff, AZ, USA"
+            "Northern Arizona University"
           ],
-          "orcid": "https://orcid.org/0000-0001-9265-9475"
+          "orcid": null
         },
         {
           "name": "Michael E. Brown",
           "institutions": [
-            "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, CA, USA"
+            "California Institute of Technology"
           ],
-          "orcid": "https://orcid.org/0000-0002-8255-0545"
+          "orcid": null
         },
         {
           "name": "Keith S. Noll",
           "institutions": [
-            "Planetary Science Institute, Tucson, AZ, USA"
+            "Planetary Science Institute"
           ],
-          "orcid": "https://orcid.org/0000-0002-6013-9384"
+          "orcid": null
         },
         {
           "name": "Ian Wong",
@@ -1182,10 +1580,13 @@
         }
       ],
       "affiliation_status": "verified",
-      "affiliation_source": "https://arxiv.org/html/2612.50675v1",
+      "affiliation_source": "https://arxiv.org/pdf/2612.50675v1#page=1",
       "publication_date": "2026-12-31",
       "publication_date_source": "https://arxiv.org/abs/2612.50675v1",
       "version_date": "2026-12-31T15:16:02+00:00",
+      "author_source": "https://arxiv.org/pdf/2612.50675v1#page=1",
+      "author_source_type": "author_pdf",
+      "abstract_source": "https://arxiv.org/abs/2612.50675v1",
       "variants": [
         {
           "id": "2612.50675",
@@ -1200,7 +1601,7 @@
           "publication_date": "2026-12-31",
           "version_date": "2026-12-31T15:16:02+00:00",
           "metadata_source": null,
-          "affiliation_source": "https://arxiv.org/html/2612.50675v1"
+          "affiliation_source": "https://arxiv.org/pdf/2612.50675v1#page=1"
         },
         {
           "id": "doi:10.3847/2041-8213/aed0b5",
@@ -1231,6 +1632,130 @@
       "source_groups": [
         "planet"
       ],
+      "intake_kind": "recent"
+    },
+    {
+      "id": "2612.50200",
+      "version_id": "2612.50200v1",
+      "title": "Asteroids in full color: a unified SDSS-SkyMapper catalog and taxonomy",
+      "abstract": "Broadband colors from wide-field surveys are the main source of taxonomic information for most asteroids. Merging surveys in a common photometric system increases the size and homogeneity of color catalogs. The near-ultraviolet (near-UV) u band helps to separate the primitive complexes. We build a homogeneous catalog of asteroid colors from SDSS DR17, Stripe 82, and SkyMapper DR4, and derive probabilistic taxonomic classifications and phase-color trends. Asteroids were identified with SkyBoT ephemerides, and stationary and spurious sources were removed. The SkyMapper colors were transformed into the SDSS system and averaged with the SDSS colors. We classified the asteroids into ten taxonomic complexes with a Bayesian classifier based on four colors, and tested it by cross-validation against spectroscopic classes. The catalog provides SDSS-system colors for 566,120 asteroids (485,268 from SDSS and 152,070 from SkyMapper, with 71,218 in common). Of the 484,956 asteroids with at least two color indices, 262,346 (54.1%) received a taxonomic label. The S, C, and X complexes account for 86.6% of them. The complexes recover the expected albedo ordering and the radial compositional gradient of the main belt, although the classifier does not use albedo. The u-g color separates the C complex into groups with a flat near-UV continuum and with near-UV absorption consistent with hydrated silicates. The u-g phase slope is steepest for the silicate group and smallest for the primitive group. In g-r the primitive and X groups become bluer with phase angle. At faint magnitudes, members of the narrow complexes are increasingly assigned to broader ones. Individual asteroids with a rare-complex label require spectroscopic confirmation.",
+      "published": "2026-12-31T10:28:00Z",
+      "updated": "2026-12-31T10:28:00Z",
+      "authors": [
+        "A. Sergeyev",
+        "B. Carry",
+        "F. Tinaut-Ruano",
+        "C. Wolf",
+        "C. Onken",
+        "I. Slyusarev"
+      ],
+      "doi": "",
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "url": "https://arxiv.org/abs/2612.50200",
+      "pdf": "https://arxiv.org/pdf/2612.50200v1",
+      "source": "arXiv",
+      "first_seen": "2027-01-01T08:11:25.323364+00:00",
+      "version_changed": false,
+      "topics": [
+        "planetary",
+        "surface",
+        "detection"
+      ],
+      "matches": {},
+      "status": "candidate",
+      "reason": "Unified SDSS and SkyMapper asteroid taxonomy and compositional gradients for 566120 asteroids. Original English abstract read; official Jan1 announcement. Submission/version date kept separately.",
+      "tags": [
+        "云与辐射 · Clouds & radiation"
+      ],
+      "method": "manual",
+      "fit_score": 0,
+      "fit_matches": [],
+      "institutions": [
+        "Université Côte d’Azur, Observatoire de la Côte d’Azur, CNRS",
+        "V.N. Karazin Kharkiv National University",
+        "LIRA, Université Paris Cité, Observatoire de Paris, Université PSL, Sorbonne Université, CNRS",
+        "Australian National University"
+      ],
+      "author_affiliations": [
+        {
+          "name": "A. Sergeyev",
+          "institutions": [
+            "Université Côte d’Azur, Observatoire de la Côte d’Azur, CNRS",
+            "V.N. Karazin Kharkiv National University",
+            "LIRA, Université Paris Cité, Observatoire de Paris, Université PSL, Sorbonne Université, CNRS"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "B. Carry",
+          "institutions": [
+            "Université Côte d’Azur, Observatoire de la Côte d’Azur, CNRS"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "F. Tinaut-Ruano",
+          "institutions": [
+            "Université Côte d’Azur, Observatoire de la Côte d’Azur, CNRS"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "C. Wolf",
+          "institutions": [
+            "Australian National University"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "C. Onken",
+          "institutions": [
+            "Australian National University"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "I. Slyusarev",
+          "institutions": [
+            "V.N. Karazin Kharkiv National University"
+          ],
+          "orcid": null
+        }
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/pdf/2612.50200v1#page=1",
+      "publication_date": "2026-12-31",
+      "publication_date_source": "https://arxiv.org/abs/2612.50200v1",
+      "version_date": "2026-12-31T10:28:00+00:00",
+      "author_source": "https://arxiv.org/pdf/2612.50200v1#page=1",
+      "author_source_type": "author_pdf",
+      "abstract_source": "https://arxiv.org/abs/2612.50200v1",
+      "variants": [
+        {
+          "id": "2612.50200",
+          "source": "arXiv",
+          "journal": null,
+          "journal_id": null,
+          "title": "Asteroids in full color: a unified SDSS-SkyMapper catalog and taxonomy",
+          "url": "https://arxiv.org/abs/2612.50200",
+          "doi": "",
+          "version_id": "2612.50200v1",
+          "first_seen": "2027-01-01T08:11:25.323364+00:00",
+          "publication_date": "2026-12-31",
+          "version_date": "2026-12-31T10:28:00+00:00",
+          "metadata_source": null,
+          "affiliation_source": "https://arxiv.org/pdf/2612.50200v1#page=1"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "arXiv"
+      ],
+      "journals": [],
+      "source_groups": [],
       "intake_kind": "recent"
     },
     {
@@ -34733,6 +35258,988 @@
       "intake_kind": "recent"
     },
     {
+      "id": "2612.49222",
+      "version_id": "2612.49222v1",
+      "title": "Gaia DR4 Reveals the Retrograde Orbit and Kozai Libration of the Eccentric Giant Planet HD 4113 Ab",
+      "abstract": "High-eccentricity giant planets are natural progenitors of hot Jupiters through migration driven by von Zeipel--Lidov--Kozai (ZLK) cycles. However, testing this formation channel requires measurements of not only eccentricity but also the mutual inclination ($\\Delta I$) between the planet and perturber orbits, which cannot be constrained by radial velocities (RVs) alone. HD 4113 A hosts a highly eccentric giant planet discovered via RVs, HD 4113 Ab ($a\\simeq1.3$ au, $e\\simeq0.90$), and a directly imaged brown dwarf companion, HD 4113 C ($a\\simeq32$ au, $e\\simeq0.54$). We jointly fit the Gaia DR4 epoch astrometry, Hipparcos astrometry, and 22 years of RVs for HD 4113 A, along with the relative astrometry of C. This yields a true mass of $2.5^{+0.5}_{-0.6}\\,M_{\\rm Jup}$ for Ab and the three-dimensional orientations of both orbits. Although the sky-plane inclinations of Ab and C differ by only $\\simeq50^\\circ$, we find that Ab orbits retrograde relative to the brown dwarf, with a mutual inclination of $\\Delta I=113^{+10}_{-7}{}^\\circ$. In most posterior draws, the argument of periastron of Ab relative to the invariable plane librates about $90^\\circ$. HD 4113 Ab is therefore the first exoplanet known to librate in the Kozai resonance. The eccentricity of Ab oscillates between $\\simeq0.76$ and $\\simeq0.92$ and is near its maximum today. Even at peak eccentricity, however, the planet typically comes no closer than $\\simeq0.11$~au to its host star, too far for efficient tidal migration. These results illustrate that even sustained ZLK cycles driving a giant planet to $e\\simeq0.9$ need not lead to the formation of a hot Jupiter.",
+      "authors": [
+        "Marvin Morgan",
+        "Jerry W. Xuan",
+        "Darryl Z. Seligman"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.SR"
+      ],
+      "doi": "",
+      "published": "2026-12-30T19:09:17Z",
+      "updated": "2026-12-30T19:09:17Z",
+      "source": "arXiv",
+      "first_seen": "2027-01-02T02:05:15.003645+00:00",
+      "version_changed": false,
+      "publication_date": "2026-12-31",
+      "publication_date_source": "https://arxiv.org/abs/2612.49222v1",
+      "version_date": "2026-12-30T19:09:17Z",
+      "url": "https://arxiv.org/abs/2612.49222",
+      "pdf": "https://arxiv.org/pdf/2612.49222v1",
+      "abstract_source": "https://arxiv.org/abs/2612.49222v1",
+      "abstract_source_type": "arxiv_original",
+      "metadata_source": "https://arxiv.org/abs/2612.49222v1",
+      "announcement_date": "2027-01-01",
+      "announcement_source": "https://arxiv.org/list/astro-ph.EP/new",
+      "author_affiliations": [
+        {
+          "name": "Marvin Morgan",
+          "institutions": [
+            "University of California, Santa Barbara"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Jerry W. Xuan",
+          "institutions": [
+            "University of California, Santa Barbara"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Darryl Z. Seligman",
+          "institutions": [
+            "Michigan State University"
+          ],
+          "orcid": null
+        }
+      ],
+      "institutions": [
+        "University of California, Santa Barbara",
+        "Michigan State University"
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/pdf/2612.49222v1#page=1",
+      "author_source": "https://arxiv.org/pdf/2612.49222v1#page=1",
+      "author_source_type": "author_pdf",
+      "topics": [
+        "planetary",
+        "orbital",
+        "detection",
+        "evolution"
+      ],
+      "matches": {},
+      "status": "candidate",
+      "reason": "Gaia DR4, Hipparcos and RV joint fit of HD 4113 Ab and companion establishing retrograde mutual inclination and Kozai libration; tidal migration is not assured. Original English abstract read; official Jan1 announcement. Submission/version date kept separately.",
+      "tags": [],
+      "method": "manual",
+      "fit_score": 0,
+      "fit_matches": [],
+      "variants": [
+        {
+          "id": "2612.49222",
+          "source": "arXiv",
+          "journal": null,
+          "journal_id": null,
+          "title": "Gaia DR4 Reveals the Retrograde Orbit and Kozai Libration of the Eccentric Giant Planet HD 4113 Ab",
+          "url": "https://arxiv.org/abs/2612.49222",
+          "doi": "",
+          "version_id": "2612.49222v1",
+          "first_seen": "2027-01-02T02:05:15.003645+00:00",
+          "publication_date": "2026-12-31",
+          "version_date": "2026-12-30T19:09:17Z",
+          "metadata_source": "https://arxiv.org/abs/2612.49222v1",
+          "affiliation_source": "https://arxiv.org/pdf/2612.49222v1#page=1"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "arXiv"
+      ],
+      "journals": [],
+      "source_groups": [],
+      "intake_kind": "recent"
+    },
+    {
+      "id": "2612.49240",
+      "version_id": "2612.49240v1",
+      "title": "Organic complexity in UV-irradiated CH$_3$OH:NH$_3$ ice residues",
+      "abstract": "Meteorites contain a vast array of organic molecules, some of which may have contributed to prebiotic chemistry on early Earth. One potential source of this molecular complexity is the energetic processing of interstellar and protostellar ices, where ultraviolet (UV) radiation gives rise to radicals, driving a rich organic ice chemistry. To investigate this organic production channel, we irradiate methanol-ammonia (CH$_3$OH:NH$_3$) ice analogs under astrophysically relevant conditions, including isotopically labeled mixtures to confirm carbon and nitrogen assignments. Following UV irradiation and thermal processing, refractory organic residues are recovered and analyzed using high-resolution Orbitrap mass spectrometry. The residues contain a diverse suite of organic products, including hexamethylenetetramine (HMT) and related compounds, and are enriched in nitrogen but depleted in oxygen relative to the starting ice composition (starting ice: C/O:H/C:N/C = 1.0:5.0:0.3; residue: 5.1:1.9:0.5). We identify seventeen molecular formulas consistent with amino acids, including formulas corresponding to fifteen of the twenty proteinogenic amino acids. These include molecular formulas consistent with arginine, asparagine, and a C$_7$ amino acid that, to our knowledge, have not previously been reported in astrophysical ice analog experiments, although structural isomers cannot be distinguished by the present analysis. Eleven of these overlap with formulas reported in samples from asteroid Bennu. These results demonstrate that UV processing of ammonia-rich interstellar ice analogs produces chemically diverse, nitrogen-rich organic residues containing numerous molecular formulas consistent with amino acids, supporting interstellar ice photochemistry as a source of prebiotically relevant organic material incorporated into primitive asteroids and meteorites.",
+      "authors": [
+        "Marissa A. Maney",
+        "Mahesh Rajappan",
+        "Noam Lotem",
+        "John M. Eiler",
+        "Karin I. Öberg"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "doi": "10.3847/1538-4357/aec13c",
+      "published": "2026-12-30T19:21:36Z",
+      "updated": "2026-12-30T19:21:36Z",
+      "source": "arXiv",
+      "first_seen": "2026-12-24T07:23:57.949406+00:00",
+      "version_changed": false,
+      "publication_date": "2026-12-31",
+      "publication_date_source": "https://arxiv.org/abs/2612.49240v1",
+      "version_date": "2026-12-30T19:21:36Z",
+      "url": "https://arxiv.org/abs/2612.49240",
+      "pdf": "https://arxiv.org/pdf/2612.49240v1",
+      "abstract_source": "https://arxiv.org/abs/2612.49240v1",
+      "abstract_source_type": "arxiv_original",
+      "metadata_source": "https://arxiv.org/abs/2612.49240v1",
+      "announcement_date": "2027-01-01",
+      "announcement_source": "https://arxiv.org/list/astro-ph.EP/new",
+      "author_affiliations": [
+        {
+          "name": "Marissa A. Maney",
+          "institutions": [
+            "Center for Astrophysics | Harvard & Smithsonian"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Mahesh Rajappan",
+          "institutions": [
+            "Center for Astrophysics | Harvard & Smithsonian"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Noam Lotem",
+          "institutions": [
+            "California Institute of Technology"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "John M. Eiler",
+          "institutions": [
+            "California Institute of Technology"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Karin I. Öberg",
+          "institutions": [
+            "Center for Astrophysics | Harvard & Smithsonian"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "M. A. Maney",
+          "institutions": [
+            "Center for Astrophysics | Harvard & Smithsonian"
+          ],
+          "orcid": "https://orcid.org/0000-0001-8222-9586"
+        },
+        {
+          "name": "M. Rajappan",
+          "institutions": [
+            "Center for Astrophysics | Harvard & Smithsonian"
+          ],
+          "orcid": "https://orcid.org/0000-0003-2761-4312"
+        },
+        {
+          "name": "N. Lotem",
+          "institutions": [
+            "California Institute of Technology"
+          ],
+          "orcid": "https://orcid.org/0000-0001-5079-7482"
+        },
+        {
+          "name": "J. M. Eiler",
+          "institutions": [
+            "California Institute of Technology"
+          ],
+          "orcid": "https://orcid.org/0000-0001-5768-7593"
+        },
+        {
+          "name": "K. I. Öberg",
+          "institutions": [
+            "Center for Astrophysics | Harvard & Smithsonian"
+          ],
+          "orcid": "https://orcid.org/0000-0001-8798-1347"
+        }
+      ],
+      "institutions": [
+        "Center for Astrophysics | Harvard & Smithsonian",
+        "California Institute of Technology"
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/pdf/2612.49240v1#page=1",
+      "author_source": "https://arxiv.org/pdf/2612.49240v1#page=1",
+      "author_source_type": "author_pdf",
+      "topics": [
+        "planetary",
+        "chemistry",
+        "evolution",
+        "surface"
+      ],
+      "matches": {
+        "planetary": [
+          "photochemistry"
+        ]
+      },
+      "status": "candidate",
+      "reason": "UV processing of methanol-ammonia ice and direct formula comparison to Bennu samples; already published ApJ Dec24, link preprint. Original English abstract read; official Jan1 announcement. Submission/version date kept separately.",
+      "tags": [],
+      "method": "manual",
+      "fit_score": 42,
+      "fit_matches": [],
+      "variants": [
+        {
+          "id": "2612.49240",
+          "source": "arXiv",
+          "journal": null,
+          "journal_id": null,
+          "title": "Organic complexity in UV-irradiated CH$_3$OH:NH$_3$ ice residues",
+          "url": "https://arxiv.org/abs/2612.49240",
+          "doi": "10.3847/1538-4357/aec13c",
+          "version_id": "2612.49240v1",
+          "first_seen": "2027-01-02T02:05:15.003645+00:00",
+          "publication_date": "2026-12-31",
+          "version_date": "2026-12-30T19:21:36Z",
+          "metadata_source": "https://arxiv.org/abs/2612.49240v1",
+          "affiliation_source": "https://arxiv.org/pdf/2612.49240v1#page=1"
+        },
+        {
+          "id": "doi:10.3847/1538-4357/aec13c",
+          "source": "journal",
+          "journal": "The Astrophysical Journal",
+          "journal_id": "1538-4357",
+          "title": "Organic Complexity in UV-irradiated CH 3 OH:NH 3 Ice Residues",
+          "url": "https://doi.org/10.3847/1538-4357/aec13c",
+          "doi": "10.3847/1538-4357/aec13c",
+          "version_id": "doi:10.3847/1538-4357/aec13c",
+          "first_seen": "2026-12-24T07:23:57.949406+00:00",
+          "publication_date": "2026-12-24",
+          "version_date": null,
+          "metadata_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faec13c",
+          "affiliation_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faec13c"
+        }
+      ],
+      "match_basis": [
+        "DOI"
+      ],
+      "source_types": [
+        "arXiv",
+        "journal"
+      ],
+      "journals": [
+        "The Astrophysical Journal"
+      ],
+      "source_groups": [
+        "planet"
+      ],
+      "intake_kind": "recent"
+    },
+    {
+      "id": "2612.49162",
+      "version_id": "2612.49162v1",
+      "title": "PROTEUS: simulating the coupled interior-atmosphere evolution of rocky planets through deep time",
+      "abstract": "PROTEUS (https://proteus-framework.org) is an open-source framework that simulates the coupled evolution of the interiors and atmospheres of rocky planets and sub-Neptunes through deep time. A simulation begins in the magma ocean epoch of a young planet and ends with a solid mantle or permanently molten interior, beneath an atmosphere that is outgassed, altered, or lost. Interior structure, mantle energetics, volatile exchange, atmospheric energy balance, escape, the host star, tides, and accretion events are each modelled by a separate module. PROTEUS integrates these modules forward in time, so that each responds to the current state of the others, and derives synthetic spectra and phase curves from the evolved planet. Because the terrestrial planets of the Solar System passed through the same regime, the framework also serves to reconstruct the early Earth, Venus, Mars, and Mercury. PROTEUS is written in Python and configured through a single TOML file.",
+      "authors": [
+        "Tim Lichtenberg",
+        "Harrison Nicholls",
+        "Mara Attia",
+        "Laurent Soucasse",
+        "Patrick Bos",
+        "Mariana Sastre",
+        "Dan J. Bower",
+        "Robb Calder",
+        "Lorenzo Cesario",
+        "Emeline Decocq",
+        "Marijn R. van Dijk",
+        "Mohammad Farhat",
+        "Mark Hammond",
+        "Leoni Janssen",
+        "Tadahiro Kimura",
+        "Imre Kisvárdai",
+        "Yamila Miguel",
+        "Ioannis Panagiotou",
+        "Flavia C. Pascal",
+        "Raymond T. Pierrehumbert",
+        "Emma Postolec",
+        "Ben Riegler",
+        "Sara Seager",
+        "Oliver Shorttle",
+        "Stef Smeets",
+        "Hanno Spreeuw",
+        "Karen Stuitje",
+        "Shang-Min Tsai",
+        "Anna Grace Ulses"
+      ],
+      "categories": [
+        "astro-ph.IM",
+        "astro-ph.EP",
+        "physics.ao-ph",
+        "physics.geo-ph"
+      ],
+      "doi": "10.21105/joss.09917",
+      "published": "2026-12-29",
+      "updated": "2026-12-30T09:16:43Z",
+      "source": "arXiv",
+      "first_seen": "2027-01-02T02:05:15.003645+00:00",
+      "version_changed": false,
+      "publication_date": "2026-12-29",
+      "publication_date_source": "https://api.crossref.org/works/10.21105%2Fjoss.09917",
+      "version_date": "2026-12-30T09:16:43Z",
+      "url": "https://arxiv.org/abs/2612.49162",
+      "pdf": "https://arxiv.org/pdf/2612.49162v1",
+      "abstract_source": "https://arxiv.org/abs/2612.49162v1",
+      "abstract_source_type": "arxiv_original",
+      "metadata_source": "https://arxiv.org/abs/2612.49162v1",
+      "announcement_date": "2027-01-01",
+      "announcement_source": "https://arxiv.org/list/astro-ph.EP/new",
+      "author_affiliations": [
+        {
+          "name": "Tim Lichtenberg",
+          "institutions": [
+            "University of Groningen"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Harrison Nicholls",
+          "institutions": [
+            "University of Cambridge"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Mara Attia",
+          "institutions": [
+            "University of Groningen"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Laurent Soucasse",
+          "institutions": [
+            "imec",
+            "Netherlands eScience Center"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Patrick Bos",
+          "institutions": [
+            "University of Groningen"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Mariana Sastre",
+          "institutions": [
+            "University of Groningen"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Dan J. Bower",
+          "institutions": [
+            "ETH Zurich"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Robb Calder",
+          "institutions": [
+            "University of Cambridge"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Lorenzo Cesario",
+          "institutions": [
+            "University of Groningen"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Emeline Decocq",
+          "institutions": [
+            "University of Groningen"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Marijn R. van Dijk",
+          "institutions": [
+            "University of Groningen"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Mohammad Farhat",
+          "institutions": [
+            "University of California, Berkeley"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Mark Hammond",
+          "institutions": [
+            "University of Oxford"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Leoni Janssen",
+          "institutions": [
+            "Leiden University"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Tadahiro Kimura",
+          "institutions": [
+            "University of Tokyo",
+            "University of Groningen"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Imre Kisvárdai",
+          "institutions": [
+            "University of Groningen"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Yamila Miguel",
+          "institutions": [
+            "Leiden University",
+            "SRON Netherlands Institute for Space Research"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Ioannis Panagiotou",
+          "institutions": [
+            "University of Groningen"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Flavia C. Pascal",
+          "institutions": [
+            "University of Groningen",
+            "University of Cambridge"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Raymond T. Pierrehumbert",
+          "institutions": [
+            "University of Oxford"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Emma Postolec",
+          "institutions": [
+            "University of Groningen"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Ben Riegler",
+          "institutions": [
+            "Technical University of Munich"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Sara Seager",
+          "institutions": [
+            "Massachusetts Institute of Technology"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Oliver Shorttle",
+          "institutions": [
+            "University of Cambridge"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Stef Smeets",
+          "institutions": [
+            "Netherlands eScience Center"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Hanno Spreeuw",
+          "institutions": [
+            "Netherlands eScience Center"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Karen Stuitje",
+          "institutions": [
+            "University of Groningen"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Shang-Min Tsai",
+          "institutions": [
+            "Academia Sinica"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Anna Grace Ulses",
+          "institutions": [
+            "University of Washington"
+          ],
+          "orcid": null
+        }
+      ],
+      "institutions": [
+        "University of Groningen",
+        "University of Cambridge",
+        "imec",
+        "Netherlands eScience Center",
+        "ETH Zurich",
+        "University of California, Berkeley",
+        "University of Oxford",
+        "Leiden University",
+        "University of Tokyo",
+        "SRON Netherlands Institute for Space Research",
+        "Technical University of Munich",
+        "Massachusetts Institute of Technology",
+        "Academia Sinica",
+        "University of Washington"
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/pdf/2612.49162v1#page=1",
+      "author_source": "https://arxiv.org/pdf/2612.49162v1#page=1",
+      "author_source_type": "author_pdf",
+      "topics": [
+        "planetary",
+        "models",
+        "chemistry",
+        "evolution"
+      ],
+      "matches": {
+        "planetary": [
+          "sub neptune"
+        ],
+        "climate": [
+          "energy balance"
+        ],
+        "detection": [
+          "phase curve"
+        ],
+        "evolution": [
+          "magma ocean",
+          "mantle",
+          "volatile"
+        ]
+      },
+      "status": "candidate",
+      "reason": "PROTEUS coupled planet interior-atmosphere evolution framework with magma ocean, volatile exchange, thermal and atmospheric evolution modules; JOSS Dec29. Original English abstract read; official Jan1 announcement. Submission/version date kept separately.",
+      "tags": [
+        "光谱与相曲线 · Spectra & phase curves",
+        "岩浆与挥发分 · Magma & volatiles",
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "manual",
+      "fit_score": 56,
+      "fit_matches": [],
+      "variants": [
+        {
+          "id": "2612.49162",
+          "source": "arXiv",
+          "journal": null,
+          "journal_id": null,
+          "title": "PROTEUS: simulating the coupled interior-atmosphere evolution of rocky planets through deep time",
+          "url": "https://arxiv.org/abs/2612.49162",
+          "doi": "10.21105/joss.09917",
+          "version_id": "2612.49162v1",
+          "first_seen": "2027-01-02T02:05:15.003645+00:00",
+          "publication_date": "2026-12-29",
+          "version_date": "2026-12-30T09:16:43Z",
+          "metadata_source": "https://arxiv.org/abs/2612.49162v1",
+          "affiliation_source": "https://arxiv.org/pdf/2612.49162v1#page=1"
+        },
+        {
+          "id": "exoplanet-bib:33775",
+          "source": "exoplanet.eu",
+          "journal": "Journal of Open Source Software",
+          "journal_id": null,
+          "title": "PROTEUS: simulating the coupled interior-atmosphere evolution of rocky planets through deep time",
+          "url": "https://doi.org/10.21105/joss.09917 ",
+          "doi": "10.21105/joss.09917",
+          "version_id": "exoplanet-bib:33775",
+          "first_seen": "2027-01-02T02:05:15.003645+00:00",
+          "publication_date": "2026-12-29",
+          "version_date": null,
+          "metadata_source": "https://exoplanet.eu/bibliography/all/#publication_33775",
+          "affiliation_source": "https://arxiv.org/pdf/2612.49162v1#page=1"
+        }
+      ],
+      "match_basis": [
+        "DOI"
+      ],
+      "source_types": [
+        "arXiv",
+        "exoplanet.eu"
+      ],
+      "journals": [
+        "Journal of Open Source Software"
+      ],
+      "source_groups": [
+        "exoplanet bibliography"
+      ],
+      "intake_kind": "recent"
+    },
+    {
+      "id": "2606.05451",
+      "version_id": "2606.05451v2",
+      "title": "Ultraviolet-driven Atmospheric Degeneracies Challenge Conventional Biosignature Frameworks for Terrestrial Planets with Ultracool M Dwarf Hosts: an Archean-analog TRAPPIST-1 e Case Study",
+      "abstract": "The ultraviolet (UV) spectrum of a host star strongly shapes the atmospheric composition and potential biosignatures of its planets. This relationship may be especially important for planets orbiting TRAPPIST-1, an M8V star with substantially different published UV spectral energy distributions (SEDs). Using a one-dimensional photochemical model, we quantify how these SED uncertainties affect Archean Earth-like atmospheric analogs on TRAPPIST-1 e with and without biospheres. We emphasize Earth's Archean epoch because it represents a planet in transition from primarily abiotic to biotic controls on atmospheric composition. Different stellar spectra produce order-of-magnitude variations in the predicted abundances of CH4, CO, O2, and O3, thereby generating photochemical degeneracies that complicate the interpretation of potential biosignatures. For one TRAPPIST-1 UV reconstruction, a modeled atmosphere with abiotic deposition velocities and volcanic CH4 input can sustain simultaneous spectrally discernible CH4 and O3, yielding a potential false-positive disequilibrium biosignature. For each TRAPPIST-1 SED, surface deposition consistent with microbially mediated CO consumption allows substantial O2 and O3 accumulation even without oxygenic photosynthesis, implying that oxygen-rich atmospheres around ultracool M dwarfs may not uniquely trace oxygenic ecosystems. Across our models, CO provides important context for distinguishing between abiotic and biotic surface boundary assumptions. We show that the abundances of co-occurring CH4, CO, and O3 can vary by orders of magnitude, depending on the assumed UV SED, creating ambiguities in interpreting atmospheric biosignatures, though observability may be challenging with current capabilities. Reducing UV spectral uncertainties is therefore essential for assessing surface-to-atmosphere interactions of temperate exoplanets around ultracool M dwarfs.",
+      "authors": [
+        "Evan L. Sneed",
+        "Edward W. Schwieterman",
+        "Sarah R. Peacock",
+        "Nicholas F. Wogan",
+        "Timothy W. Lyons"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.SR"
+      ],
+      "doi": "10.3847/1538-4357/aeb937",
+      "published": "2026-06-03T21:15:43Z",
+      "updated": "2026-12-31T06:56:28Z",
+      "source": "arXiv",
+      "first_seen": "2026-12-10T15:21:54.250796+00:00",
+      "version_changed": true,
+      "publication_date": "2026-06-04",
+      "publication_date_source": "https://arxiv.org/abs/2606.05451v2",
+      "version_date": "2026-12-31T06:56:28Z",
+      "url": "https://arxiv.org/abs/2606.05451",
+      "pdf": "https://arxiv.org/pdf/2606.05451v2",
+      "abstract_source": "https://arxiv.org/abs/2606.05451v2",
+      "abstract_source_type": "arxiv_original",
+      "metadata_source": "https://arxiv.org/abs/2606.05451v2",
+      "announcement_date": "2027-01-01",
+      "announcement_source": "https://arxiv.org/list/astro-ph.EP/new",
+      "author_affiliations": [
+        {
+          "name": "Evan L. Sneed",
+          "institutions": [
+            "University of California, Riverside",
+            "Center for Astrobiology and Analog Worlds, University of California, Riverside"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Edward W. Schwieterman",
+          "institutions": [
+            "University of California, Riverside",
+            "Center for Astrobiology and Analog Worlds, University of California, Riverside",
+            "Blue Marble Space Institute of Science"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Sarah R. Peacock",
+          "institutions": [
+            "University of Maryland, Baltimore County",
+            "NASA Goddard Space Flight Center"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Nicholas F. Wogan",
+          "institutions": [
+            "SETI Institute",
+            "NASA Ames Research Center"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Timothy W. Lyons",
+          "institutions": [
+            "University of California, Riverside",
+            "Center for Astrobiology and Analog Worlds, University of California, Riverside"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Evan L. Sneed",
+          "institutions": [
+            "Department of Earth and Planetary Sciences, University of California, Riverside",
+            "Center for Astrobiology and Analog Worlds, University of California, Riverside"
+          ],
+          "orcid": "https://orcid.org/0000-0001-5290-1001",
+          "affiliation_source": "https://iopscience.iop.org/article/10.3847/1538-4357/aeb937",
+          "affiliation_checked_at": "2026-12-11"
+        },
+        {
+          "name": "Edward W. Schwieterman",
+          "institutions": [
+            "Department of Earth and Planetary Sciences, University of California, Riverside",
+            "Center for Astrobiology and Analog Worlds, University of California, Riverside",
+            "Blue Marble Space Institute of Science, Seattle, WA 98104, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0002-2949-2163",
+          "affiliation_source": "https://iopscience.iop.org/article/10.3847/1538-4357/aeb937",
+          "affiliation_checked_at": "2026-12-11"
+        },
+        {
+          "name": "Sarah R. Peacock",
+          "institutions": [
+            "University of Maryland, Baltimore County",
+            "NASA Goddard Space Flight Center, Greenbelt, MD 20771, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0002-1046-025X",
+          "affiliation_source": "https://iopscience.iop.org/article/10.3847/1538-4357/aeb937",
+          "affiliation_checked_at": "2026-12-11"
+        },
+        {
+          "name": "Nicholas F. Wogan",
+          "institutions": [
+            "SETI Institute, Mountain View, CA 94043, USA",
+            "NASA Ames Research Center, Moffett Field, CA 94035, USA"
+          ],
+          "orcid": "https://orcid.org/0000-0002-0413-3308",
+          "affiliation_source": "https://iopscience.iop.org/article/10.3847/1538-4357/aeb937",
+          "affiliation_checked_at": "2026-12-11"
+        },
+        {
+          "name": "Timothy W. Lyons",
+          "institutions": [
+            "Department of Earth and Planetary Sciences, University of California, Riverside",
+            "Center for Astrobiology and Analog Worlds, University of California, Riverside"
+          ],
+          "orcid": "https://orcid.org/0000-0001-8674-6775",
+          "affiliation_source": "https://iopscience.iop.org/article/10.3847/1538-4357/aeb937",
+          "affiliation_checked_at": "2026-12-11"
+        }
+      ],
+      "institutions": [
+        "University of California, Riverside",
+        "Center for Astrobiology and Analog Worlds, University of California, Riverside",
+        "Blue Marble Space Institute of Science",
+        "University of Maryland, Baltimore County",
+        "NASA Goddard Space Flight Center",
+        "SETI Institute",
+        "NASA Ames Research Center",
+        "Department of Earth and Planetary Sciences, University of California, Riverside",
+        "Blue Marble Space Institute of Science, Seattle, WA 98104, USA",
+        "NASA Goddard Space Flight Center, Greenbelt, MD 20771, USA",
+        "SETI Institute, Mountain View, CA 94043, USA",
+        "NASA Ames Research Center, Moffett Field, CA 94035, USA"
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/pdf/2606.05451v2#page=1",
+      "author_source": "https://arxiv.org/pdf/2606.05451v2#page=1",
+      "author_source_type": "author_pdf",
+      "topics": [
+        "planetary",
+        "chemistry",
+        "models",
+        "detection"
+      ],
+      "matches": {
+        "chemistry": [
+          "photochemical"
+        ],
+        "models": [
+          "photochemical model"
+        ],
+        "detection": [
+          "biosignature"
+        ]
+      },
+      "status": "candidate",
+      "reason": "TRAPPIST-1e archean analog photochemical sensitivity to stellar UV and biosignature degeneracy; existing ApJ Dec10 link to v2. Original English abstract read; official Jan1 announcement. Submission/version date kept separately.",
+      "tags": [
+        "海冰与表层 · Ice & surface"
+      ],
+      "method": "manual",
+      "fit_score": 49,
+      "fit_matches": [],
+      "variants": [
+        {
+          "id": "2606.05451",
+          "source": "arXiv",
+          "journal": null,
+          "journal_id": null,
+          "title": "Ultraviolet-driven Atmospheric Degeneracies Challenge Conventional Biosignature Frameworks for Terrestrial Planets with Ultracool M Dwarf Hosts: an Archean-analog TRAPPIST-1 e Case Study",
+          "url": "https://arxiv.org/abs/2606.05451",
+          "doi": "10.3847/1538-4357/aeb937",
+          "version_id": "2606.05451v2",
+          "first_seen": "2027-01-02T02:05:15.003645+00:00",
+          "publication_date": "2026-06-04",
+          "version_date": "2026-12-31T06:56:28Z",
+          "metadata_source": "https://arxiv.org/abs/2606.05451v2",
+          "affiliation_source": "https://arxiv.org/pdf/2606.05451v2#page=1"
+        },
+        {
+          "id": "doi:10.3847/1538-4357/aeb937",
+          "source": "journal",
+          "journal": "The Astrophysical Journal",
+          "journal_id": "1538-4357",
+          "title": "Ultraviolet-driven Atmospheric Degeneracies Challenge Conventional Biosignature Frameworks for Terrestrial Planets with Ultracool M Dwarf Hosts: an Archean-analog TRAPPIST-1 e Case Study",
+          "url": "https://doi.org/10.3847/1538-4357/aeb937",
+          "doi": "10.3847/1538-4357/aeb937",
+          "version_id": "doi:10.3847/1538-4357/aeb937",
+          "first_seen": "2026-12-10T15:21:54.250796+00:00",
+          "publication_date": "2026-12-10",
+          "version_date": null,
+          "metadata_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faeb937",
+          "affiliation_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faeb937"
+        },
+        {
+          "id": "exoplanet-bib:32499",
+          "source": "exoplanet.eu",
+          "journal": "ApJ",
+          "journal_id": null,
+          "title": "Ultraviolet-Driven Atmospheric Degeneracies Challenge Conventional Biosignature Frameworks for Terrestrial Planets with Ultracool M Dwarf Hosts: An Archean-Analog TRAPPIST-1 e Case Study",
+          "url": "http://dx.doi.org/10.3847/1538-4357/aeb937 ",
+          "doi": "10.3847/1538-4357/aeb937",
+          "version_id": "exoplanet-bib:32499",
+          "first_seen": "2026-12-12T00:21:51.873362+08:00",
+          "publication_date": "2026",
+          "version_date": null,
+          "metadata_source": "https://exoplanet.eu/bibliography/all/#publication_32499",
+          "affiliation_source": null
+        }
+      ],
+      "match_basis": [
+        "DOI",
+        "DOI"
+      ],
+      "source_types": [
+        "arXiv",
+        "journal",
+        "exoplanet.eu"
+      ],
+      "journals": [
+        "The Astrophysical Journal",
+        "ApJ"
+      ],
+      "source_groups": [
+        "planet",
+        "exoplanet bibliography"
+      ],
+      "intake_kind": "recent"
+    },
+    {
+      "id": "2612.09506",
+      "version_id": "2612.09506v2",
+      "title": "Helium-silicate miscibility in super-Earths and sub-Neptunes",
+      "abstract": "Sub-Neptunes and super-Earths are thought to form with primordial hydrogen-helium envelopes above silicate magma oceans. Helium, about a quarter of such an envelope's mass, is usually treated as weakly soluble, yet its solubility is known only far below the temperatures of their mantle-envelope boundaries. We perform two-phase coexistence simulations of fluid helium and silicate melt across 2000-10,000 K and 0.1-140 GPa, using a machine-learning inter-atomic potential trained on r$^2$SCAN density functional theory. Although helium is a noble gas, we find that it becomes completely miscible with the melt at high temperature, and compression can restore phase separation. The fitted pressure at which a miscibility gap opens rises from approximately 2 GPa at 7,000 K to 40 GPa at 10,000 K, opposite to the reported pressure dependence of hydrogen-silicate miscibility. Below this miscibility temperature, helium dissolves at a cost in enthalpy that entropy overcomes with heating, so its solubility rises steeply and, even at 6000 K, reaches up to an order of magnitude more than planetary evolution models assume today. The mantle-envelope boundaries of young planets may start in the one-phase regime, so magma oceans could dissolve helium without a thermodynamic limit. Both hydrogen and helium may then be completely miscible with magma oceans. If so, helium might exsolve first and hydrogen later as a planet cools. Even without atmospheric loss, this may cause the atmosphere's hydrogen-to-helium ratio to first fall and then rise over time. The abundance of chemically inert helium may thus have observable imprints of such atmosphere-interior interactions.",
+      "authors": [
+        "Akash Gupta",
+        "Jie Deng"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "physics.chem-ph",
+        "physics.comp-ph",
+        "physics.geo-ph"
+      ],
+      "doi": "",
+      "published": "2026-12-06T08:22:47Z",
+      "updated": "2026-12-30T20:36:20Z",
+      "source": "arXiv",
+      "first_seen": "2027-01-02T02:05:15.003645+00:00",
+      "version_changed": true,
+      "publication_date": "2026-12-06",
+      "publication_date_source": "https://arxiv.org/abs/2612.09506v2",
+      "version_date": "2026-12-30T20:36:20Z",
+      "url": "https://arxiv.org/abs/2612.09506",
+      "pdf": "https://arxiv.org/pdf/2612.09506v2",
+      "abstract_source": "https://arxiv.org/abs/2612.09506v2",
+      "abstract_source_type": "arxiv_original",
+      "metadata_source": "https://arxiv.org/abs/2612.09506v2",
+      "announcement_date": "2027-01-01",
+      "announcement_source": "https://arxiv.org/list/astro-ph.EP/new",
+      "author_affiliations": [
+        {
+          "name": "Akash Gupta",
+          "institutions": [
+            "Princeton University, Department of Astrophysical Sciences",
+            "Princeton University, Department of Geosciences"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Jie Deng",
+          "institutions": [
+            "Princeton University, Department of Geosciences"
+          ],
+          "orcid": null
+        }
+      ],
+      "institutions": [
+        "Princeton University, Department of Astrophysical Sciences",
+        "Princeton University, Department of Geosciences"
+      ],
+      "affiliation_status": "verified",
+      "affiliation_source": "https://arxiv.org/pdf/2612.09506v2#page=1",
+      "author_source": "https://arxiv.org/pdf/2612.09506v2#page=1",
+      "author_source_type": "author_pdf",
+      "topics": [
+        "planetary",
+        "chemistry",
+        "models",
+        "evolution"
+      ],
+      "matches": {
+        "planetary": [
+          "sub neptune"
+        ],
+        "evolution": [
+          "planetary evolution",
+          "magma ocean",
+          "mantle"
+        ]
+      },
+      "status": "candidate",
+      "reason": "Two-phase ab initio-trained simulations of helium-silicate miscibility and pressure-temperature dependence for super-Earth and sub-Neptune evolution. Original English abstract read; official Jan1 announcement. Submission/version date kept separately.",
+      "tags": [
+        "岩浆与挥发分 · Magma & volatiles",
+        "反演与数值方法 · Inverse & numerical methods"
+      ],
+      "method": "manual",
+      "fit_score": 46,
+      "fit_matches": [],
+      "variants": [
+        {
+          "id": "2612.09506",
+          "source": "arXiv",
+          "journal": null,
+          "journal_id": null,
+          "title": "Helium-silicate miscibility in super-Earths and sub-Neptunes",
+          "url": "https://arxiv.org/abs/2612.09506",
+          "doi": "",
+          "version_id": "2612.09506v2",
+          "first_seen": "2027-01-02T02:05:15.003645+00:00",
+          "publication_date": "2026-12-06",
+          "version_date": "2026-12-30T20:36:20Z",
+          "metadata_source": "https://arxiv.org/abs/2612.09506v2",
+          "affiliation_source": "https://arxiv.org/pdf/2612.09506v2#page=1"
+        }
+      ],
+      "match_basis": [],
+      "source_types": [
+        "arXiv"
+      ],
+      "journals": [],
+      "source_groups": [],
+      "intake_kind": "recent"
+    },
+    {
       "id": "doi:10.1038/s41561-026-02094-y",
       "doi": "10.1038/s41561-026-02094-y",
       "version_id": "doi:10.1038/s41561-026-02094-y",
@@ -61176,175 +62683,6 @@
       "intake_kind": "recent"
     },
     {
-      "id": "doi:10.3847/1538-4357/aeb937",
-      "doi": "10.3847/1538-4357/aeb937",
-      "version_id": "doi:10.3847/1538-4357/aeb937",
-      "title": "Ultraviolet-driven Atmospheric Degeneracies Challenge Conventional Biosignature Frameworks for Terrestrial Planets with Ultracool M Dwarf Hosts: an Archean-analog TRAPPIST-1 e Case Study",
-      "abstract": "Abstract The ultraviolet (UV) spectrum of a host star strongly shapes the atmospheric composition and potential biosignatures of its planets. This relationship may be especially important for the planets orbiting TRAPPIST-1, an M8V star with substantially different published UV spectral energy distributions (SEDs). Using a one-dimensional photochemical model, we quantify how these SED uncertainties affect Archean Earth-like atmospheric analogs on TRAPPIST-1 e with and without biospheres. We emphasize Earth’s Archean epoch because it represents a planet in transition from primarily abiotic to biotic controls on atmospheric composition. Different stellar spectra produce order-of-magnitude variations in the predicted abundances of CH 4 , CO, O 2 , and O 3 , thereby generating photochemical degeneracies that complicate the interpretation of potential biosignatures. For one TRAPPIST-1 UV reconstruction, a modeled atmosphere with abiotic deposition velocities and volcanic CH 4 input can sustain simultaneous spectrally discernible CH 4 and O 3 , yielding a potential false-positive disequilibrium biosignature. For each TRAPPIST-1 SED, surface deposition consistent with microbially mediated CO consumption allows for substantial O 2 and O 3 accumulation even without oxygenic photosynthesis, implying that oxygen-rich atmospheres around ultracool M dwarfs may not uniquely trace oxygenic ecosystems. Across our models, CO provides important context for distinguishing between abiotic and biotic surface boundary assumptions. Overall, we show that the abundances of co-occurring CH 4 , CO, and O 3 can vary by orders of magnitude, depending on the assumed UV SED, creating ambiguities in interpreting atmospheric biosignatures, though observability may be challenging with current capabilities. Reducing UV spectral uncertainties is therefore essential for assessing surface-to-atmosphere interactions of temperate exoplanets around ultracool M dwarfs.",
-      "authors": [
-        "Evan L. Sneed",
-        "Edward W. Schwieterman",
-        "Sarah R. Peacock",
-        "Nicholas F. Wogan",
-        "Timothy W. Lyons"
-      ],
-      "author_affiliations": [
-        {
-          "name": "Evan L. Sneed",
-          "institutions": [
-            "Department of Earth and Planetary Sciences, University of California, Riverside",
-            "Center for Astrobiology and Analog Worlds, University of California, Riverside"
-          ],
-          "orcid": "https://orcid.org/0000-0001-5290-1001",
-          "affiliation_source": "https://iopscience.iop.org/article/10.3847/1538-4357/aeb937",
-          "affiliation_checked_at": "2026-12-11"
-        },
-        {
-          "name": "Edward W. Schwieterman",
-          "institutions": [
-            "Department of Earth and Planetary Sciences, University of California, Riverside",
-            "Center for Astrobiology and Analog Worlds, University of California, Riverside",
-            "Blue Marble Space Institute of Science, Seattle, WA 98104, USA"
-          ],
-          "orcid": "https://orcid.org/0000-0002-2949-2163",
-          "affiliation_source": "https://iopscience.iop.org/article/10.3847/1538-4357/aeb937",
-          "affiliation_checked_at": "2026-12-11"
-        },
-        {
-          "name": "Sarah R. Peacock",
-          "institutions": [
-            "University of Maryland, Baltimore County",
-            "NASA Goddard Space Flight Center, Greenbelt, MD 20771, USA"
-          ],
-          "orcid": "https://orcid.org/0000-0002-1046-025X",
-          "affiliation_source": "https://iopscience.iop.org/article/10.3847/1538-4357/aeb937",
-          "affiliation_checked_at": "2026-12-11"
-        },
-        {
-          "name": "Nicholas F. Wogan",
-          "institutions": [
-            "SETI Institute, Mountain View, CA 94043, USA",
-            "NASA Ames Research Center, Moffett Field, CA 94035, USA"
-          ],
-          "orcid": "https://orcid.org/0000-0002-0413-3308",
-          "affiliation_source": "https://iopscience.iop.org/article/10.3847/1538-4357/aeb937",
-          "affiliation_checked_at": "2026-12-11"
-        },
-        {
-          "name": "Timothy W. Lyons",
-          "institutions": [
-            "Department of Earth and Planetary Sciences, University of California, Riverside",
-            "Center for Astrobiology and Analog Worlds, University of California, Riverside"
-          ],
-          "orcid": "https://orcid.org/0000-0001-8674-6775",
-          "affiliation_source": "https://iopscience.iop.org/article/10.3847/1538-4357/aeb937",
-          "affiliation_checked_at": "2026-12-11"
-        }
-      ],
-      "institutions": [
-        "Department of Earth and Planetary Sciences, University of California, Riverside",
-        "Center for Astrobiology and Analog Worlds, University of California, Riverside",
-        "Blue Marble Space Institute of Science, Seattle, WA 98104, USA",
-        "University of Maryland, Baltimore County",
-        "NASA Goddard Space Flight Center, Greenbelt, MD 20771, USA",
-        "SETI Institute, Mountain View, CA 94043, USA",
-        "NASA Ames Research Center, Moffett Field, CA 94035, USA"
-      ],
-      "affiliation_status": "verified",
-      "affiliation_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faeb937",
-      "source": "journal",
-      "journal": "The Astrophysical Journal",
-      "journal_id": "1538-4357",
-      "source_group": "planet",
-      "categories": [],
-      "url": "https://doi.org/10.3847/1538-4357/aeb937",
-      "published": "2026-12-10",
-      "publication_date": "2026-12-10",
-      "publication_date_source": "Crossref publisher metadata",
-      "date_kind": "journal",
-      "first_seen": "2026-12-10T15:21:54.250796+00:00",
-      "updated": "2026-12-10T13:19:37Z",
-      "metadata_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faeb937",
-      "relations": {},
-      "metadata_limited": false,
-      "publication_dates": {
-        "published-online": "2026-12-10",
-        "published-print": "2026-12-20"
-      },
-      "topics": [
-        "chemistry",
-        "models",
-        "detection"
-      ],
-      "matches": {
-        "chemistry": [
-          "photochemical"
-        ],
-        "models": [
-          "photochemical model"
-        ],
-        "detection": [
-          "biosignature"
-        ]
-      },
-      "status": "candidate",
-      "reason": "关联线索：photochemical、photochemical model、biosignature",
-      "tags": [
-        "海冰与表层 · Ice & surface"
-      ],
-      "method": "keyword",
-      "fit_score": 49,
-      "fit_matches": [],
-      "variants": [
-        {
-          "id": "doi:10.3847/1538-4357/aeb937",
-          "source": "journal",
-          "journal": "The Astrophysical Journal",
-          "journal_id": "1538-4357",
-          "title": "Ultraviolet-driven Atmospheric Degeneracies Challenge Conventional Biosignature Frameworks for Terrestrial Planets with Ultracool M Dwarf Hosts: an Archean-analog TRAPPIST-1 e Case Study",
-          "url": "https://doi.org/10.3847/1538-4357/aeb937",
-          "doi": "10.3847/1538-4357/aeb937",
-          "version_id": "doi:10.3847/1538-4357/aeb937",
-          "first_seen": "2026-12-10T15:21:54.250796+00:00",
-          "publication_date": "2026-12-10",
-          "version_date": null,
-          "metadata_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faeb937",
-          "affiliation_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faeb937"
-        },
-        {
-          "id": "exoplanet-bib:32499",
-          "source": "exoplanet.eu",
-          "journal": "ApJ",
-          "journal_id": null,
-          "title": "Ultraviolet-Driven Atmospheric Degeneracies Challenge Conventional Biosignature Frameworks for Terrestrial Planets with Ultracool M Dwarf Hosts: An Archean-Analog TRAPPIST-1 e Case Study",
-          "url": "http://dx.doi.org/10.3847/1538-4357/aeb937 ",
-          "doi": "10.3847/1538-4357/aeb937",
-          "version_id": "exoplanet-bib:32499",
-          "first_seen": "2026-12-12T00:21:51.873362+08:00",
-          "publication_date": "2026",
-          "version_date": null,
-          "metadata_source": "https://exoplanet.eu/bibliography/all/#publication_32499",
-          "affiliation_source": null
-        }
-      ],
-      "match_basis": [
-        "DOI"
-      ],
-      "source_types": [
-        "journal",
-        "exoplanet.eu"
-      ],
-      "journals": [
-        "The Astrophysical Journal",
-        "ApJ"
-      ],
-      "source_groups": [
-        "planet",
-        "exoplanet bibliography"
-      ],
-      "intake_kind": "recent"
-    },
-    {
       "id": "doi:10.3847/1538-4357/aebf75",
       "doi": "10.3847/1538-4357/aebf75",
       "version_id": "doi:10.3847/1538-4357/aebf75",
@@ -65812,142 +67150,6 @@
       "intake_kind": "recent"
     },
     {
-      "id": "doi:10.3847/1538-4357/aec13c",
-      "doi": "10.3847/1538-4357/aec13c",
-      "version_id": "doi:10.3847/1538-4357/aec13c",
-      "title": "Organic Complexity in UV-irradiated CH 3 OH:NH 3 Ice Residues",
-      "abstract": "Abstract Meteorites contain a vast array of organic molecules, some of which may have contributed to prebiotic chemistry on early Earth. One potential source of this molecular complexity is the energetic processing of interstellar and protostellar ices, where ultraviolet (UV) radiation gives rise to radicals, driving a rich organic ice chemistry. To investigate this organic production channel, we irradiate methanol–ammonia (CH 3 OH:NH 3 ) ice analogs under astrophysically relevant conditions, including isotopically labeled mixtures to confirm carbon and nitrogen assignments. Following UV irradiation and thermal processing, refractory organic residues are recovered and analyzed using high-resolution Orbitrap mass spectrometry. The residues contain a diverse suite of organic products, including hexamethylenetetramine (HMT) and related compounds, and are enriched in nitrogen but depleted in oxygen relative to the starting ice composition (starting ice: C/O:H/C:N/C = 1.0:5.0:0.3; residue: 5.1:1.9:0.5). We identify 17 molecular formulae consistent with amino acids, including formulae corresponding to 15 of the 20 proteinogenic amino acids. These include molecular formulae consistent with arginine, asparagine, and a C 7 amino acid that, to our knowledge, have not previously been reported in astrophysical ice analog experiments, although structural isomers cannot be distinguished by the present analysis. Eleven of these overlap with formulae reported in samples from asteroid Bennu. These results demonstrate that UV processing of ammonia-rich interstellar ice analogs produces chemically diverse, nitrogen-rich organic residues containing numerous molecular formulae consistent with amino acids, supporting interstellar ice photochemistry as a source of prebiotically relevant organic material incorporated into primitive asteroids and meteorites.",
-      "authors": [
-        "M. A. Maney",
-        "M. Rajappan",
-        "N. Lotem",
-        "J. M. Eiler",
-        "K. I. Öberg"
-      ],
-      "author_affiliations": [
-        {
-          "name": "M. A. Maney",
-          "institutions": [
-            "Center for Astrophysics | Harvard & Smithsonian"
-          ],
-          "orcid": "https://orcid.org/0000-0001-8222-9586"
-        },
-        {
-          "name": "M. Rajappan",
-          "institutions": [
-            "Center for Astrophysics | Harvard & Smithsonian"
-          ],
-          "orcid": "https://orcid.org/0000-0003-2761-4312"
-        },
-        {
-          "name": "N. Lotem",
-          "institutions": [
-            "California Institute of Technology"
-          ],
-          "orcid": "https://orcid.org/0000-0001-5079-7482"
-        },
-        {
-          "name": "J. M. Eiler",
-          "institutions": [
-            "California Institute of Technology"
-          ],
-          "orcid": "https://orcid.org/0000-0001-5768-7593"
-        },
-        {
-          "name": "K. I. Öberg",
-          "institutions": [
-            "Center for Astrophysics | Harvard & Smithsonian"
-          ],
-          "orcid": "https://orcid.org/0000-0001-8798-1347"
-        }
-      ],
-      "institutions": [
-        "Center for Astrophysics | Harvard & Smithsonian",
-        "California Institute of Technology"
-      ],
-      "affiliation_status": "verified",
-      "affiliation_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faec13c",
-      "source": "journal",
-      "journal": "The Astrophysical Journal",
-      "journal_id": "1538-4357",
-      "source_group": "planet",
-      "categories": [],
-      "url": "https://doi.org/10.3847/1538-4357/aec13c",
-      "published": "2026-12-24",
-      "publication_date": "2026-12-24",
-      "publication_date_source": "Crossref publisher metadata",
-      "date_kind": "journal",
-      "first_seen": "2026-12-24T07:23:57.949406+00:00",
-      "updated": "2026-12-24T07:02:07Z",
-      "metadata_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faec13c",
-      "relations": {
-        "is-supplemented-by": [
-          {
-            "id-type": "doi",
-            "id": "10.5281/zenodo.25025560",
-            "asserted-by": "subject"
-          }
-        ],
-        "has-part": [
-          {
-            "id-type": "doi",
-            "id": "https://doi.org/10.3847/1538-4357/aec13c/data1",
-            "asserted-by": "subject"
-          }
-        ]
-      },
-      "metadata_limited": false,
-      "publication_dates": {
-        "published-online": "2026-12-24",
-        "published-print": "2027-01-01"
-      },
-      "topics": [
-        "planetary",
-        "chemistry",
-        "surface",
-        "evolution"
-      ],
-      "matches": {
-        "planetary": [
-          "photochemistry"
-        ]
-      },
-      "status": "candidate",
-      "reason": "Lab UV irradiated methanol-ammonia ice residues overlap formulae in Bennu, directly relevant to primitive asteroid organic evolution; structures not uniquely identified.",
-      "tags": [],
-      "method": "manual",
-      "fit_score": 42,
-      "fit_matches": [],
-      "variants": [
-        {
-          "id": "doi:10.3847/1538-4357/aec13c",
-          "source": "journal",
-          "journal": "The Astrophysical Journal",
-          "journal_id": "1538-4357",
-          "title": "Organic Complexity in UV-irradiated CH 3 OH:NH 3 Ice Residues",
-          "url": "https://doi.org/10.3847/1538-4357/aec13c",
-          "doi": "10.3847/1538-4357/aec13c",
-          "version_id": "doi:10.3847/1538-4357/aec13c",
-          "first_seen": "2026-12-24T07:23:57.949406+00:00",
-          "publication_date": "2026-12-24",
-          "version_date": null,
-          "metadata_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faec13c",
-          "affiliation_source": "https://api.crossref.org/works/10.3847%2F1538-4357%2Faec13c"
-        }
-      ],
-      "match_basis": [],
-      "source_types": [
-        "journal"
-      ],
-      "journals": [
-        "The Astrophysical Journal"
-      ],
-      "source_groups": [
-        "planet"
-      ],
-      "intake_kind": "recent"
-    },
-    {
       "id": "doi:10.3847/1538-4357/aebf92",
       "doi": "10.3847/1538-4357/aebf92",
       "version_id": "doi:10.3847/1538-4357/aebf92",
@@ -69854,6 +71056,7 @@
       "2605.18264",
       "2605.23307",
       "2605.31091",
+      "2606.05451",
       "2606.16340",
       "2606.18100",
       "2606.18338",
@@ -69986,6 +71189,7 @@
       "2611.41872",
       "2611.41912",
       "2612.02692",
+      "2612.09506",
       "2612.10883",
       "2612.11076",
       "2612.11278",
@@ -70076,6 +71280,13 @@
       "2612.49139",
       "2612.49142",
       "2612.49143",
+      "2612.49162",
+      "2612.49222",
+      "2612.49240",
+      "2612.50200",
+      "2612.50675",
+      "2612.50787",
+      "2612.51135",
       "doi:10.1029/2025je009191",
       "doi:10.1029/2025je009300",
       "doi:10.1029/2025je009316",
@@ -70215,7 +71426,8 @@
       "exoplanet-bib:33586",
       "exoplanet-bib:33588",
       "exoplanet-bib:33610",
-      "exoplanet-bib:33696"
+      "exoplanet-bib:33696",
+      "exoplanet-bib:33775"
     ],
     "kinds": {
       "doi:10.3847/1538-4357/ae3d35": "one_year_fallback",
@@ -70596,7 +71808,17 @@
       "2612.33473": "recent",
       "doi:10.1029/2025je009344": "recent",
       "2612.02692": "recent",
-      "exoplanet-bib:33588": "recent"
+      "exoplanet-bib:33588": "recent",
+      "2612.49222": "recent",
+      "2612.49240": "recent",
+      "2612.50200": "recent",
+      "2612.50787": "recent",
+      "2612.51135": "recent",
+      "2612.49162": "recent",
+      "2606.05451": "recent",
+      "2612.09506": "recent",
+      "2612.50675": "recent",
+      "exoplanet-bib:33775": "recent"
     },
     "policy": {
       "recent_days": 2,
@@ -70604,9 +71826,16 @@
       "min_fallback_score": 65,
       "max_fallback": 3
     },
-    "last_run": "2027-01-01",
-    "mode": "one_year_fallback",
-    "selected": [],
+    "last_run": "2027-01-02",
+    "mode": "recent",
+    "selected": [
+      "2612.49222",
+      "2612.50200",
+      "2612.50787",
+      "2612.51135",
+      "2612.49162",
+      "2612.09506"
+    ],
     "search_errors": []
   },
   "topic_filter_ids": [
@@ -72361,25 +73590,18 @@
       }
     }
   },
-  "record_count": 4893,
-  "merged_count": 63,
+  "record_count": 4899,
+  "merged_count": 66,
   "daily_brief": {
-    "date": "2027-01-01",
-    "built_at": "2027-01-01T08:24:41.557059+00:00",
+    "date": "2027-01-02",
+    "built_at": "2027-01-02T02:08:57.364390+00:00",
     "review_basis": "Automated rule screening; reading review is recorded separately.",
-    "new_count": 9,
-    "recent_ids": [
-      "2612.02692",
-      "doi:10.1029/2025je009344"
-    ],
+    "new_count": 3,
+    "recent_ids": [],
     "older_ids": [
-      "2612.47295",
-      "2612.47433",
-      "2612.47604",
-      "2612.47732",
-      "2612.47886",
-      "2612.47377",
-      "2612.33473"
+      "2612.49222",
+      "2612.49162",
+      "2612.09506"
     ],
     "updated_ids": [],
     "source_issues": []

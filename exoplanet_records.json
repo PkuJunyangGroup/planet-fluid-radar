@@ -1,20 +1,269 @@
 {
-  "generated_at": "2027-01-01T16:11:55.688790+08:00",
+  "generated_at": "2027-01-02T10:07:00.261582+08:00",
   "sources": {
     "exoplanet.eu": {
       "name": "Exoplanet.eu bibliography",
       "url": "https://exoplanet.eu/bibliography/all/",
       "status": "ok",
-      "last_attempt": "2027-01-01T16:11:55.688790+08:00",
-      "last_success": "2027-01-01T16:11:55.688790+08:00",
+      "last_attempt": "2027-01-02T10:07:00.261582+08:00",
+      "last_success": "2027-01-02T10:07:00.261582+08:00",
       "coverage_since": "2026-09-25",
-      "pages_checked": 1,
-      "fetched": 0,
-      "retained": 0,
+      "pages_checked": 2,
+      "fetched": 2,
+      "retained": 1,
       "method": "daily incremental bibliography page scan; candidate-only"
     }
   },
   "papers": [
+    {
+      "id": "exoplanet-bib:33775",
+      "version_id": "exoplanet-bib:33775",
+      "exoplanet_id": "33775",
+      "title": "PROTEUS: simulating the coupled interior-atmosphere evolution of rocky planets through deep time",
+      "abstract": "",
+      "authors": [
+        "LICHTENBERG T.",
+        "NICHOLS H.",
+        "ATTA M.",
+        "SOUCASSE L.",
+        "BOS P."
+      ],
+      "source": "exoplanet.eu",
+      "source_group": "exoplanet bibliography",
+      "journal": "Open Journal of Astrophysics",
+      "url": "https://doi.org/10.21105/joss.09917 ",
+      "doi": "10.21105/joss.09917",
+      "publication_date": "2027",
+      "published": "2027",
+      "publication_date_source": "Exoplanet.eu bibliography",
+      "date_kind": "bibliography",
+      "first_seen": "2027-01-02T02:05:15.003645+00:00",
+      "updated": "2027-01-01",
+      "metadata_source": "https://exoplanet.eu/bibliography/all/#publication_33775",
+      "affiliation_status": "unavailable",
+      "metadata_limited": true,
+      "categories": [],
+      "exoplanet_update_date": "2027-01-01",
+      "relations": {
+        "preprint": [
+          {
+            "id": "https://arxiv.org/abs/2612.49162"
+          }
+        ]
+      },
+      "arxiv_id": "2612.49162",
+      "topics": [
+        "planetary",
+        "models",
+        "chemistry",
+        "climate",
+        "evolution"
+      ],
+      "matches": {},
+      "status": "candidate",
+      "reason": "PROTEUS coupled planet interior-atmosphere evolution framework with magma ocean, volatile exchange, thermal and atmospheric evolution modules; JOSS Dec29. Original English abstract read; official Jan1 announcement. Submission/version date kept separately.",
+      "tags": [],
+      "method": "manual",
+      "fit_score": 0,
+      "fit_matches": [],
+      "author_affiliations": [
+        {
+          "name": "Tim Lichtenberg",
+          "institutions": [
+            "University of Groningen"
+          ]
+        },
+        {
+          "name": "Harrison Nicholls",
+          "institutions": [
+            "University of Cambridge"
+          ]
+        },
+        {
+          "name": "Mara Attia",
+          "institutions": [
+            "University of Groningen"
+          ]
+        },
+        {
+          "name": "Laurent Soucasse",
+          "institutions": [
+            "imec",
+            "Netherlands eScience Center"
+          ]
+        },
+        {
+          "name": "Patrick Bos",
+          "institutions": [
+            "University of Groningen"
+          ]
+        },
+        {
+          "name": "Mariana Sastre",
+          "institutions": [
+            "University of Groningen"
+          ]
+        },
+        {
+          "name": "Dan J. Bower",
+          "institutions": [
+            "ETH Zurich"
+          ]
+        },
+        {
+          "name": "Robb Calder",
+          "institutions": [
+            "University of Cambridge"
+          ]
+        },
+        {
+          "name": "Lorenzo Cesario",
+          "institutions": [
+            "University of Groningen"
+          ]
+        },
+        {
+          "name": "Emeline Decocq",
+          "institutions": [
+            "University of Groningen"
+          ]
+        },
+        {
+          "name": "Marijn R. van Dijk",
+          "institutions": [
+            "University of Groningen"
+          ]
+        },
+        {
+          "name": "Mohammad Farhat",
+          "institutions": [
+            "University of California, Berkeley"
+          ]
+        },
+        {
+          "name": "Mark Hammond",
+          "institutions": [
+            "University of Oxford"
+          ]
+        },
+        {
+          "name": "Leoni Janssen",
+          "institutions": [
+            "Leiden University"
+          ]
+        },
+        {
+          "name": "Tadahiro Kimura",
+          "institutions": [
+            "University of Tokyo",
+            "University of Groningen"
+          ]
+        },
+        {
+          "name": "Imre Kisvárdai",
+          "institutions": [
+            "University of Groningen"
+          ]
+        },
+        {
+          "name": "Yamila Miguel",
+          "institutions": [
+            "Leiden University",
+            "SRON Netherlands Institute for Space Research"
+          ]
+        },
+        {
+          "name": "Ioannis Panagiotou",
+          "institutions": [
+            "University of Groningen"
+          ]
+        },
+        {
+          "name": "Flavia C. Pascal",
+          "institutions": [
+            "University of Groningen",
+            "University of Cambridge"
+          ]
+        },
+        {
+          "name": "Raymond T. Pierrehumbert",
+          "institutions": [
+            "University of Oxford"
+          ]
+        },
+        {
+          "name": "Emma Postolec",
+          "institutions": [
+            "University of Groningen"
+          ]
+        },
+        {
+          "name": "Ben Riegler",
+          "institutions": [
+            "Technical University of Munich"
+          ]
+        },
+        {
+          "name": "Sara Seager",
+          "institutions": [
+            "Massachusetts Institute of Technology"
+          ]
+        },
+        {
+          "name": "Oliver Shorttle",
+          "institutions": [
+            "University of Cambridge"
+          ]
+        },
+        {
+          "name": "Stef Smeets",
+          "institutions": [
+            "Netherlands eScience Center"
+          ]
+        },
+        {
+          "name": "Hanno Spreeuw",
+          "institutions": [
+            "Netherlands eScience Center"
+          ]
+        },
+        {
+          "name": "Karen Stuitje",
+          "institutions": [
+            "University of Groningen"
+          ]
+        },
+        {
+          "name": "Shang-Min Tsai",
+          "institutions": [
+            "Academia Sinica"
+          ]
+        },
+        {
+          "name": "Anna Grace Ulses",
+          "institutions": [
+            "University of Washington"
+          ]
+        }
+      ],
+      "institutions": [
+        "University of Groningen",
+        "University of Cambridge",
+        "imec",
+        "Netherlands eScience Center",
+        "ETH Zurich",
+        "University of California, Berkeley",
+        "University of Oxford",
+        "Leiden University",
+        "University of Tokyo",
+        "SRON Netherlands Institute for Space Research",
+        "Technical University of Munich",
+        "Massachusetts Institute of Technology",
+        "Academia Sinica",
+        "University of Washington"
+      ],
+      "affiliation_source": "https://arxiv.org/pdf/2612.49162v1#page=1"
+    },
     {
       "id": "exoplanet-bib:33770",
       "version_id": "exoplanet-bib:33770",
@@ -5644,279 +5893,6 @@
         "行星轨道与演化",
         "系外行星观测表征"
       ]
-    },
-    {
-      "id": "exoplanet-bib:33775",
-      "version_id": "exoplanet-bib:33775",
-      "exoplanet_id": "33775",
-      "title": "PROTEUS: simulating the coupled interior-atmosphere evolution of rocky planets through deep time",
-      "abstract": "",
-      "authors": [
-        "Tim Lichtenberg",
-        "Harrison Nicholls",
-        "Mara Attia",
-        "Laurent Soucasse",
-        "Patrick Bos",
-        "Mariana Sastre",
-        "Dan J. Bower",
-        "Robb Calder",
-        "Lorenzo Cesario",
-        "Emeline Decocq",
-        "Marijn R. van Dijk",
-        "Mohammad Farhat",
-        "Mark Hammond",
-        "Leoni Janssen",
-        "Tadahiro Kimura",
-        "Imre Kisvárdai",
-        "Yamila Miguel",
-        "Ioannis Panagiotou",
-        "Flavia C. Pascal",
-        "Raymond T. Pierrehumbert",
-        "Emma Postolec",
-        "Ben Riegler",
-        "Sara Seager",
-        "Oliver Shorttle",
-        "Stef Smeets",
-        "Hanno Spreeuw",
-        "Karen Stuitje",
-        "Shang-Min Tsai",
-        "Anna Grace Ulses"
-      ],
-      "source": "exoplanet.eu",
-      "source_group": "exoplanet bibliography",
-      "journal": "Journal of Open Source Software",
-      "url": "https://doi.org/10.21105/joss.09917",
-      "doi": "10.21105/joss.09917",
-      "publication_date": "2026-12-29",
-      "published": "2026-12-29",
-      "publication_date_source": "https://api.crossref.org/works/10.21105%2Fjoss.09917",
-      "date_kind": "bibliography",
-      "first_seen": "2027-01-02T02:05:15.003645+00:00",
-      "updated": "2027-01-01",
-      "metadata_source": "https://exoplanet.eu/bibliography/all/#publication_33775",
-      "affiliation_status": "verified",
-      "metadata_limited": true,
-      "categories": [],
-      "exoplanet_update_date": "2027-01-01",
-      "relations": {
-        "preprint": [
-          {
-            "id": "https://arxiv.org/abs/2612.49162"
-          }
-        ]
-      },
-      "arxiv_id": "2612.49162",
-      "topics": [
-        "planetary",
-        "models",
-        "chemistry",
-        "climate",
-        "evolution"
-      ],
-      "matches": {},
-      "status": "candidate",
-      "reason": "PROTEUS coupled planet interior-atmosphere evolution framework with magma ocean, volatile exchange, thermal and atmospheric evolution modules; JOSS Dec29. Original English abstract read; official Jan1 announcement. Submission/version date kept separately.",
-      "tags": [],
-      "method": "manual",
-      "fit_score": 0,
-      "fit_matches": [],
-      "author_affiliations": [
-        {
-          "name": "Tim Lichtenberg",
-          "institutions": [
-            "University of Groningen"
-          ]
-        },
-        {
-          "name": "Harrison Nicholls",
-          "institutions": [
-            "University of Cambridge"
-          ]
-        },
-        {
-          "name": "Mara Attia",
-          "institutions": [
-            "University of Groningen"
-          ]
-        },
-        {
-          "name": "Laurent Soucasse",
-          "institutions": [
-            "imec",
-            "Netherlands eScience Center"
-          ]
-        },
-        {
-          "name": "Patrick Bos",
-          "institutions": [
-            "University of Groningen"
-          ]
-        },
-        {
-          "name": "Mariana Sastre",
-          "institutions": [
-            "University of Groningen"
-          ]
-        },
-        {
-          "name": "Dan J. Bower",
-          "institutions": [
-            "ETH Zurich"
-          ]
-        },
-        {
-          "name": "Robb Calder",
-          "institutions": [
-            "University of Cambridge"
-          ]
-        },
-        {
-          "name": "Lorenzo Cesario",
-          "institutions": [
-            "University of Groningen"
-          ]
-        },
-        {
-          "name": "Emeline Decocq",
-          "institutions": [
-            "University of Groningen"
-          ]
-        },
-        {
-          "name": "Marijn R. van Dijk",
-          "institutions": [
-            "University of Groningen"
-          ]
-        },
-        {
-          "name": "Mohammad Farhat",
-          "institutions": [
-            "University of California, Berkeley"
-          ]
-        },
-        {
-          "name": "Mark Hammond",
-          "institutions": [
-            "University of Oxford"
-          ]
-        },
-        {
-          "name": "Leoni Janssen",
-          "institutions": [
-            "Leiden University"
-          ]
-        },
-        {
-          "name": "Tadahiro Kimura",
-          "institutions": [
-            "University of Tokyo",
-            "University of Groningen"
-          ]
-        },
-        {
-          "name": "Imre Kisvárdai",
-          "institutions": [
-            "University of Groningen"
-          ]
-        },
-        {
-          "name": "Yamila Miguel",
-          "institutions": [
-            "Leiden University",
-            "SRON Netherlands Institute for Space Research"
-          ]
-        },
-        {
-          "name": "Ioannis Panagiotou",
-          "institutions": [
-            "University of Groningen"
-          ]
-        },
-        {
-          "name": "Flavia C. Pascal",
-          "institutions": [
-            "University of Groningen",
-            "University of Cambridge"
-          ]
-        },
-        {
-          "name": "Raymond T. Pierrehumbert",
-          "institutions": [
-            "University of Oxford"
-          ]
-        },
-        {
-          "name": "Emma Postolec",
-          "institutions": [
-            "University of Groningen"
-          ]
-        },
-        {
-          "name": "Ben Riegler",
-          "institutions": [
-            "Technical University of Munich"
-          ]
-        },
-        {
-          "name": "Sara Seager",
-          "institutions": [
-            "Massachusetts Institute of Technology"
-          ]
-        },
-        {
-          "name": "Oliver Shorttle",
-          "institutions": [
-            "University of Cambridge"
-          ]
-        },
-        {
-          "name": "Stef Smeets",
-          "institutions": [
-            "Netherlands eScience Center"
-          ]
-        },
-        {
-          "name": "Hanno Spreeuw",
-          "institutions": [
-            "Netherlands eScience Center"
-          ]
-        },
-        {
-          "name": "Karen Stuitje",
-          "institutions": [
-            "University of Groningen"
-          ]
-        },
-        {
-          "name": "Shang-Min Tsai",
-          "institutions": [
-            "Academia Sinica"
-          ]
-        },
-        {
-          "name": "Anna Grace Ulses",
-          "institutions": [
-            "University of Washington"
-          ]
-        }
-      ],
-      "institutions": [
-        "University of Groningen",
-        "University of Cambridge",
-        "imec",
-        "Netherlands eScience Center",
-        "ETH Zurich",
-        "University of California, Berkeley",
-        "University of Oxford",
-        "Leiden University",
-        "University of Tokyo",
-        "SRON Netherlands Institute for Space Research",
-        "Technical University of Munich",
-        "Massachusetts Institute of Technology",
-        "Academia Sinica",
-        "University of Washington"
-      ],
-      "affiliation_source": "https://arxiv.org/pdf/2612.49162v1#page=1"
     }
   ]
 }
