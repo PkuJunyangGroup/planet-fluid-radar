@@ -110,6 +110,8 @@ def apply_publisher_supplements(records, supplements):
     p['title']=supplement['publisher_title']
    if supplement.get('publisher_authors'):
     p['authors']=list(supplement['publisher_authors'])
+   if supplement.get('publisher_journal'):
+    p['journal']=supplement['publisher_journal']
   # DOI-scoped, paper-evidenced affiliation repairs survive source refreshes.
   for repair in supplement.get('author_affiliation_repairs',[]):
    if not repair.get('source_url') or not repair.get('institutions'):

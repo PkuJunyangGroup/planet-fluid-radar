@@ -29,9 +29,10 @@ class Catalog(unittest.TestCase):
  def test_bibliography_publisher_title_and_byline_survive_refresh(self):
   a=self.paper('arxiv',doi='10.1/a',title='Preprint title')
   b=self.paper('bib',doi='10.1/a',title='Stale title');b['source']='exoplanet.eu';b['authors']=[]
-  c.apply_publisher_supplements([a,b],{'10.1/a':{'source_url':'https://doi.org/10.1/a','publisher_title':'Final title','publisher_authors':['Full Name']}})
+  c.apply_publisher_supplements([a,b],{'10.1/a':{'source_url':'https://doi.org/10.1/a','publisher_title':'Final title','publisher_authors':['Full Name'],'publisher_journal':'Verified journal'}})
   self.assertEqual((b['title'],b['authors']),('Final title',['Full Name']))
   self.assertEqual((a['title'],a['authors']),('Preprint title',['A Smith']))
+  self.assertEqual(b['journal'],'Verified journal');self.assertNotEqual(a.get('journal'),'Verified journal')
  def test_graph_does_not_treat_address_as_institution(self):
   self.assertEqual(n.identities('Kobe, Japan',[]),[]);self.assertEqual(n.identities('someone@example.com',[]),[])
  def test_graph_aliases_preserve_campuses(self):
